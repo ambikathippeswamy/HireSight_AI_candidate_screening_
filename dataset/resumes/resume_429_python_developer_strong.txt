@@ -1,0 +1,23 @@
+Name: Ananya Mishra
+Email: ananya.mishra429@example.com
+Phone: +91 9483339694
+Location: Chennai
+
+PROFESSIONAL SUMMARY
+Python Developer with 4 years of experience in Python and related tools.
+
+SKILLS
+Python, Flask, SQL, Git, REST API, HTML, Django
+
+EXPERIENCE
+Python Developer, Brightwave Systems (4 years)
+- Designed features using SQL. Cut processing time by 32%.
+- Developed features using Git. Served 36+ users.
+
+PROJECTS
+- Designed a SQL based prototype used by 279+ people.
+- Built a report with SQL and documented the results.
+- Developed an end-to-end automation tool using Python and presented it to the team.
+
+EDUCATION
+M.Tech in Computer Science, Lakeview College of Engineering, 2012

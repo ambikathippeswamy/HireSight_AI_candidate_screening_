@@ -1,0 +1,25 @@
+Name: Anjali Hegde
+Email: anjali.hegde338@example.com
+Phone: +91 7345122195
+Location: Pune
+
+PROFESSIONAL SUMMARY
+Cybersecurity Analyst with 2 years of experience in Networking and related tools.
+
+SKILLS
+Networking, Linux, Security, SIEM, Python, Nmap, Wireshark, AWS
+
+EXPERIENCE
+Cybersecurity Analyst, Helix Data (2 years)
+- Built features using Networking. Cut processing time by 32%.
+- Created features using Linux. Served 36+ users.
+
+PROJECTS
+- Built a data pipeline with Python and documented the results.
+- Developed an end-to-end internal tool using Python and presented it to the team.
+
+EDUCATION
+Bachelor of Engineering in Electronics and Communication, Greenfield University, 2020
+
+CERTIFICATIONS
+CompTIA Security+

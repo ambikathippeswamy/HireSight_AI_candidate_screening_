@@ -1,0 +1,24 @@
+Name: Sagar Tiwari
+Email: sagar.tiwari119@example.com
+Phone: +91 9673997697
+Location: Kochi
+
+PROFESSIONAL SUMMARY
+Machine Learning Engineer with 2 years of experience in Python and related tools.
+
+SKILLS
+Python, Machine Learning, Deep Learning, TensorFlow, Scikit-learn, NumPy, SQL, Keras, Pandas
+
+EXPERIENCE
+Machine Learning Engineer, Skyline Apps (2 years)
+- Developed features using Python. Cut processing time by 43%.
+- Built features using NumPy. Improved performance by 58%.
+
+PROJECTS
+- Built a prototype with NumPy and documented the results.
+
+EDUCATION
+M.Tech in Computer Science, Northstar University, 2025
+
+CERTIFICATIONS
+freeCodeCamp Responsive Web Design

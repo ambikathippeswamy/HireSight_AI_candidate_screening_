@@ -1,0 +1,26 @@
+Name: Ananya Joshi
+Email: ananya.joshi92@example.com
+Phone: +91 7007875209
+Location: Chandigarh
+
+PROFESSIONAL SUMMARY
+Business Analyst with 2 years of experience in Power BI and related tools.
+
+SKILLS
+Power BI, Requirements Gathering, Excel, Python, Process mapping
+
+EXPERIENCE
+Business Analyst, Nimbus Labs (2 years)
+- Built features using Excel. Reduced manual work by 35%.
+- Built features using Requirements Gathering. Improved performance by 12%.
+- Designed features using Excel. Served 44+ users.
+
+PROJECTS
+- Developed a dashboard with Power BI and documented the results.
+- Built a mobile app with Excel and documented the results.
+
+EDUCATION
+Bachelor of Science in Statistics, Sample University, 2012
+
+CERTIFICATIONS
+freeCodeCamp Responsive Web Design

@@ -1,0 +1,24 @@
+Name: Sagar Hosur
+Email: sagar.hosur212@example.com
+Phone: +91 8345376456
+Location: Kolkata
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Full Stack Developer opportunity. Keen to learn.
+
+SKILLS
+React, HTML, CSS, Git, MongoDB, Redux
+
+INTERNSHIP
+Intern, Skyline Apps (6 months)
+- Designed features using React. Reduced manual work by 22%.
+- Implemented features using CSS. Improved performance by 26%.
+
+PROJECTS
+- Designed an end-to-end data pipeline using Git and presented it to the team.
+
+EDUCATION
+B.Tech in Information Technology, Greenfield University, 2024
+
+CERTIFICATIONS
+AWS Certified Cloud Practitioner

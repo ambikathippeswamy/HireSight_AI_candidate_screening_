@@ -1,0 +1,25 @@
+Name: Ajay Jain
+Email: ajay.jain13@example.com
+Phone: +91 7180063709
+Location: Ahmedabad
+
+PROFESSIONAL SUMMARY
+Frontend Developer with 4 years of experience in JavaScript and related tools.
+
+SKILLS
+JavaScript, React, HTML, CSS, TypeScript, Jest, Redux, Figma, Git
+
+EXPERIENCE
+Frontend Developer, Aurora Infotech (4 years)
+- Built features using React. Cut processing time by 15%.
+- Built features using TypeScript. Cut processing time by 20%.
+
+PROJECTS
+- Built a TypeScript based report used by 440+ people.
+- Created an end-to-end prototype using CSS and presented it to the team.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Hilltop College of Science, 2013
+
+CERTIFICATIONS
+Certified Kubernetes Administrator (CKA)

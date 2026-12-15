@@ -1,0 +1,22 @@
+Name: Pallavi Iyer
+Email: pallavi.iyer214@example.com
+Phone: +91 8274533737
+Location: Jaipur
+
+PROFESSIONAL SUMMARY
+Professional moving into Python Developer roles after a career in operations. Learning Git.
+
+SKILLS
+Git, Communication, Excel, Project management
+
+INTERNSHIP
+Intern, Zenith Solutions (6 months)
+- Implemented features using Git. Automated 45+ weekly tasks.
+- Implemented features using Git. Improved performance by 33%.
+
+PROJECTS
+- Created a dashboard with Git and documented the results.
+- Developed a Git based report used by 414+ people.
+
+EDUCATION
+M.Tech in Computer Science, Hilltop College of Science, 2013

@@ -1,0 +1,26 @@
+Name: Lokesh Banerjee
+Email: lokesh.banerjee273@example.com
+Phone: +91 9918884331
+Location: Noida
+
+PROFESSIONAL SUMMARY
+Cloud Engineer with 5 years of experience in AWS and related tools.
+
+SKILLS
+AWS, Terraform, Linux, Docker, Python, Bash, Ansible
+
+EXPERIENCE
+Cloud Engineer, Brightwave Systems (5 years)
+- Built features using Python. Served 14+ users.
+- Built features using Linux. Served 57+ users.
+- Created features using Terraform. Improved performance by 45%.
+
+PROJECTS
+- Developed a web application with Linux and documented the results.
+- Created a automation tool with Terraform and documented the results.
+
+EDUCATION
+B.Sc in Computer Science, Lakeview College of Engineering, 2015
+
+CERTIFICATIONS
+Python for Everybody (Coursera)

@@ -1,0 +1,23 @@
+Name: Isha Rangan
+Email: isha.rangan116@example.com
+Phone: +91 8594073885
+Location: Indore
+
+PROFESSIONAL SUMMARY
+BI Developer with 4 years of experience in Power BI and related tools.
+
+SKILLS
+Power BI, SQL, DAX, Data Modeling, Excel, SSIS, Communication
+
+EXPERIENCE
+BI Developer, Nimbus Labs (4 years)
+- Created features using Excel. Automated 12+ weekly tasks.
+- Implemented features using DAX. Automated 14+ weekly tasks.
+
+PROJECTS
+- Built a SQL based mobile app used by 225+ people.
+- Built a report with SQL and documented the results.
+- Designed a web application with SQL and documented the results.
+
+EDUCATION
+B.E. in Computer Science, Hilltop College of Science, 2017

@@ -1,0 +1,20 @@
+Name: Anjali Gowda
+Email: anjali.gowda341@example.com
+Phone: +91 8219465820
+Location: Coimbatore
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level NLP Engineer opportunity. Keen to learn.
+
+SKILLS
+Python, MS Office, Communication
+
+INTERNSHIP
+Two-week workshop on computer basics.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Master of Computer Applications (MCA), Bright Valley Institute of Technology, 2019

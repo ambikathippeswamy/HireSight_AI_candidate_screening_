@@ -1,0 +1,22 @@
+Name: Neha Bose
+Email: neha.bose3@example.com
+Phone: +91 7329496762
+Location: Chennai
+
+PROFESSIONAL SUMMARY
+Node.js Backend Developer with 2 years of experience in REST API and related tools.
+
+SKILLS
+REST API, Express, Node.js, AWS
+
+EXPERIENCE
+Node.js Backend Developer, Skyline Apps (2 years)
+- Designed features using Express. Served 19+ users.
+- Designed features using REST API. Reduced manual work by 15%.
+
+PROJECTS
+- Designed a data pipeline with REST API and documented the results.
+- Created a Node.js based mobile app used by 381+ people.
+
+EDUCATION
+M.Tech in Computer Science, Riverside College, 2012

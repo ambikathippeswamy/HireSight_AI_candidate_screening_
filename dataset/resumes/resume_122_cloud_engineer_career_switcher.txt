@@ -1,0 +1,26 @@
+Name: Manoj Murthy
+Email: manoj.murthy122@example.com
+Phone: +91 9913724910
+Location: Bengaluru
+
+PROFESSIONAL SUMMARY
+Professional moving into Cloud Engineer roles after a career in operations. Learning Python.
+
+SKILLS
+Python, Communication, Excel, Project management
+
+INTERNSHIP
+Intern, Pinnacle Technologies (6 months)
+- Developed features using Python. Automated 12+ weekly tasks.
+- Developed features using Python. Reduced manual work by 48%.
+- Designed features using Python. Served 42+ users.
+
+PROJECTS
+- Developed a dashboard with Python and documented the results.
+- Developed a data pipeline with Python and documented the results.
+
+EDUCATION
+Bachelor of Engineering in Electronics and Communication, Bright Valley Institute of Technology, 2022
+
+CERTIFICATIONS
+freeCodeCamp Responsive Web Design

@@ -1,0 +1,25 @@
+Name: Kavya Reddy
+Email: kavya.reddy84@example.com
+Phone: +91 7777349854
+Location: Gurugram
+
+PROFESSIONAL SUMMARY
+Python Developer with 5 years of experience in Python and related tools.
+
+SKILLS
+Python, Flask, SQL, Git, REST API, Linux, Pytest
+
+EXPERIENCE
+Python Developer, Quantix Digital (5 years)
+- Designed features using Flask. Reduced manual work by 60%.
+- Implemented features using Git. Improved performance by 60%.
+
+PROJECTS
+- Created a Git based report used by 478+ people.
+- Implemented a Git based automation tool used by 169+ people.
+
+EDUCATION
+Bachelor of Engineering in Electronics and Communication, Lakeview College of Engineering, 2025
+
+CERTIFICATIONS
+Python for Everybody (Coursera)

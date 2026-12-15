@@ -1,0 +1,25 @@
+Name: Tarun Joshi
+Email: tarun.joshi219@example.com
+Phone: +91 8661760889
+Location: Noida
+
+PROFESSIONAL SUMMARY
+Frontend Developer with 1 years of experience in React and related tools.
+
+SKILLS
+React, CSS, HTML, Figma, Jest
+
+EXPERIENCE
+Frontend Developer, Helix Data (1 years)
+- Implemented features using React. Reduced manual work by 44%.
+- Built features using React. Improved performance by 24%.
+
+PROJECTS
+- Designed an end-to-end automation tool using CSS and presented it to the team.
+- Designed a automation tool with React and documented the results.
+
+EDUCATION
+B.Tech in Information Technology, Northstar University, 2023
+
+CERTIFICATIONS
+Microsoft PL-300

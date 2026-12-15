@@ -1,0 +1,22 @@
+Name: Neha Thakur
+Email: neha.thakur263@example.com
+Phone: +91 9135229130
+Location: Coimbatore
+
+PROFESSIONAL SUMMARY
+DevOps Engineer with 3 years of experience in AWS and related tools.
+
+SKILLS
+AWS, Terraform, Linux, Docker, Python
+
+EXPERIENCE
+DevOps Engineer, Zenith Solutions (3 years)
+- Implemented features using Docker. Improved performance by 24%.
+- Created features using Terraform. Automated 18+ weekly tasks.
+
+PROJECTS
+- Built an end-to-end report using Docker and presented it to the team.
+- Built a Docker based data pipeline used by 64+ people.
+
+EDUCATION
+M.Tech in Computer Science, Hilltop College of Science, 2020

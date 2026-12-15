@@ -1,0 +1,25 @@
+Name: Karthik Gowda
+Email: karthik.gowda93@example.com
+Phone: +91 7468766207
+Location: Pune
+
+PROFESSIONAL SUMMARY
+Cloud Engineer with 6 years of experience in AWS and related tools.
+
+SKILLS
+AWS, Terraform, Linux, Docker, Python, Kubernetes, Git, Ansible
+
+EXPERIENCE
+Cloud Engineer, Zenith Solutions (6 years)
+- Built features using Terraform. Automated 11+ weekly tasks.
+- Developed features using Docker. Cut processing time by 27%.
+
+PROJECTS
+- Built an end-to-end report using AWS and presented it to the team.
+- Built an end-to-end report using Python and presented it to the team.
+
+EDUCATION
+B.E. in Computer Science, Lakeview College of Engineering, 2016
+
+CERTIFICATIONS
+Google Data Analytics Certificate

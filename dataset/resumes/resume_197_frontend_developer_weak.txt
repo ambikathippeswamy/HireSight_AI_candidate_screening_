@@ -1,0 +1,20 @@
+Name: Suresh Gupta
+Email: suresh.gupta197@example.com
+Phone: +91 8963170414
+Location: Kochi
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Frontend Developer opportunity. Keen to learn.
+
+SKILLS
+React, Java
+
+INTERNSHIP
+Two-week workshop on computer basics.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Diploma in Computer Applications, City Training Centre, 2024

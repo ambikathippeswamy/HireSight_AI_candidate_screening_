@@ -1,0 +1,26 @@
+Name: Arjun Kumar
+Email: arjun.kumar281@example.com
+Phone: +91 8985711875
+Location: Pune
+
+PROFESSIONAL SUMMARY
+MLOps Engineer with 3 years of experience in Python and related tools.
+
+SKILLS
+Python, Docker, Kubernetes, MLflow, AWS, Git, Linux, Terraform
+
+EXPERIENCE
+MLOps Engineer, Vertex Analytics (3 years)
+- Designed features using AWS. Cut processing time by 13%.
+- Designed features using Python. Reduced manual work by 58%.
+- Implemented features using Docker. Served 18+ users.
+
+PROJECTS
+- Implemented an end-to-end web application using MLflow and presented it to the team.
+- Implemented a Python based prototype used by 316+ people.
+
+EDUCATION
+B.Tech in Information Technology, Riverside College, 2025
+
+CERTIFICATIONS
+AWS Certified Cloud Practitioner

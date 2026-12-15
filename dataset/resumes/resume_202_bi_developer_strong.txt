@@ -1,0 +1,21 @@
+Name: Karthik Srinivas
+Email: karthik.srinivas202@example.com
+Phone: +91 7057065814
+Location: Coimbatore
+
+PROFESSIONAL SUMMARY
+BI Developer with 6 years of experience in Power BI and related tools.
+
+SKILLS
+Power BI, SQL, DAX, Data Modeling, Excel, Communication, Tableau, Python
+
+EXPERIENCE
+BI Developer, Orbit Cloud (6 years)
+- Built features using Data Modeling. Cut processing time by 32%.
+- Built features using Excel. Improved performance by 48%.
+
+PROJECTS
+- Developed a Power BI based internal tool used by 492+ people.
+
+EDUCATION
+B.Tech in Information Technology, Lakeview College of Engineering, 2025

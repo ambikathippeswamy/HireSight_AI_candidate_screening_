@@ -1,0 +1,26 @@
+Name: Pallavi Desai
+Email: pallavi.desai250@example.com
+Phone: +91 7215684641
+Location: Gurugram
+
+PROFESSIONAL SUMMARY
+Full Stack Developer with 1 years of experience in JavaScript and related tools.
+
+SKILLS
+JavaScript, MongoDB, React, CSS, SQL
+
+EXPERIENCE
+Full Stack Developer, Helix Data (1 years)
+- Designed features using React. Automated 50+ weekly tasks.
+- Designed features using CSS. Cut processing time by 47%.
+- Built features using JavaScript. Served 15+ users.
+
+PROJECTS
+- Implemented a React based automation tool used by 111+ people.
+- Designed a MongoDB based web application used by 249+ people.
+
+EDUCATION
+Bachelor of Engineering in Electronics and Communication, Northstar University, 2023
+
+CERTIFICATIONS
+Google Data Analytics Certificate

@@ -1,0 +1,23 @@
+Name: Meera Malhotra
+Email: meera.malhotra30@example.com
+Phone: +91 9826728305
+Location: Gurugram
+
+PROFESSIONAL SUMMARY
+Android Developer with 1 years of experience in Kotlin and related tools.
+
+SKILLS
+Kotlin, Java, Android, REST API, Git, MVVM, Retrofit, Jetpack Compose
+
+EXPERIENCE
+Android Developer, Pinnacle Technologies (1 years)
+- Developed features using Java. Improved performance by 20%.
+- Created features using Java. Automated 31+ weekly tasks.
+
+PROJECTS
+- Created an end-to-end mobile app using Git and presented it to the team.
+- Created a Git based automation tool used by 300+ people.
+- Built a Android based internal tool used by 461+ people.
+
+EDUCATION
+B.Sc in Computer Science, Northstar University, 2016

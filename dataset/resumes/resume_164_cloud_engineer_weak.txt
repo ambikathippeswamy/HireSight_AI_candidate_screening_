@@ -1,0 +1,20 @@
+Name: Aarav Sinha
+Email: aarav.sinha164@example.com
+Phone: +91 9006494877
+Location: Coimbatore
+
+PROFESSIONAL SUMMARY
+Cloud Engineer with 1 years of experience in Python and related tools.
+
+SKILLS
+Python, Linux, Communication
+
+INTERNSHIP
+Two-week workshop on computer basics.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+M.Tech in Computer Science, Sample University, 2019

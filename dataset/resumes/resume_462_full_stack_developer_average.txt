@@ -1,0 +1,22 @@
+Name: Gaurav Nair
+Email: gaurav.nair462@example.com
+Phone: +91 8212924626
+Location: Jaipur
+
+PROFESSIONAL SUMMARY
+Full Stack Developer with 2 years of experience in React and related tools.
+
+SKILLS
+React, JavaScript, CSS, HTML, Node.js, Redux, Docker, Express
+
+EXPERIENCE
+Full Stack Developer, Zenith Solutions (2 years)
+- Designed features using React. Improved performance by 46%.
+- Built features using CSS. Reduced manual work by 56%.
+- Developed features using Node.js. Served 46+ users.
+
+PROJECTS
+- Built an end-to-end report using React and presented it to the team.
+
+EDUCATION
+B.Tech in Information Technology, Hilltop College of Science, 2012

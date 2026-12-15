@@ -1,0 +1,23 @@
+Name: Kavya Srinivas
+Email: kavya.srinivas327@example.com
+Phone: +91 7462189344
+Location: Noida
+
+PROFESSIONAL SUMMARY
+BI Developer with 1 years of experience in SQL and related tools.
+
+SKILLS
+SQL, Excel, Power BI, Azure
+
+EXPERIENCE
+BI Developer, Pinnacle Technologies (1 years)
+- Built features using Excel. Served 55+ users.
+- Implemented features using Excel. Served 58+ users.
+- Built features using SQL. Reduced manual work by 36%.
+
+PROJECTS
+- Designed an end-to-end prototype using SQL and presented it to the team.
+- Designed a prototype with SQL and documented the results.
+
+EDUCATION
+Bachelor of Business Administration, Bright Valley Institute of Technology, 2022

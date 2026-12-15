@@ -1,0 +1,22 @@
+Name: Aishwarya Tiwari
+Email: aishwarya.tiwari236@example.com
+Phone: +91 7682544253
+Location: Chennai
+
+PROFESSIONAL SUMMARY
+QA Automation Engineer with 4 years of experience in SQL and related tools.
+
+SKILLS
+SQL, Python, Git, Testing, Agile, Postman
+
+EXPERIENCE
+QA Automation Engineer, Aurora Infotech (4 years)
+- Built features using Python. Automated 58+ weekly tasks.
+- Built features using Git. Improved performance by 20%.
+- Implemented features using Testing. Cut processing time by 31%.
+
+PROJECTS
+- Created a dashboard with Python and documented the results.
+
+EDUCATION
+B.Sc in Computer Science, Riverside College, 2024

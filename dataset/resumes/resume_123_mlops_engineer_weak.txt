@@ -1,0 +1,20 @@
+Name: Tanvi Chandra
+Email: tanvi.chandra123@example.com
+Phone: +91 9510748416
+Location: Mysuru
+
+PROFESSIONAL SUMMARY
+MLOps Engineer with 1 years of experience in AWS and related tools.
+
+SKILLS
+AWS, Communication
+
+INTERNSHIP
+Short training programme at a local centre.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+B.Sc in Computer Science, Bright Valley Institute of Technology, 2013

@@ -1,0 +1,24 @@
+Name: Vikram Acharya
+Email: vikram.acharya245@example.com
+Phone: +91 8743839271
+Location: Kolkata
+
+PROFESSIONAL SUMMARY
+Business Analyst with 6 years of experience in SQL and related tools.
+
+SKILLS
+SQL, Excel, Power BI, Requirements Gathering, Communication, Agile, Tableau
+
+EXPERIENCE
+Business Analyst, Aurora Infotech (6 years)
+- Implemented features using SQL. Reduced manual work by 11%.
+- Built features using SQL. Cut processing time by 25%.
+
+PROJECTS
+- Designed a automation tool with Requirements Gathering and documented the results.
+
+EDUCATION
+B.Tech in Information Technology, Bright Valley Institute of Technology, 2012
+
+CERTIFICATIONS
+freeCodeCamp Responsive Web Design

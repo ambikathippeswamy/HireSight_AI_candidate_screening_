@@ -1,0 +1,20 @@
+Name: Sneha Dutta
+Email: sneha.dutta170@example.com
+Phone: +91 7395467738
+Location: Indore
+
+PROFESSIONAL SUMMARY
+DevOps Engineer with 1 years of experience in Terraform and related tools.
+
+SKILLS
+Terraform, Git, C, HTML
+
+INTERNSHIP
+Two-week workshop on computer basics.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+B.Sc in Computer Science, Sample University, 2016

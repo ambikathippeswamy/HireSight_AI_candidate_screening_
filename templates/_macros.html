@@ -1,0 +1,19 @@
+{% macro avatar(c, size='') -%}
+{% set pal = [('#eef2ff','#4338ca'),('#ecfdf5','#047857'),('#fef3c7','#92400e'),('#fce7f3','#9d174d'),('#e0f2fe','#075985')] -%}
+{% set p = pal[c['id'] % 5] -%}
+<span class="avatar {{ size }}" style="background:{{ p[0] }};color:{{ p[1] }}">{{ (c['name'] or '?')[:1]|upper }}</span>
+{%- endmacro %}
+
+{% macro badge(status) -%}
+<span class="badge {{ 'b-Shortlisted' if status == 'Shortlisted' else 'b-Review' if status == 'Review' else 'b-Not' }}">{{ status }}</span>
+{%- endmacro %}
+
+{% macro score_cell(score) -%}
+<div class="score"><b>{{ score }}%</b><div class="bar {{ 'high' if score >= 75 else 'mid' if score >= 50 else 'low' }}"><i style="width: {{ score }}%"></i></div></div>
+{%- endmacro %}
+
+{% macro skill_chips(text, limit=5) -%}
+{% set items = (text or '').split(',') | map('trim') | select | list -%}
+{% for s in items[:limit] %}<span class="chip">{{ s }}</span>{% endfor -%}
+{% if items|length > limit %}<span class="chip more">+{{ items|length - limit }}</span>{% endif -%}
+{%- endmacro %}

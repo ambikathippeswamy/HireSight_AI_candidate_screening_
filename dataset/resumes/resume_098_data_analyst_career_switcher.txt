@@ -1,0 +1,23 @@
+Name: Sahana Verma
+Email: sahana.verma98@example.com
+Phone: +91 8869159614
+Location: Chandigarh
+
+PROFESSIONAL SUMMARY
+Professional moving into Data Analyst roles after a career in operations. Learning Data Analysis.
+
+SKILLS
+Data Analysis, SQL, Communication, Excel, Project management
+
+INTERNSHIP
+Intern, Pinnacle Technologies (6 months)
+- Created features using SQL. Improved performance by 40%.
+- Implemented features using Data Analysis. Automated 40+ weekly tasks.
+- Developed features using SQL. Automated 24+ weekly tasks.
+
+PROJECTS
+- Created a Data Analysis based prototype used by 345+ people.
+- Developed an end-to-end report using Data Analysis and presented it to the team.
+
+EDUCATION
+Master of Business Administration (MBA), Greenfield University, 2015

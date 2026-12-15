@@ -1,0 +1,25 @@
+Name: Sagar Banerjee
+Email: sagar.banerjee497@example.com
+Phone: +91 7003878545
+Location: Gurugram
+
+PROFESSIONAL SUMMARY
+Full Stack Developer with 2 years of experience in HTML and related tools.
+
+SKILLS
+HTML, Git, CSS, Node.js, Express
+
+EXPERIENCE
+Full Stack Developer, Aurora Infotech (2 years)
+- Built features using Git. Reduced manual work by 50%.
+- Designed features using Node.js. Automated 24+ weekly tasks.
+
+PROJECTS
+- Built a internal tool with HTML and documented the results.
+- Developed an end-to-end web application using HTML and presented it to the team.
+
+EDUCATION
+B.E. in Computer Science, Lakeview College of Engineering, 2014
+
+CERTIFICATIONS
+AWS Certified Cloud Practitioner

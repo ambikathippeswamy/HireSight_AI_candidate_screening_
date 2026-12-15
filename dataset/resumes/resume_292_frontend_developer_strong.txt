@@ -1,0 +1,24 @@
+Name: Yash Desai
+Email: yash.desai292@example.com
+Phone: +91 9930351560
+Location: Ahmedabad
+
+PROFESSIONAL SUMMARY
+Frontend Developer with 5 years of experience in JavaScript and related tools.
+
+SKILLS
+JavaScript, React, HTML, CSS, TypeScript, Git, Figma
+
+EXPERIENCE
+Frontend Developer, Skyline Apps (5 years)
+- Designed features using TypeScript. Improved performance by 51%.
+- Built features using React. Improved performance by 29%.
+
+PROJECTS
+- Designed an end-to-end data pipeline using HTML and presented it to the team.
+
+EDUCATION
+B.Sc in Computer Science, Riverside College, 2025
+
+CERTIFICATIONS
+CompTIA Security+

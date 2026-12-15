@@ -1,0 +1,22 @@
+Name: Sowmya Acharya
+Email: sowmya.acharya463@example.com
+Phone: +91 9642980957
+Location: Mumbai
+
+PROFESSIONAL SUMMARY
+NLP Engineer with 6 years of experience in Python and related tools.
+
+SKILLS
+Python, NLP, PyTorch, Deep Learning, Pandas, Docker, Transformers, spaCy, Git, NLTK
+
+EXPERIENCE
+NLP Engineer, Orbit Cloud (6 years)
+- Developed features using Pandas. Served 44+ users.
+- Created features using NLP. Reduced manual work by 55%.
+- Implemented features using Deep Learning. Cut processing time by 28%.
+
+PROJECTS
+- Created a prototype with Pandas and documented the results.
+
+EDUCATION
+B.E. in Computer Science, Hilltop College of Science, 2025

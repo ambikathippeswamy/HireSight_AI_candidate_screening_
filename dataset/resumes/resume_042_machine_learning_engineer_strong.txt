@@ -1,0 +1,26 @@
+Name: Isha Bose
+Email: isha.bose42@example.com
+Phone: +91 9510780151
+Location: Ahmedabad
+
+PROFESSIONAL SUMMARY
+Machine Learning Engineer with 2 years of experience in Python and related tools.
+
+SKILLS
+Python, Machine Learning, Deep Learning, TensorFlow, Scikit-learn, NumPy, Jupyter, Keras
+
+EXPERIENCE
+Machine Learning Engineer, Vertex Analytics (2 years)
+- Implemented features using Scikit-learn. Cut processing time by 21%.
+- Created features using NumPy. Automated 32+ weekly tasks.
+
+PROJECTS
+- Designed a dashboard with NumPy and documented the results.
+- Designed a Deep Learning based internal tool used by 146+ people.
+- Built an end-to-end mobile app using Deep Learning and presented it to the team.
+
+EDUCATION
+Master of Computer Applications (MCA), Hilltop College of Science, 2018
+
+CERTIFICATIONS
+Microsoft PL-300

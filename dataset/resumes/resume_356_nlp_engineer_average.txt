@@ -1,0 +1,25 @@
+Name: Varun Sinha
+Email: varun.sinha356@example.com
+Phone: +91 9863649654
+Location: Chennai
+
+PROFESSIONAL SUMMARY
+NLP Engineer with 5 years of experience in Python and related tools.
+
+SKILLS
+Python, NLP, Deep Learning, PyTorch, Docker, spaCy, Git, Transformers
+
+EXPERIENCE
+NLP Engineer, Orbit Cloud (5 years)
+- Implemented features using Docker. Reduced manual work by 36%.
+- Designed features using Deep Learning. Improved performance by 37%.
+- Built features using Python. Reduced manual work by 55%.
+
+PROJECTS
+- Created a automation tool with Docker and documented the results.
+
+EDUCATION
+M.Tech in Computer Science, Sample University, 2024
+
+CERTIFICATIONS
+AWS Certified Cloud Practitioner

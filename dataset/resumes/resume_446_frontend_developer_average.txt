@@ -1,0 +1,25 @@
+Name: Aarav Gowda
+Email: aarav.gowda446@example.com
+Phone: +91 7835513813
+Location: Noida
+
+PROFESSIONAL SUMMARY
+Frontend Developer with 2 years of experience in HTML and related tools.
+
+SKILLS
+HTML, JavaScript, React, CSS, Git, Redux
+
+EXPERIENCE
+Frontend Developer, Vertex Analytics (2 years)
+- Developed features using React. Automated 25+ weekly tasks.
+- Built features using React. Automated 49+ weekly tasks.
+
+PROJECTS
+- Built a data pipeline with React and documented the results.
+- Created a dashboard with HTML and documented the results.
+
+EDUCATION
+B.Tech in Information Technology, Hilltop College of Science, 2012
+
+CERTIFICATIONS
+Python for Everybody (Coursera)

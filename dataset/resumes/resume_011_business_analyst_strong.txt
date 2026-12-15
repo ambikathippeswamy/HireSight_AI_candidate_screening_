@@ -1,0 +1,25 @@
+Name: Naveen Prasad
+Email: naveen.prasad11@example.com
+Phone: +91 7920977411
+Location: Chennai
+
+PROFESSIONAL SUMMARY
+Business Analyst with 4 years of experience in SQL and related tools.
+
+SKILLS
+SQL, Excel, Power BI, Requirements Gathering, Communication, Tableau, Jira
+
+EXPERIENCE
+Business Analyst, Orbit Cloud (4 years)
+- Developed features using SQL. Served 27+ users.
+- Implemented features using Requirements Gathering. Automated 45+ weekly tasks.
+
+PROJECTS
+- Created a report with Power BI and documented the results.
+- Implemented an end-to-end data pipeline using Requirements Gathering and presented it to the team.
+
+EDUCATION
+B.E. in Computer Science, Greenfield University, 2021
+
+CERTIFICATIONS
+Google Data Analytics Certificate

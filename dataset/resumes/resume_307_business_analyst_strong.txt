@@ -1,0 +1,22 @@
+Name: Suresh Shenoy
+Email: suresh.shenoy307@example.com
+Phone: +91 9383191553
+Location: Mumbai
+
+PROFESSIONAL SUMMARY
+Business Analyst with 4 years of experience in SQL and related tools.
+
+SKILLS
+SQL, Excel, Power BI, Requirements Gathering, Communication, Process mapping, Agile, Jira, Python
+
+EXPERIENCE
+Business Analyst, Pinnacle Technologies (4 years)
+- Created features using Excel. Cut processing time by 46%.
+- Created features using Power BI. Served 18+ users.
+- Developed features using Communication. Cut processing time by 36%.
+
+PROJECTS
+- Implemented a Power BI based automation tool used by 27+ people.
+
+EDUCATION
+Bachelor of Business Administration, Bright Valley Institute of Technology, 2018

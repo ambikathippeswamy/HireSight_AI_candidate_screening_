@@ -1,0 +1,22 @@
+Name: Rohan Kumar
+Email: rohan.kumar155@example.com
+Phone: +91 9622311331
+Location: Kolkata
+
+PROFESSIONAL SUMMARY
+DevOps Engineer with 4 years of experience in Terraform and related tools.
+
+SKILLS
+Terraform, Git, Linux, Docker, AWS, Ansible
+
+EXPERIENCE
+DevOps Engineer, Helix Data (4 years)
+- Designed features using Docker. Improved performance by 20%.
+- Developed features using AWS. Served 11+ users.
+
+PROJECTS
+- Developed an end-to-end prototype using Git and presented it to the team.
+- Implemented a Terraform based dashboard used by 488+ people.
+
+EDUCATION
+B.Tech in Information Technology, Sample University, 2021

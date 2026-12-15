@@ -1,0 +1,25 @@
+Name: Ananya Thakur
+Email: ananya.thakur495@example.com
+Phone: +91 9638198286
+Location: Noida
+
+PROFESSIONAL SUMMARY
+Business Analyst with 6 years of experience in SQL and related tools.
+
+SKILLS
+SQL, Excel, Power BI, Requirements Gathering, Communication, Process mapping, Python
+
+EXPERIENCE
+Business Analyst, Cobalt Networks (6 years)
+- Implemented features using Excel. Served 31+ users.
+- Developed features using SQL. Reduced manual work by 34%.
+- Developed features using Power BI. Reduced manual work by 36%.
+
+PROJECTS
+- Built a SQL based dashboard used by 410+ people.
+
+EDUCATION
+Bachelor of Business Administration, Northstar University, 2018
+
+CERTIFICATIONS
+Microsoft PL-300

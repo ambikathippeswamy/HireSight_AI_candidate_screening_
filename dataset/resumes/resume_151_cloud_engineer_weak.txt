@@ -1,0 +1,20 @@
+Name: Sahana Dutta
+Email: sahana.dutta151@example.com
+Phone: +91 8401398153
+Location: Noida
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Cloud Engineer opportunity. Keen to learn.
+
+SKILLS
+Python, Terraform, HTML, Teamwork
+
+INTERNSHIP
+Short training programme at a local centre.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Diploma in Computer Applications, Sample Polytechnic, 2022

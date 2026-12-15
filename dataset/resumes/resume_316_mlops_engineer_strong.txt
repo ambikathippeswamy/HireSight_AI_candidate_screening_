@@ -1,0 +1,24 @@
+Name: Nandini Dutta
+Email: nandini.dutta316@example.com
+Phone: +91 7058635162
+Location: Jaipur
+
+PROFESSIONAL SUMMARY
+MLOps Engineer with 2 years of experience in Python and related tools.
+
+SKILLS
+Python, Docker, Kubernetes, MLflow, AWS, Prometheus, Terraform
+
+EXPERIENCE
+MLOps Engineer, Vertex Analytics (2 years)
+- Built features using AWS. Served 29+ users.
+- Built features using Python. Automated 60+ weekly tasks.
+
+PROJECTS
+- Implemented an end-to-end mobile app using AWS and presented it to the team.
+
+EDUCATION
+B.Tech in Information Technology, Lakeview College of Engineering, 2017
+
+CERTIFICATIONS
+Microsoft PL-300

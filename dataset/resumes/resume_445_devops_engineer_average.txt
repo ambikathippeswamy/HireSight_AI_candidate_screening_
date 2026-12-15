@@ -1,0 +1,25 @@
+Name: Varun Shetty
+Email: varun.shetty445@example.com
+Phone: +91 8400484424
+Location: Noida
+
+PROFESSIONAL SUMMARY
+DevOps Engineer with 1 years of experience in Terraform and related tools.
+
+SKILLS
+Terraform, Linux, Kubernetes, Git, Ansible
+
+EXPERIENCE
+DevOps Engineer, Cobalt Networks (1 years)
+- Developed features using Terraform. Served 60+ users.
+- Developed features using Git. Reduced manual work by 32%.
+- Created features using Linux. Automated 27+ weekly tasks.
+
+PROJECTS
+- Built a prototype with Kubernetes and documented the results.
+
+EDUCATION
+Bachelor of Engineering in Electronics and Communication, Lakeview College of Engineering, 2018
+
+CERTIFICATIONS
+AWS Certified Cloud Practitioner

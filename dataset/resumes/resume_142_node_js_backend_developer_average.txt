@@ -1,0 +1,26 @@
+Name: Yash Jain
+Email: yash.jain142@example.com
+Phone: +91 8079251708
+Location: Jaipur
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Node.js Backend Developer opportunity. Keen to learn.
+
+SKILLS
+Express, Node.js, REST API, JavaScript, SQL, Docker
+
+INTERNSHIP
+Intern, Helix Data (6 months)
+- Created features using JavaScript. Reduced manual work by 54%.
+- Created features using JavaScript. Cut processing time by 20%.
+- Designed features using REST API. Automated 51+ weekly tasks.
+
+PROJECTS
+- Designed a Express based data pipeline used by 29+ people.
+- Developed an end-to-end web application using Express and presented it to the team.
+
+EDUCATION
+B.E. in Computer Science, Bright Valley Institute of Technology, 2014
+
+CERTIFICATIONS
+Google Data Analytics Certificate

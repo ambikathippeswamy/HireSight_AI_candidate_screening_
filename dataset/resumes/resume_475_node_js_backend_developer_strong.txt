@@ -1,0 +1,23 @@
+Name: Ishaan Jain
+Email: ishaan.jain475@example.com
+Phone: +91 7005094838
+Location: Bengaluru
+
+PROFESSIONAL SUMMARY
+Node.js Backend Developer with 5 years of experience in Node.js and related tools.
+
+SKILLS
+Node.js, Express, MongoDB, REST API, JavaScript, TypeScript, AWS, Docker, Redis
+
+EXPERIENCE
+Node.js Backend Developer, Vertex Analytics (5 years)
+- Developed features using REST API. Reduced manual work by 15%.
+- Built features using Node.js. Reduced manual work by 59%.
+- Designed features using Node.js. Automated 37+ weekly tasks.
+
+PROJECTS
+- Developed a mobile app with JavaScript and documented the results.
+- Developed a web application with MongoDB and documented the results.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Greenfield University, 2015

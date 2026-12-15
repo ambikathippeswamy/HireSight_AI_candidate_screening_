@@ -1,0 +1,25 @@
+Name: Amrita Mehta
+Email: amrita.mehta343@example.com
+Phone: +91 9786626375
+Location: Ahmedabad
+
+PROFESSIONAL SUMMARY
+Python Developer with 1 years of experience in REST API and related tools.
+
+SKILLS
+REST API, Flask, SQL, Python, Docker
+
+EXPERIENCE
+Python Developer, Brightwave Systems (1 years)
+- Implemented features using SQL. Automated 45+ weekly tasks.
+- Created features using Flask. Automated 35+ weekly tasks.
+
+PROJECTS
+- Built an end-to-end mobile app using Python and presented it to the team.
+- Created a prototype with SQL and documented the results.
+
+EDUCATION
+Master of Computer Applications (MCA), Bright Valley Institute of Technology, 2014
+
+CERTIFICATIONS
+AWS Certified Cloud Practitioner

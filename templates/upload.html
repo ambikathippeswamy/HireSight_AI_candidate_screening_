@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% from "_macros.html" import skill_chips %}
+{% block title %}Upload resumes | HireSight{% endblock %}
+{% block content %}
+<div class="crumbs"><a href="{{ url_for('dashboard') }}">Overview</a> / {{ job['title'] }}</div>
+<div class="page-head"><div><h1>Upload resumes</h1><p class="sub">Screening for <b>{{ job['title'] }}</b></p>
+  <div style="margin-top:10px">{{ skill_chips(job['skills'], 10) }}</div></div>
+  <div class="actions"><a class="btn ghost" href="{{ url_for('job_candidates', job_id=job['id']) }}">View results</a></div></div>
+<div class="card" style="max-width:760px">
+  <form method="post" enctype="multipart/form-data" action="{{ url_for('upload_resumes', job_id=job['id']) }}">
+    <div class="field"><label for="resumes">Resumes (PDF, DOCX or TXT, up to 12 MB in total)</label>
+      <input id="resumes" type="file" name="resumes" accept=".pdf,.docx,.txt" multiple required>
+      <div class="hint">You can select many files at once. Each resume is scored against this job.</div></div>
+    <button class="btn" type="submit">Screen resumes</button>
+  </form>
+</div>
+{% endblock %}

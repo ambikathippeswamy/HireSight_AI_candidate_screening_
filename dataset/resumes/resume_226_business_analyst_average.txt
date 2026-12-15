@@ -1,0 +1,21 @@
+Name: Harsha Chandra
+Email: harsha.chandra226@example.com
+Phone: +91 7519419621
+Location: Kolkata
+
+PROFESSIONAL SUMMARY
+Business Analyst with 2 years of experience in Power BI and related tools.
+
+SKILLS
+Power BI, Excel, SQL, Jira, Agile
+
+EXPERIENCE
+Business Analyst, Helix Data (2 years)
+- Designed features using Power BI. Served 27+ users.
+- Developed features using SQL. Reduced manual work by 15%.
+
+PROJECTS
+- Designed an end-to-end data pipeline using Excel and presented it to the team.
+
+EDUCATION
+Bachelor of Commerce, Greenfield University, 2021

@@ -1,0 +1,26 @@
+Name: Swati Fernandes
+Email: swati.fernandes207@example.com
+Phone: +91 9982426048
+Location: Pune
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Python Developer opportunity. Keen to learn.
+
+SKILLS
+Python, Flask, REST API, Git, Django, Docker
+
+INTERNSHIP
+Intern, Vertex Analytics (6 months)
+- Designed features using Python. Cut processing time by 53%.
+- Designed features using REST API. Automated 35+ weekly tasks.
+- Implemented features using Python. Reduced manual work by 53%.
+
+PROJECTS
+- Created a Git based internal tool used by 232+ people.
+- Created a web application with Flask and documented the results.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Greenfield University, 2025
+
+CERTIFICATIONS
+Python for Everybody (Coursera)

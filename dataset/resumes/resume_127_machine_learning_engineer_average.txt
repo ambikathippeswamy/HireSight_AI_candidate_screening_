@@ -1,0 +1,26 @@
+Name: Aarav Hegde
+Email: aarav.hegde127@example.com
+Phone: +91 8608455225
+Location: Indore
+
+PROFESSIONAL SUMMARY
+Machine Learning Engineer with 4 years of experience in Python and related tools.
+
+SKILLS
+Python, TensorFlow, Deep Learning, Machine Learning, Jupyter, Docker
+
+EXPERIENCE
+Machine Learning Engineer, Brightwave Systems (4 years)
+- Built features using Python. Automated 48+ weekly tasks.
+- Developed features using Deep Learning. Reduced manual work by 43%.
+- Built features using Deep Learning. Reduced manual work by 27%.
+
+PROJECTS
+- Developed a Python based data pipeline used by 443+ people.
+- Designed a Deep Learning based automation tool used by 67+ people.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Sample University, 2023
+
+CERTIFICATIONS
+Microsoft PL-300

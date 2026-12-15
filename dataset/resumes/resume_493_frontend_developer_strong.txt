@@ -1,0 +1,25 @@
+Name: Swati Tiwari
+Email: swati.tiwari493@example.com
+Phone: +91 9693081523
+Location: Mumbai
+
+PROFESSIONAL SUMMARY
+Frontend Developer with 2 years of experience in JavaScript and related tools.
+
+SKILLS
+JavaScript, React, HTML, CSS, TypeScript, Redux, Figma, Tailwind CSS, Git
+
+EXPERIENCE
+Frontend Developer, Nimbus Labs (2 years)
+- Built features using JavaScript. Cut processing time by 27%.
+- Implemented features using JavaScript. Cut processing time by 51%.
+
+PROJECTS
+- Created a data pipeline with TypeScript and documented the results.
+- Created a JavaScript based web application used by 29+ people.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Northstar University, 2013
+
+CERTIFICATIONS
+AWS Certified Cloud Practitioner

@@ -1,0 +1,23 @@
+Name: Jyoti Kaur
+Email: jyoti.kaur403@example.com
+Phone: +91 8466525262
+Location: Mumbai
+
+PROFESSIONAL SUMMARY
+Machine Learning Engineer with 1 years of experience in TensorFlow and related tools.
+
+SKILLS
+TensorFlow, Scikit-learn, Deep Learning, Machine Learning, NumPy, SQL, Jupyter
+
+EXPERIENCE
+Machine Learning Engineer, Helix Data (1 years)
+- Developed features using NumPy. Improved performance by 15%.
+- Developed features using Scikit-learn. Reduced manual work by 28%.
+- Designed features using Scikit-learn. Reduced manual work by 24%.
+
+PROJECTS
+- Designed a web application with Deep Learning and documented the results.
+- Implemented a Machine Learning based dashboard used by 245+ people.
+
+EDUCATION
+B.Sc in Computer Science, Riverside College, 2023

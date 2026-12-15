@@ -1,0 +1,22 @@
+Name: Aishwarya Joshi
+Email: aishwarya.joshi272@example.com
+Phone: +91 8575144085
+Location: Chennai
+
+PROFESSIONAL SUMMARY
+Professional moving into Android Developer roles after a career in operations. Learning Android.
+
+SKILLS
+Android, Communication, Excel, Project management
+
+INTERNSHIP
+Intern, Aurora Infotech (6 months)
+- Built features using Android. Served 21+ users.
+- Created features using Android. Reduced manual work by 32%.
+- Designed features using Android. Improved performance by 50%.
+
+PROJECTS
+- Implemented a Android based report used by 406+ people.
+
+EDUCATION
+M.Tech in Computer Science, Sample University, 2014

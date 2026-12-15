@@ -1,0 +1,26 @@
+Name: Pallavi Pillai
+Email: pallavi.pillai318@example.com
+Phone: +91 7196879243
+Location: Pune
+
+PROFESSIONAL SUMMARY
+Node.js Backend Developer with 3 years of experience in REST API and related tools.
+
+SKILLS
+REST API, Express, MongoDB, Docker
+
+EXPERIENCE
+Node.js Backend Developer, Brightwave Systems (3 years)
+- Implemented features using REST API. Improved performance by 23%.
+- Designed features using REST API. Automated 48+ weekly tasks.
+- Implemented features using MongoDB. Served 28+ users.
+
+PROJECTS
+- Implemented a mobile app with MongoDB and documented the results.
+- Implemented a Express based mobile app used by 373+ people.
+
+EDUCATION
+Bachelor of Engineering in Electronics and Communication, Northstar University, 2014
+
+CERTIFICATIONS
+Certified Kubernetes Administrator (CKA)

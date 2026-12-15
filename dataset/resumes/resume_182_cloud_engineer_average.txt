@@ -1,0 +1,26 @@
+Name: Varun Ghosh
+Email: varun.ghosh182@example.com
+Phone: +91 9238123835
+Location: Indore
+
+PROFESSIONAL SUMMARY
+Cloud Engineer with 4 years of experience in Docker and related tools.
+
+SKILLS
+Docker, Linux, Python, Git, Kubernetes
+
+EXPERIENCE
+Cloud Engineer, Helix Data (4 years)
+- Created features using Docker. Improved performance by 49%.
+- Created features using Linux. Served 23+ users.
+- Created features using Python. Reduced manual work by 17%.
+
+PROJECTS
+- Built a data pipeline with Linux and documented the results.
+- Implemented an end-to-end web application using Linux and presented it to the team.
+
+EDUCATION
+B.Tech in Information Technology, Bright Valley Institute of Technology, 2020
+
+CERTIFICATIONS
+Google Data Analytics Certificate

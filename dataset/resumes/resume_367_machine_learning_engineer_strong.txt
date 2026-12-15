@@ -1,0 +1,22 @@
+Name: Rohit Tiwari
+Email: rohit.tiwari367@example.com
+Phone: +91 8376530322
+Location: Mumbai
+
+PROFESSIONAL SUMMARY
+Machine Learning Engineer with 4 years of experience in Python and related tools.
+
+SKILLS
+Python, Machine Learning, Deep Learning, TensorFlow, Scikit-learn, NumPy, Jupyter, SQL, Git, Pandas
+
+EXPERIENCE
+Machine Learning Engineer, Quantix Digital (4 years)
+- Implemented features using Deep Learning. Cut processing time by 39%.
+- Created features using NumPy. Served 55+ users.
+
+PROJECTS
+- Created a NumPy based data pipeline used by 308+ people.
+- Developed a web application with TensorFlow and documented the results.
+
+EDUCATION
+B.Sc in Computer Science, Bright Valley Institute of Technology, 2022

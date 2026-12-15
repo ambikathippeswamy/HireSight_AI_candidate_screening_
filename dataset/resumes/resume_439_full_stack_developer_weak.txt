@@ -1,0 +1,20 @@
+Name: Sahana Malhotra
+Email: sahana.malhotra439@example.com
+Phone: +91 7558812994
+Location: Pune
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Full Stack Developer opportunity. Keen to learn.
+
+SKILLS
+MongoDB, HTML, JavaScript, MS Office, Communication
+
+INTERNSHIP
+Short training programme at a local centre.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Bachelor of Engineering in Electronics and Communication, Hilltop College of Science, 2016

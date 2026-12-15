@@ -1,0 +1,24 @@
+Name: Mohan Chopra
+Email: mohan.chopra86@example.com
+Phone: +91 7607925385
+Location: Ahmedabad
+
+PROFESSIONAL SUMMARY
+Cybersecurity Analyst with 2 years of experience in Networking and related tools.
+
+SKILLS
+Networking, Linux, Security, SIEM, Python, Bash, Nmap
+
+EXPERIENCE
+Cybersecurity Analyst, Pinnacle Technologies (2 years)
+- Developed features using Networking. Automated 30+ weekly tasks.
+- Developed features using Python. Automated 58+ weekly tasks.
+- Implemented features using Security. Improved performance by 26%.
+
+PROJECTS
+- Implemented an end-to-end web application using Networking and presented it to the team.
+- Implemented a dashboard with Security and documented the results.
+- Developed a Networking based report used by 96+ people.
+
+EDUCATION
+M.Tech in Computer Science, Greenfield University, 2023

@@ -1,0 +1,24 @@
+Name: Pallavi Malhotra
+Email: pallavi.malhotra120@example.com
+Phone: +91 7357693266
+Location: Coimbatore
+
+PROFESSIONAL SUMMARY
+DevOps Engineer with 2 years of experience in Docker and related tools.
+
+SKILLS
+Docker, Kubernetes, Linux, Git, AWS, Terraform, Ansible, Grafana
+
+EXPERIENCE
+DevOps Engineer, Lumina Software (2 years)
+- Designed features using AWS. Automated 52+ weekly tasks.
+- Implemented features using Docker. Served 17+ users.
+- Built features using Terraform. Improved performance by 56%.
+
+PROJECTS
+- Designed a AWS based data pipeline used by 240+ people.
+- Designed a Git based web application used by 380+ people.
+- Developed a Kubernetes based internal tool used by 375+ people.
+
+EDUCATION
+Master of Computer Applications (MCA), Greenfield University, 2014

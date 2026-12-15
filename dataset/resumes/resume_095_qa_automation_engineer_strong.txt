@@ -1,0 +1,22 @@
+Name: Suresh Ghosh
+Email: suresh.ghosh95@example.com
+Phone: +91 7063774056
+Location: Jaipur
+
+PROFESSIONAL SUMMARY
+QA Automation Engineer with 4 years of experience in Selenium and related tools.
+
+SKILLS
+Selenium, Python, Testing, Git, SQL, Agile, Java, Postman
+
+EXPERIENCE
+QA Automation Engineer, Quantix Digital (4 years)
+- Built features using Selenium. Cut processing time by 28%.
+- Implemented features using Python. Served 60+ users.
+
+PROJECTS
+- Designed a Git based data pipeline used by 398+ people.
+- Developed an end-to-end web application using SQL and presented it to the team.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Bright Valley Institute of Technology, 2020

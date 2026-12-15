@@ -1,0 +1,23 @@
+Name: Gaurav Sharma
+Email: gaurav.sharma97@example.com
+Phone: +91 9396114262
+Location: Chandigarh
+
+PROFESSIONAL SUMMARY
+BI Developer with 3 years of experience in Power BI and related tools.
+
+SKILLS
+Power BI, SQL, DAX, Data Modeling, Excel, Communication, Tableau, Python, Azure
+
+EXPERIENCE
+BI Developer, Nimbus Labs (3 years)
+- Implemented features using Data Modeling. Improved performance by 38%.
+- Created features using SQL. Reduced manual work by 58%.
+- Implemented features using Power BI. Served 60+ users.
+
+PROJECTS
+- Built a Data Modeling based internal tool used by 499+ people.
+- Designed a mobile app with Data Modeling and documented the results.
+
+EDUCATION
+Bachelor of Science in Statistics, Lakeview College of Engineering, 2014

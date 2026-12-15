@@ -1,0 +1,20 @@
+Name: Sanjay Banerjee
+Email: sanjay.banerjee354@example.com
+Phone: +91 7962534889
+Location: Chennai
+
+PROFESSIONAL SUMMARY
+Business Analyst with 1 years of experience in Communication and related tools.
+
+SKILLS
+Communication, Java, Teamwork
+
+INTERNSHIP
+Two-week workshop on computer basics.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Master of Business Administration (MBA), Bright Valley Institute of Technology, 2017

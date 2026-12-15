@@ -1,0 +1,20 @@
+Name: Abhishek Sinha
+Email: abhishek.sinha492@example.com
+Phone: +91 7050749467
+Location: Chandigarh
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level NLP Engineer opportunity. Keen to learn.
+
+SKILLS
+NLP, C, HTML
+
+INTERNSHIP
+Short training programme at a local centre.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Diploma in Computer Applications, Sample Polytechnic, 2020

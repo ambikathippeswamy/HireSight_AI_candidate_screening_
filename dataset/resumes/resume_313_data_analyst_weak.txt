@@ -1,0 +1,20 @@
+Name: Nandini Sinha
+Email: nandini.sinha313@example.com
+Phone: +91 7451544661
+Location: Ahmedabad
+
+PROFESSIONAL SUMMARY
+Data Analyst with 1 years of experience in Power BI and related tools.
+
+SKILLS
+Power BI, Excel, HTML
+
+INTERNSHIP
+Two-week workshop on computer basics.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Diploma in Computer Applications, Sample Polytechnic, 2023

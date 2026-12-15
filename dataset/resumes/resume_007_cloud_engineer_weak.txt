@@ -1,0 +1,20 @@
+Name: Pooja Kamath
+Email: pooja.kamath7@example.com
+Phone: +91 8914460654
+Location: Kochi
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Cloud Engineer opportunity. Keen to learn.
+
+SKILLS
+Linux, Communication, HTML
+
+INTERNSHIP
+Two-week workshop on computer basics.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Diploma in Computer Applications, Sample Polytechnic, 2020

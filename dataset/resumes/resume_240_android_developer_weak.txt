@@ -1,0 +1,20 @@
+Name: Rohit Verma
+Email: rohit.verma240@example.com
+Phone: +91 7677880438
+Location: Hyderabad
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Android Developer opportunity. Keen to learn.
+
+SKILLS
+Java, C, Communication
+
+INTERNSHIP
+Short training programme at a local centre.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Master of Computer Applications (MCA), Bright Valley Institute of Technology, 2013

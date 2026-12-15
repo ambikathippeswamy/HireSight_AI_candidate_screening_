@@ -1,0 +1,22 @@
+Name: Pranav Verma
+Email: pranav.verma136@example.com
+Phone: +91 8179472524
+Location: Noida
+
+PROFESSIONAL SUMMARY
+MLOps Engineer with 4 years of experience in Kubernetes and related tools.
+
+SKILLS
+Kubernetes, AWS, Docker, Python, Prometheus, Terraform, Git
+
+EXPERIENCE
+MLOps Engineer, Vertex Analytics (4 years)
+- Created features using Python. Served 20+ users.
+- Created features using Docker. Automated 34+ weekly tasks.
+
+PROJECTS
+- Implemented a data pipeline with Kubernetes and documented the results.
+- Created an end-to-end data pipeline using Python and presented it to the team.
+
+EDUCATION
+B.Tech in Information Technology, Riverside College, 2014

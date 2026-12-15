@@ -1,0 +1,22 @@
+Name: Keerthi Pandey
+Email: keerthi.pandey249@example.com
+Phone: +91 7292597347
+Location: Gurugram
+
+PROFESSIONAL SUMMARY
+Cybersecurity Analyst with 2 years of experience in Networking and related tools.
+
+SKILLS
+Networking, SIEM, Security, Bash
+
+EXPERIENCE
+Cybersecurity Analyst, Nimbus Labs (2 years)
+- Built features using SIEM. Served 37+ users.
+- Built features using Security. Served 26+ users.
+- Designed features using Security. Automated 52+ weekly tasks.
+
+PROJECTS
+- Developed a SIEM based automation tool used by 233+ people.
+
+EDUCATION
+M.Tech in Computer Science, Sample University, 2015

@@ -1,0 +1,20 @@
+Name: Rohan Sinha
+Email: rohan.sinha113@example.com
+Phone: +91 8031597118
+Location: Hyderabad
+
+PROFESSIONAL SUMMARY
+Business Analyst with 1 years of experience in Excel and related tools.
+
+SKILLS
+Excel, C, Java
+
+INTERNSHIP
+Two-week workshop on computer basics.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Diploma in Computer Applications, Sample Polytechnic, 2020

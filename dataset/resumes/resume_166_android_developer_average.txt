@@ -1,0 +1,26 @@
+Name: Chaitra Bhat
+Email: chaitra.bhat166@example.com
+Phone: +91 7472911129
+Location: Gurugram
+
+PROFESSIONAL SUMMARY
+Android Developer with 1 years of experience in REST API and related tools.
+
+SKILLS
+REST API, Java, Git, Android, MVVM, SQLite, Jetpack Compose
+
+EXPERIENCE
+Android Developer, Skyline Apps (1 years)
+- Implemented features using REST API. Improved performance by 52%.
+- Developed features using Android. Reduced manual work by 48%.
+- Implemented features using REST API. Improved performance by 59%.
+
+PROJECTS
+- Implemented a REST API based mobile app used by 92+ people.
+- Built a data pipeline with Git and documented the results.
+
+EDUCATION
+M.Tech in Computer Science, Lakeview College of Engineering, 2017
+
+CERTIFICATIONS
+CompTIA Security+

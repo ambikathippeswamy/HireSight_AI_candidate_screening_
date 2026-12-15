@@ -1,0 +1,26 @@
+Name: Ishaan Rao
+Email: ishaan.rao489@example.com
+Phone: +91 7076610173
+Location: Noida
+
+PROFESSIONAL SUMMARY
+DevOps Engineer with 5 years of experience in Kubernetes and related tools.
+
+SKILLS
+Kubernetes, Git, Linux, Docker, Grafana
+
+EXPERIENCE
+DevOps Engineer, Pinnacle Technologies (5 years)
+- Created features using Docker. Reduced manual work by 49%.
+- Built features using Git. Improved performance by 33%.
+- Developed features using Linux. Served 28+ users.
+
+PROJECTS
+- Designed a Kubernetes based prototype used by 143+ people.
+- Built a dashboard with Docker and documented the results.
+
+EDUCATION
+Master of Computer Applications (MCA), Sample University, 2017
+
+CERTIFICATIONS
+Microsoft PL-300

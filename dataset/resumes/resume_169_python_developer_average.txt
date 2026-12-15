@@ -1,0 +1,22 @@
+Name: Tarun Prasad
+Email: tarun.prasad169@example.com
+Phone: +91 9540936888
+Location: Kochi
+
+PROFESSIONAL SUMMARY
+Python Developer with 2 years of experience in SQL and related tools.
+
+SKILLS
+SQL, Git, Flask, Pytest
+
+EXPERIENCE
+Python Developer, Aurora Infotech (2 years)
+- Designed features using Git. Served 22+ users.
+- Created features using Flask. Improved performance by 36%.
+- Implemented features using Flask. Automated 45+ weekly tasks.
+
+PROJECTS
+- Developed an end-to-end internal tool using SQL and presented it to the team.
+
+EDUCATION
+Master of Computer Applications (MCA), Lakeview College of Engineering, 2018

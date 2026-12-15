@@ -1,0 +1,23 @@
+Name: Pooja Das
+Email: pooja.das148@example.com
+Phone: +91 7594193897
+Location: Noida
+
+PROFESSIONAL SUMMARY
+Professional moving into Python Developer roles after a career in operations. Learning SQL.
+
+SKILLS
+SQL, Communication, Excel, Project management
+
+INTERNSHIP
+Intern, Nimbus Labs (6 months)
+- Implemented features using SQL. Cut processing time by 53%.
+- Designed features using SQL. Served 53+ users.
+- Implemented features using SQL. Automated 18+ weekly tasks.
+
+PROJECTS
+- Designed a web application with SQL and documented the results.
+- Developed an end-to-end mobile app using SQL and presented it to the team.
+
+EDUCATION
+B.Sc in Computer Science, Riverside College, 2022

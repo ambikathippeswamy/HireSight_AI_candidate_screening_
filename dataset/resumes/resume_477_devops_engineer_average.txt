@@ -1,0 +1,25 @@
+Name: Riya Nair
+Email: riya.nair477@example.com
+Phone: +91 9830937779
+Location: Kochi
+
+PROFESSIONAL SUMMARY
+DevOps Engineer with 2 years of experience in Kubernetes and related tools.
+
+SKILLS
+Kubernetes, Docker, Terraform, Linux, Ansible, Grafana, Prometheus
+
+EXPERIENCE
+DevOps Engineer, Aurora Infotech (2 years)
+- Built features using Kubernetes. Improved performance by 49%.
+- Designed features using Docker. Automated 36+ weekly tasks.
+- Created features using Linux. Cut processing time by 23%.
+
+PROJECTS
+- Implemented an end-to-end data pipeline using Kubernetes and presented it to the team.
+
+EDUCATION
+Master of Computer Applications (MCA), Northstar University, 2025
+
+CERTIFICATIONS
+freeCodeCamp Responsive Web Design

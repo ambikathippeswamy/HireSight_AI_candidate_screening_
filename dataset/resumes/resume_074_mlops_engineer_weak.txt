@@ -1,0 +1,20 @@
+Name: Lakshmi Das
+Email: lakshmi.das74@example.com
+Phone: +91 8045344146
+Location: Noida
+
+PROFESSIONAL SUMMARY
+MLOps Engineer with 1 years of experience in MLflow and related tools.
+
+SKILLS
+MLflow, Teamwork, Communication
+
+INTERNSHIP
+Short training programme at a local centre.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Bachelor of Engineering in Electronics and Communication, Hilltop College of Science, 2024

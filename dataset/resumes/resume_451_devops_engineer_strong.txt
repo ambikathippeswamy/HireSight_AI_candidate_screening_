@@ -1,0 +1,22 @@
+Name: Dinesh Rangan
+Email: dinesh.rangan451@example.com
+Phone: +91 8205855133
+Location: Kochi
+
+PROFESSIONAL SUMMARY
+DevOps Engineer with 6 years of experience in Docker and related tools.
+
+SKILLS
+Docker, Kubernetes, Linux, Git, AWS, Terraform, Grafana, Prometheus, Bash, Jenkins
+
+EXPERIENCE
+DevOps Engineer, Lumina Software (6 years)
+- Designed features using AWS. Improved performance by 42%.
+- Built features using Git. Reduced manual work by 18%.
+
+PROJECTS
+- Built an end-to-end automation tool using Linux and presented it to the team.
+- Created a data pipeline with Terraform and documented the results.
+
+EDUCATION
+Master of Computer Applications (MCA), Lakeview College of Engineering, 2024

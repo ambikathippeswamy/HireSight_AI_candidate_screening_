@@ -1,0 +1,24 @@
+Name: Naveen Banerjee
+Email: naveen.banerjee29@example.com
+Phone: +91 9989832353
+Location: Gurugram
+
+PROFESSIONAL SUMMARY
+Machine Learning Engineer with 5 years of experience in Python and related tools.
+
+SKILLS
+Python, Machine Learning, Deep Learning, TensorFlow, Scikit-learn, NumPy, Pandas, Docker
+
+EXPERIENCE
+Machine Learning Engineer, Nimbus Labs (5 years)
+- Developed features using TensorFlow. Automated 37+ weekly tasks.
+- Created features using TensorFlow. Served 15+ users.
+- Implemented features using Deep Learning. Reduced manual work by 57%.
+
+PROJECTS
+- Built a internal tool with Deep Learning and documented the results.
+- Designed a Deep Learning based dashboard used by 287+ people.
+- Designed an end-to-end web application using Machine Learning and presented it to the team.
+
+EDUCATION
+B.E. in Computer Science, Hilltop College of Science, 2015

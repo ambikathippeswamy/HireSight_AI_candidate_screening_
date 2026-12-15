@@ -1,0 +1,27 @@
+Name: Tanvi Shenoy
+Email: tanvi.shenoy101@example.com
+Phone: +91 8385179205
+Location: Kolkata
+
+PROFESSIONAL SUMMARY
+Cloud Engineer with 3 years of experience in AWS and related tools.
+
+SKILLS
+AWS, Terraform, Linux, Docker, Python, Ansible, Git
+
+EXPERIENCE
+Cloud Engineer, Nimbus Labs (3 years)
+- Created features using AWS. Cut processing time by 33%.
+- Built features using Linux. Reduced manual work by 20%.
+- Implemented features using AWS. Served 23+ users.
+
+PROJECTS
+- Built a data pipeline with AWS and documented the results.
+- Developed a prototype with Terraform and documented the results.
+- Developed a Docker based data pipeline used by 427+ people.
+
+EDUCATION
+B.Sc in Computer Science, Lakeview College of Engineering, 2025
+
+CERTIFICATIONS
+CompTIA Security+

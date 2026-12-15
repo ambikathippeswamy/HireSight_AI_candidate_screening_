@@ -1,0 +1,24 @@
+Name: Lokesh Das
+Email: lokesh.das186@example.com
+Phone: +91 9387814632
+Location: Hyderabad
+
+PROFESSIONAL SUMMARY
+Data Analyst with 2 years of experience in Python and related tools.
+
+SKILLS
+Python, Excel, SQL, Power BI, Data Analysis, Tableau, Matplotlib, Statistics
+
+EXPERIENCE
+Data Analyst, Quantix Digital (2 years)
+- Designed features using Excel. Improved performance by 41%.
+- Developed features using Excel. Cut processing time by 34%.
+
+PROJECTS
+- Implemented a report with Data Analysis and documented the results.
+
+EDUCATION
+Bachelor of Science in Statistics, Sample University, 2023
+
+CERTIFICATIONS
+CompTIA Security+

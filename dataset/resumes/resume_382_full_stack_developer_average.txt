@@ -1,0 +1,22 @@
+Name: Rohit Kaur
+Email: rohit.kaur382@example.com
+Phone: +91 8676148283
+Location: Pune
+
+PROFESSIONAL SUMMARY
+Full Stack Developer with 1 years of experience in Node.js and related tools.
+
+SKILLS
+Node.js, HTML, Git, MongoDB, Docker, SQL
+
+EXPERIENCE
+Full Stack Developer, Brightwave Systems (1 years)
+- Built features using MongoDB. Reduced manual work by 42%.
+- Implemented features using Git. Reduced manual work by 26%.
+
+PROJECTS
+- Built a web application with HTML and documented the results.
+- Built a Node.js based data pipeline used by 304+ people.
+
+EDUCATION
+Master of Computer Applications (MCA), Hilltop College of Science, 2018

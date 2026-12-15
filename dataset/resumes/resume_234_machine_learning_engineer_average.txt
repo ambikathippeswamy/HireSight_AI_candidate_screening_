@@ -1,0 +1,25 @@
+Name: Isha Nair
+Email: isha.nair234@example.com
+Phone: +91 7361052825
+Location: Pune
+
+PROFESSIONAL SUMMARY
+Machine Learning Engineer with 3 years of experience in TensorFlow and related tools.
+
+SKILLS
+TensorFlow, NumPy, Deep Learning, Scikit-learn, Machine Learning, SQL
+
+EXPERIENCE
+Machine Learning Engineer, Quantix Digital (3 years)
+- Created features using Machine Learning. Reduced manual work by 24%.
+- Created features using TensorFlow. Served 54+ users.
+- Implemented features using Machine Learning. Improved performance by 32%.
+
+PROJECTS
+- Developed a prototype with Scikit-learn and documented the results.
+
+EDUCATION
+Bachelor of Engineering in Electronics and Communication, Northstar University, 2025
+
+CERTIFICATIONS
+freeCodeCamp Responsive Web Design

@@ -1,0 +1,23 @@
+Name: Pooja Shetty
+Email: pooja.shetty242@example.com
+Phone: +91 9778390723
+Location: Hyderabad
+
+PROFESSIONAL SUMMARY
+DevOps Engineer with 2 years of experience in Kubernetes and related tools.
+
+SKILLS
+Kubernetes, Linux, Git, Terraform, Grafana
+
+EXPERIENCE
+DevOps Engineer, Cobalt Networks (2 years)
+- Implemented features using Linux. Cut processing time by 42%.
+- Built features using Linux. Improved performance by 27%.
+- Created features using Linux. Automated 34+ weekly tasks.
+
+PROJECTS
+- Designed an end-to-end mobile app using Linux and presented it to the team.
+- Built a Terraform based automation tool used by 77+ people.
+
+EDUCATION
+B.Sc in Computer Science, Northstar University, 2024

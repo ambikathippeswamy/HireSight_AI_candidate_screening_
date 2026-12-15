@@ -1,0 +1,24 @@
+Name: Sindhu Murthy
+Email: sindhu.murthy407@example.com
+Phone: +91 7626834267
+Location: Ahmedabad
+
+PROFESSIONAL SUMMARY
+BI Developer with 2 years of experience in Power BI and related tools.
+
+SKILLS
+Power BI, Data Modeling, SQL, Excel, SSIS, Azure
+
+EXPERIENCE
+BI Developer, Zenith Solutions (2 years)
+- Built features using Power BI. Served 15+ users.
+- Created features using Data Modeling. Served 17+ users.
+
+PROJECTS
+- Developed a prototype with Data Modeling and documented the results.
+
+EDUCATION
+Master of Business Administration (MBA), Bright Valley Institute of Technology, 2023
+
+CERTIFICATIONS
+CompTIA Security+

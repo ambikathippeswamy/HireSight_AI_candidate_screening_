@@ -1,0 +1,25 @@
+Name: Rohit Desai
+Email: rohit.desai438@example.com
+Phone: +91 7849172353
+Location: Chandigarh
+
+PROFESSIONAL SUMMARY
+QA Automation Engineer with 1 years of experience in Selenium and related tools.
+
+SKILLS
+Selenium, Python, Testing, Docker, Agile, Jenkins
+
+EXPERIENCE
+QA Automation Engineer, Nimbus Labs (1 years)
+- Developed features using Selenium. Improved performance by 44%.
+- Developed features using Testing. Automated 22+ weekly tasks.
+- Created features using Selenium. Served 51+ users.
+
+PROJECTS
+- Developed an end-to-end prototype using Python and presented it to the team.
+
+EDUCATION
+B.E. in Computer Science, Lakeview College of Engineering, 2016
+
+CERTIFICATIONS
+CompTIA Security+

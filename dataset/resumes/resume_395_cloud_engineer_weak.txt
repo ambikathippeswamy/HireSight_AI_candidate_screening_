@@ -1,0 +1,20 @@
+Name: Naveen Agarwal
+Email: naveen.agarwal395@example.com
+Phone: +91 7692242585
+Location: Delhi
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Cloud Engineer opportunity. Keen to learn.
+
+SKILLS
+Linux, Python, Teamwork, Communication
+
+INTERNSHIP
+Two-week workshop on computer basics.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+B.Tech in Information Technology, Bright Valley Institute of Technology, 2022

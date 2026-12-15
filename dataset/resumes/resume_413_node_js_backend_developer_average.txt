@@ -1,0 +1,22 @@
+Name: Vivek Patel
+Email: vivek.patel413@example.com
+Phone: +91 9312521006
+Location: Delhi
+
+PROFESSIONAL SUMMARY
+Node.js Backend Developer with 3 years of experience in REST API and related tools.
+
+SKILLS
+REST API, Node.js, Express, Redis, SQL
+
+EXPERIENCE
+Node.js Backend Developer, Aurora Infotech (3 years)
+- Created features using Express. Improved performance by 17%.
+- Built features using Node.js. Served 58+ users.
+- Designed features using Node.js. Served 24+ users.
+
+PROJECTS
+- Developed a data pipeline with Node.js and documented the results.
+
+EDUCATION
+Master of Computer Applications (MCA), Sample University, 2017

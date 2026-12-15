@@ -1,0 +1,24 @@
+Name: Vikram Verma
+Email: vikram.verma383@example.com
+Phone: +91 7396824976
+Location: Mumbai
+
+PROFESSIONAL SUMMARY
+Python Developer with 3 years of experience in Python and related tools.
+
+SKILLS
+Python, Flask, SQL, Git, REST API, MySQL, HTML, Linux
+
+EXPERIENCE
+Python Developer, Quantix Digital (3 years)
+- Created features using Git. Cut processing time by 35%.
+- Developed features using REST API. Reduced manual work by 10%.
+- Designed features using REST API. Automated 30+ weekly tasks.
+
+PROJECTS
+- Developed a data pipeline with SQL and documented the results.
+- Developed a dashboard with REST API and documented the results.
+- Created an end-to-end prototype using Git and presented it to the team.
+
+EDUCATION
+B.Tech in Information Technology, Bright Valley Institute of Technology, 2018

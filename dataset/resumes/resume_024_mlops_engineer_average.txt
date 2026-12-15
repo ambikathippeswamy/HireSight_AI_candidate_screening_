@@ -1,0 +1,22 @@
+Name: Deepa Iyer
+Email: deepa.iyer24@example.com
+Phone: +91 7634155573
+Location: Ahmedabad
+
+PROFESSIONAL SUMMARY
+MLOps Engineer with 4 years of experience in Docker and related tools.
+
+SKILLS
+Docker, MLflow, Kubernetes, Airflow
+
+EXPERIENCE
+MLOps Engineer, Brightwave Systems (4 years)
+- Created features using MLflow. Improved performance by 17%.
+- Developed features using MLflow. Cut processing time by 11%.
+- Developed features using Docker. Reduced manual work by 23%.
+
+PROJECTS
+- Developed a MLflow based mobile app used by 152+ people.
+
+EDUCATION
+B.E. in Computer Science, Hilltop College of Science, 2018

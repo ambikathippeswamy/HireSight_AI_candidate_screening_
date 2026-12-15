@@ -1,0 +1,20 @@
+Name: Anjali Bose
+Email: anjali.bose172@example.com
+Phone: +91 8786228843
+Location: Bengaluru
+
+PROFESSIONAL SUMMARY
+QA Automation Engineer with 1 years of experience in Python and related tools.
+
+SKILLS
+Python, HTML, Teamwork
+
+INTERNSHIP
+Short training programme at a local centre.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+B.E. in Computer Science, Greenfield University, 2018

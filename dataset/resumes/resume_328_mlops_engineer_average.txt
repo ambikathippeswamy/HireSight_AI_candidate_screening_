@@ -1,0 +1,26 @@
+Name: Neha Fernandes
+Email: neha.fernandes328@example.com
+Phone: +91 9140156004
+Location: Coimbatore
+
+PROFESSIONAL SUMMARY
+MLOps Engineer with 3 years of experience in AWS and related tools.
+
+SKILLS
+AWS, Kubernetes, Docker, Prometheus
+
+EXPERIENCE
+MLOps Engineer, Quantix Digital (3 years)
+- Created features using Kubernetes. Served 26+ users.
+- Built features using Docker. Improved performance by 37%.
+- Developed features using Docker. Improved performance by 29%.
+
+PROJECTS
+- Developed an end-to-end internal tool using AWS and presented it to the team.
+- Developed a data pipeline with Docker and documented the results.
+
+EDUCATION
+B.Tech in Information Technology, Greenfield University, 2020
+
+CERTIFICATIONS
+Python for Everybody (Coursera)

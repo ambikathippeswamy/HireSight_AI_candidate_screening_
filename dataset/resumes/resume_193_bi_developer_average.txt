@@ -1,0 +1,21 @@
+Name: Chaitra Prasad
+Email: chaitra.prasad193@example.com
+Phone: +91 8771136361
+Location: Noida
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level BI Developer opportunity. Keen to learn.
+
+SKILLS
+SQL, Excel, Data Modeling, Power BI, Communication, Tableau, Python
+
+INTERNSHIP
+Intern, Quantix Digital (6 months)
+- Developed features using Data Modeling. Served 41+ users.
+- Built features using Excel. Cut processing time by 24%.
+
+PROJECTS
+- Created a Power BI based mobile app used by 182+ people.
+
+EDUCATION
+Master of Business Administration (MBA), Sample University, 2017

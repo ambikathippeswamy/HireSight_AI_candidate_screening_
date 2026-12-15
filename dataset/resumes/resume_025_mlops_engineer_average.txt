@@ -1,0 +1,22 @@
+Name: Priya Naidu
+Email: priya.naidu25@example.com
+Phone: +91 7676638943
+Location: Bengaluru
+
+PROFESSIONAL SUMMARY
+MLOps Engineer with 4 years of experience in Kubernetes and related tools.
+
+SKILLS
+Kubernetes, MLflow, Python, Linux, Jenkins, Terraform
+
+EXPERIENCE
+MLOps Engineer, Aurora Infotech (4 years)
+- Built features using Kubernetes. Automated 54+ weekly tasks.
+- Implemented features using Python. Served 26+ users.
+- Implemented features using MLflow. Reduced manual work by 41%.
+
+PROJECTS
+- Developed a report with Kubernetes and documented the results.
+
+EDUCATION
+Bachelor of Engineering in Electronics and Communication, Riverside College, 2018

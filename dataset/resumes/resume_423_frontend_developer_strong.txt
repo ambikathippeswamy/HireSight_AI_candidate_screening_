@@ -1,0 +1,26 @@
+Name: Akash Shetty
+Email: akash.shetty423@example.com
+Phone: +91 8163417075
+Location: Ahmedabad
+
+PROFESSIONAL SUMMARY
+Frontend Developer with 4 years of experience in JavaScript and related tools.
+
+SKILLS
+JavaScript, React, HTML, CSS, TypeScript, Git, Redux, Figma, Jest
+
+EXPERIENCE
+Frontend Developer, Nimbus Labs (4 years)
+- Developed features using TypeScript. Automated 31+ weekly tasks.
+- Created features using TypeScript. Reduced manual work by 12%.
+
+PROJECTS
+- Built a HTML based mobile app used by 90+ people.
+- Built a dashboard with React and documented the results.
+- Implemented a report with CSS and documented the results.
+
+EDUCATION
+Bachelor of Engineering in Electronics and Communication, Hilltop College of Science, 2025
+
+CERTIFICATIONS
+Certified Kubernetes Administrator (CKA)

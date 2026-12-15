@@ -1,0 +1,26 @@
+Name: Swati Kulkarni
+Email: swati.kulkarni128@example.com
+Phone: +91 8240858937
+Location: Hyderabad
+
+PROFESSIONAL SUMMARY
+NLP Engineer with 3 years of experience in PyTorch and related tools.
+
+SKILLS
+PyTorch, Pandas, Deep Learning, NLP, Python, NLTK
+
+EXPERIENCE
+NLP Engineer, Aurora Infotech (3 years)
+- Created features using NLP. Improved performance by 33%.
+- Implemented features using Python. Served 28+ users.
+- Created features using Deep Learning. Served 24+ users.
+
+PROJECTS
+- Implemented a NLP based prototype used by 332+ people.
+- Built an end-to-end report using PyTorch and presented it to the team.
+
+EDUCATION
+M.Tech in Computer Science, Greenfield University, 2018
+
+CERTIFICATIONS
+freeCodeCamp Responsive Web Design

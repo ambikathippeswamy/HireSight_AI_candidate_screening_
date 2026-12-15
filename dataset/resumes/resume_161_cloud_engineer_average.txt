@@ -1,0 +1,21 @@
+Name: Nikhil Mehta
+Email: nikhil.mehta161@example.com
+Phone: +91 8529742420
+Location: Jaipur
+
+PROFESSIONAL SUMMARY
+Cloud Engineer with 3 years of experience in Linux and related tools.
+
+SKILLS
+Linux, Terraform, Python, Docker, Git
+
+EXPERIENCE
+Cloud Engineer, Pinnacle Technologies (3 years)
+- Created features using Docker. Automated 53+ weekly tasks.
+- Designed features using Python. Served 41+ users.
+
+PROJECTS
+- Designed a internal tool with Python and documented the results.
+
+EDUCATION
+B.Tech in Information Technology, Northstar University, 2023

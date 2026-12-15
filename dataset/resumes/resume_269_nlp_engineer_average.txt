@@ -1,0 +1,22 @@
+Name: Manoj Kulkarni
+Email: manoj.kulkarni269@example.com
+Phone: +91 7603017228
+Location: Delhi
+
+PROFESSIONAL SUMMARY
+NLP Engineer with 5 years of experience in Deep Learning and related tools.
+
+SKILLS
+Deep Learning, PyTorch, NLP, Python, Docker, Transformers, Git, Scikit-learn
+
+EXPERIENCE
+NLP Engineer, Lumina Software (5 years)
+- Built features using Docker. Reduced manual work by 10%.
+- Implemented features using Python. Served 60+ users.
+
+PROJECTS
+- Developed a NLP based report used by 462+ people.
+- Designed an end-to-end data pipeline using Deep Learning and presented it to the team.
+
+EDUCATION
+B.Tech in Information Technology, Sample University, 2020

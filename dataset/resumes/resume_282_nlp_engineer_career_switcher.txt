@@ -1,0 +1,26 @@
+Name: Swati Banerjee
+Email: swati.banerjee282@example.com
+Phone: +91 9262712495
+Location: Mumbai
+
+PROFESSIONAL SUMMARY
+Professional moving into NLP Engineer roles after a career in operations. Learning NLP.
+
+SKILLS
+NLP, Deep Learning, Communication, Excel, Project management
+
+INTERNSHIP
+Intern, Quantix Digital (6 months)
+- Implemented features using Deep Learning. Cut processing time by 14%.
+- Created features using Deep Learning. Improved performance by 20%.
+- Developed features using NLP. Improved performance by 28%.
+
+PROJECTS
+- Built an end-to-end internal tool using NLP and presented it to the team.
+- Built an end-to-end mobile app using NLP and presented it to the team.
+
+EDUCATION
+Master of Computer Applications (MCA), Riverside College, 2018
+
+CERTIFICATIONS
+AWS Certified Cloud Practitioner

@@ -1,0 +1,26 @@
+Name: Pooja Shenoy
+Email: pooja.shenoy125@example.com
+Phone: +91 7013538504
+Location: Indore
+
+PROFESSIONAL SUMMARY
+Data Analyst with 1 years of experience in Pandas and related tools.
+
+SKILLS
+Pandas, SQL, Power BI, Python, Excel, Matplotlib, Tableau
+
+EXPERIENCE
+Data Analyst, Quantix Digital (1 years)
+- Built features using Power BI. Reduced manual work by 47%.
+- Implemented features using Excel. Served 52+ users.
+- Built features using Power BI. Improved performance by 45%.
+
+PROJECTS
+- Created a Power BI based prototype used by 354+ people.
+- Created a Pandas based report used by 491+ people.
+
+EDUCATION
+Bachelor of Science in Statistics, Lakeview College of Engineering, 2015
+
+CERTIFICATIONS
+AWS Certified Cloud Practitioner

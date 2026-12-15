@@ -1,0 +1,21 @@
+Name: Sagar Nair
+Email: sagar.nair210@example.com
+Phone: +91 8581815014
+Location: Mysuru
+
+PROFESSIONAL SUMMARY
+QA Automation Engineer with 2 years of experience in Python and related tools.
+
+SKILLS
+Python, Selenium, Git, Jenkins, Agile
+
+EXPERIENCE
+QA Automation Engineer, Quantix Digital (2 years)
+- Implemented features using Selenium. Served 19+ users.
+- Built features using Python. Served 48+ users.
+
+PROJECTS
+- Developed a Git based automation tool used by 324+ people.
+
+EDUCATION
+M.Tech in Computer Science, Lakeview College of Engineering, 2020

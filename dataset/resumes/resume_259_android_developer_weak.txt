@@ -1,0 +1,20 @@
+Name: Rohan Nair
+Email: rohan.nair259@example.com
+Phone: +91 8453756848
+Location: Kochi
+
+PROFESSIONAL SUMMARY
+Android Developer with 1 years of experience in Git and related tools.
+
+SKILLS
+Git, MS Office, C
+
+INTERNSHIP
+Short training programme at a local centre.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+B.E. in Computer Science, Riverside College, 2012

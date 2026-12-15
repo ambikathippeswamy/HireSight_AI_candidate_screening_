@@ -1,0 +1,26 @@
+Name: Dinesh Gowda
+Email: dinesh.gowda129@example.com
+Phone: +91 7342720238
+Location: Jaipur
+
+PROFESSIONAL SUMMARY
+Frontend Developer with 3 years of experience in JavaScript and related tools.
+
+SKILLS
+JavaScript, React, TypeScript, CSS, Redux
+
+EXPERIENCE
+Frontend Developer, Vertex Analytics (3 years)
+- Implemented features using JavaScript. Reduced manual work by 33%.
+- Developed features using React. Served 34+ users.
+- Developed features using React. Cut processing time by 28%.
+
+PROJECTS
+- Implemented a CSS based automation tool used by 232+ people.
+- Implemented a internal tool with React and documented the results.
+
+EDUCATION
+B.Tech in Information Technology, Sample University, 2013
+
+CERTIFICATIONS
+Python for Everybody (Coursera)

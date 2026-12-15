@@ -1,0 +1,21 @@
+Name: Aarav Verma
+Email: aarav.verma243@example.com
+Phone: +91 8741956593
+Location: Coimbatore
+
+PROFESSIONAL SUMMARY
+Machine Learning Engineer with 4 years of experience in TensorFlow and related tools.
+
+SKILLS
+TensorFlow, NumPy, Machine Learning, Scikit-learn, SQL, Git
+
+EXPERIENCE
+Machine Learning Engineer, Cobalt Networks (4 years)
+- Implemented features using Machine Learning. Cut processing time by 58%.
+- Created features using TensorFlow. Served 23+ users.
+
+PROJECTS
+- Created an end-to-end web application using Machine Learning and presented it to the team.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Hilltop College of Science, 2023

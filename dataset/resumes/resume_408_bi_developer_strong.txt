@@ -1,0 +1,26 @@
+Name: Vivek Bhat
+Email: vivek.bhat408@example.com
+Phone: +91 7934583860
+Location: Pune
+
+PROFESSIONAL SUMMARY
+BI Developer with 1 years of experience in Power BI and related tools.
+
+SKILLS
+Power BI, SQL, DAX, Data Modeling, Excel, Communication, SSIS, Tableau, Python
+
+EXPERIENCE
+BI Developer, Nimbus Labs (1 years)
+- Built features using DAX. Improved performance by 25%.
+- Created features using Power BI. Served 41+ users.
+- Created features using SQL. Automated 48+ weekly tasks.
+
+PROJECTS
+- Developed a mobile app with SQL and documented the results.
+- Created a Data Modeling based prototype used by 46+ people.
+
+EDUCATION
+Master of Business Administration (MBA), Hilltop College of Science, 2021
+
+CERTIFICATIONS
+Google Data Analytics Certificate

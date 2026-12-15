@@ -1,0 +1,20 @@
+Name: Anjali Sharma
+Email: anjali.sharma335@example.com
+Phone: +91 9531679171
+Location: Ahmedabad
+
+PROFESSIONAL SUMMARY
+Android Developer with 1 years of experience in Git and related tools.
+
+SKILLS
+Git, Communication
+
+INTERNSHIP
+Short training programme at a local centre.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+M.Tech in Computer Science, Sample University, 2018

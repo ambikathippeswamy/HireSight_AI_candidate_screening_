@@ -1,0 +1,22 @@
+Name: Vikram Kulkarni
+Email: vikram.kulkarni171@example.com
+Phone: +91 8864663397
+Location: Chennai
+
+PROFESSIONAL SUMMARY
+Frontend Developer with 4 years of experience in JavaScript and related tools.
+
+SKILLS
+JavaScript, React, HTML, CSS, TypeScript, Jest, Redux, Figma
+
+EXPERIENCE
+Frontend Developer, Cobalt Networks (4 years)
+- Designed features using CSS. Reduced manual work by 13%.
+- Created features using HTML. Improved performance by 33%.
+
+PROJECTS
+- Built a TypeScript based report used by 27+ people.
+- Developed a prototype with HTML and documented the results.
+
+EDUCATION
+B.E. in Computer Science, Riverside College, 2015

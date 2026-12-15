@@ -1,0 +1,22 @@
+Name: Sneha Murthy
+Email: sneha.murthy190@example.com
+Phone: +91 7607093110
+Location: Kochi
+
+PROFESSIONAL SUMMARY
+Cybersecurity Analyst with 3 years of experience in Python and related tools.
+
+SKILLS
+Python, Linux, Networking, Nmap
+
+EXPERIENCE
+Cybersecurity Analyst, Helix Data (3 years)
+- Created features using Linux. Served 28+ users.
+- Designed features using Linux. Reduced manual work by 20%.
+- Designed features using Linux. Served 20+ users.
+
+PROJECTS
+- Designed a dashboard with Networking and documented the results.
+
+EDUCATION
+Bachelor of Engineering in Electronics and Communication, Bright Valley Institute of Technology, 2012

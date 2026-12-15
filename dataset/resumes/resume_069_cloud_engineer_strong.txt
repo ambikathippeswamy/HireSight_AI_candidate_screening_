@@ -1,0 +1,26 @@
+Name: Divya Nair
+Email: divya.nair69@example.com
+Phone: +91 7769994541
+Location: Mumbai
+
+PROFESSIONAL SUMMARY
+Cloud Engineer with 3 years of experience in AWS and related tools.
+
+SKILLS
+AWS, Terraform, Linux, Docker, Python, Kubernetes, Ansible, Bash
+
+EXPERIENCE
+Cloud Engineer, Zenith Solutions (3 years)
+- Implemented features using Linux. Cut processing time by 42%.
+- Developed features using Docker. Automated 26+ weekly tasks.
+- Built features using Docker. Automated 56+ weekly tasks.
+
+PROJECTS
+- Developed a Python based internal tool used by 131+ people.
+- Created an end-to-end web application using Docker and presented it to the team.
+
+EDUCATION
+M.Tech in Computer Science, Riverside College, 2016
+
+CERTIFICATIONS
+Python for Everybody (Coursera)

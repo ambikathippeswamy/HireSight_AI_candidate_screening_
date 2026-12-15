@@ -1,0 +1,22 @@
+Name: Aarav Bose
+Email: aarav.bose201@example.com
+Phone: +91 7822240685
+Location: Chennai
+
+PROFESSIONAL SUMMARY
+MLOps Engineer with 5 years of experience in Python and related tools.
+
+SKILLS
+Python, Docker, Kubernetes, MLflow, AWS, Airflow, Git, Linux, Jenkins
+
+EXPERIENCE
+MLOps Engineer, Aurora Infotech (5 years)
+- Designed features using AWS. Improved performance by 26%.
+- Built features using AWS. Automated 49+ weekly tasks.
+
+PROJECTS
+- Created a Docker based prototype used by 154+ people.
+- Designed an end-to-end web application using Kubernetes and presented it to the team.
+
+EDUCATION
+B.Tech in Information Technology, Hilltop College of Science, 2014

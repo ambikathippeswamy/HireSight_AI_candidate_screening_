@@ -1,0 +1,21 @@
+Name: Neha Chopra
+Email: neha.chopra284@example.com
+Phone: +91 8683667806
+Location: Pune
+
+PROFESSIONAL SUMMARY
+Full Stack Developer with 5 years of experience in JavaScript and related tools.
+
+SKILLS
+JavaScript, React, Node.js, MongoDB, HTML, CSS, Git, Redux, Docker
+
+EXPERIENCE
+Full Stack Developer, Helix Data (5 years)
+- Created features using React. Served 48+ users.
+- Developed features using MongoDB. Automated 51+ weekly tasks.
+
+PROJECTS
+- Developed a MongoDB based report used by 92+ people.
+
+EDUCATION
+B.E. in Computer Science, Lakeview College of Engineering, 2017

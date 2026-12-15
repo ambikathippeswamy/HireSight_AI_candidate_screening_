@@ -1,0 +1,27 @@
+Name: Abhishek Reddy
+Email: abhishek.reddy389@example.com
+Phone: +91 8120065571
+Location: Pune
+
+PROFESSIONAL SUMMARY
+NLP Engineer with 4 years of experience in Python and related tools.
+
+SKILLS
+Python, NLP, PyTorch, Deep Learning, Pandas, Docker, Scikit-learn, Git, spaCy
+
+EXPERIENCE
+NLP Engineer, Helix Data (4 years)
+- Built features using Docker. Improved performance by 49%.
+- Designed features using NLP. Reduced manual work by 56%.
+- Developed features using Pandas. Reduced manual work by 40%.
+
+PROJECTS
+- Created a Python based mobile app used by 213+ people.
+- Developed a PyTorch based report used by 266+ people.
+- Developed an end-to-end mobile app using NLP and presented it to the team.
+
+EDUCATION
+Bachelor of Engineering in Electronics and Communication, Northstar University, 2017
+
+CERTIFICATIONS
+AWS Certified Cloud Practitioner

@@ -1,0 +1,20 @@
+Name: Aishwarya Chandra
+Email: aishwarya.chandra255@example.com
+Phone: +91 7361120939
+Location: Mysuru
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Cloud Engineer opportunity. Keen to learn.
+
+SKILLS
+Linux, Docker, HTML
+
+INTERNSHIP
+Short training programme at a local centre.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+B.Sc in Computer Science, Hilltop College of Science, 2023

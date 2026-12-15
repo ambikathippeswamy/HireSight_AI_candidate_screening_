@@ -1,0 +1,26 @@
+Name: Aditya Thakur
+Email: aditya.thakur149@example.com
+Phone: +91 7908573331
+Location: Mumbai
+
+PROFESSIONAL SUMMARY
+MLOps Engineer with 5 years of experience in Python and related tools.
+
+SKILLS
+Python, Docker, Kubernetes, MLflow, AWS, Prometheus, Git, Linux
+
+EXPERIENCE
+MLOps Engineer, Brightwave Systems (5 years)
+- Developed features using MLflow. Reduced manual work by 28%.
+- Designed features using Kubernetes. Improved performance by 14%.
+
+PROJECTS
+- Built an end-to-end automation tool using Docker and presented it to the team.
+- Designed an end-to-end automation tool using MLflow and presented it to the team.
+- Created a Kubernetes based internal tool used by 488+ people.
+
+EDUCATION
+B.Tech in Information Technology, Sample University, 2020
+
+CERTIFICATIONS
+Google Data Analytics Certificate

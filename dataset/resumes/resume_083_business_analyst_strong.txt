@@ -1,0 +1,22 @@
+Name: Meera Murthy
+Email: meera.murthy83@example.com
+Phone: +91 7213110881
+Location: Jaipur
+
+PROFESSIONAL SUMMARY
+Business Analyst with 4 years of experience in SQL and related tools.
+
+SKILLS
+SQL, Excel, Power BI, Requirements Gathering, Communication, Agile, Python, Jira, Process mapping
+
+EXPERIENCE
+Business Analyst, Orbit Cloud (4 years)
+- Built features using Power BI. Served 59+ users.
+- Developed features using SQL. Served 46+ users.
+
+PROJECTS
+- Created an end-to-end internal tool using SQL and presented it to the team.
+- Created a Requirements Gathering based prototype used by 152+ people.
+
+EDUCATION
+Bachelor of Business Administration, Lakeview College of Engineering, 2021

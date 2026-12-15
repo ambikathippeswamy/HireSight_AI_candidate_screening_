@@ -1,0 +1,23 @@
+Name: Yash Malhotra
+Email: yash.malhotra28@example.com
+Phone: +91 8767494368
+Location: Indore
+
+PROFESSIONAL SUMMARY
+Business Analyst with 6 years of experience in SQL and related tools.
+
+SKILLS
+SQL, Excel, Power BI, Requirements Gathering, Communication, Tableau, Agile, Process mapping, Jira
+
+EXPERIENCE
+Business Analyst, Vertex Analytics (6 years)
+- Implemented features using Requirements Gathering. Served 22+ users.
+- Built features using Excel. Automated 28+ weekly tasks.
+- Developed features using Excel. Reduced manual work by 13%.
+
+PROJECTS
+- Implemented an end-to-end prototype using SQL and presented it to the team.
+- Designed a dashboard with Excel and documented the results.
+
+EDUCATION
+Bachelor of Commerce, Hilltop College of Science, 2017

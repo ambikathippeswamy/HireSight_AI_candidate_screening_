@@ -1,0 +1,24 @@
+Name: Vikram Gupta
+Email: vikram.gupta499@example.com
+Phone: +91 8625153539
+Location: Chennai
+
+PROFESSIONAL SUMMARY
+Professional moving into Business Analyst roles after a career in operations. Learning Communication.
+
+SKILLS
+Communication, Communication, Excel, Project management
+
+INTERNSHIP
+Intern, Helix Data (6 months)
+- Built features using Communication. Served 33+ users.
+- Implemented features using Communication. Improved performance by 16%.
+
+PROJECTS
+- Developed a dashboard with Communication and documented the results.
+
+EDUCATION
+B.E. in Computer Science, Riverside College, 2015
+
+CERTIFICATIONS
+Microsoft PL-300

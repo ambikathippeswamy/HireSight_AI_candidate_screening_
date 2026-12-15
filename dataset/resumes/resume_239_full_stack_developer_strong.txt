@@ -1,0 +1,25 @@
+Name: Lokesh Tiwari
+Email: lokesh.tiwari239@example.com
+Phone: +91 7657648319
+Location: Delhi
+
+PROFESSIONAL SUMMARY
+Full Stack Developer with 4 years of experience in JavaScript and related tools.
+
+SKILLS
+JavaScript, React, Node.js, MongoDB, HTML, CSS, Git, Docker, SQL, Express
+
+EXPERIENCE
+Full Stack Developer, Pinnacle Technologies (4 years)
+- Developed features using CSS. Reduced manual work by 42%.
+- Designed features using React. Improved performance by 42%.
+
+PROJECTS
+- Created a Node.js based dashboard used by 73+ people.
+- Created a report with CSS and documented the results.
+
+EDUCATION
+Bachelor of Engineering in Electronics and Communication, Sample University, 2020
+
+CERTIFICATIONS
+CompTIA Security+

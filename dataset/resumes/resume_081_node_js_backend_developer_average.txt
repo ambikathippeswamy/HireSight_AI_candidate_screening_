@@ -1,0 +1,21 @@
+Name: Aarav Nair
+Email: aarav.nair81@example.com
+Phone: +91 7347298905
+Location: Kolkata
+
+PROFESSIONAL SUMMARY
+Node.js Backend Developer with 3 years of experience in REST API and related tools.
+
+SKILLS
+REST API, MongoDB, JavaScript, Node.js, Redis, Docker
+
+EXPERIENCE
+Node.js Backend Developer, Pinnacle Technologies (3 years)
+- Built features using Node.js. Cut processing time by 54%.
+- Developed features using Node.js. Improved performance by 55%.
+
+PROJECTS
+- Built a web application with Node.js and documented the results.
+
+EDUCATION
+B.E. in Computer Science, Riverside College, 2025

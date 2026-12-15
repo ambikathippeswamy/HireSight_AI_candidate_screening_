@@ -1,0 +1,23 @@
+Name: Akash Banerjee
+Email: akash.banerjee224@example.com
+Phone: +91 7697865445
+Location: Bengaluru
+
+PROFESSIONAL SUMMARY
+Machine Learning Engineer with 3 years of experience in Python and related tools.
+
+SKILLS
+Python, Machine Learning, Deep Learning, TensorFlow, Scikit-learn, NumPy, SQL, Jupyter
+
+EXPERIENCE
+Machine Learning Engineer, Brightwave Systems (3 years)
+- Developed features using Python. Automated 33+ weekly tasks.
+- Implemented features using TensorFlow. Reduced manual work by 19%.
+
+PROJECTS
+- Built an end-to-end data pipeline using Python and presented it to the team.
+- Built a Scikit-learn based mobile app used by 296+ people.
+- Created an end-to-end prototype using TensorFlow and presented it to the team.
+
+EDUCATION
+B.E. in Computer Science, Lakeview College of Engineering, 2024

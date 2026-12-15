@@ -1,0 +1,25 @@
+Name: Madhuri Saxena
+Email: madhuri.saxena184@example.com
+Phone: +91 8039657338
+Location: Coimbatore
+
+PROFESSIONAL SUMMARY
+Frontend Developer with 3 years of experience in React and related tools.
+
+SKILLS
+React, JavaScript, TypeScript, HTML, Jest, Git, Tailwind CSS
+
+EXPERIENCE
+Frontend Developer, Aurora Infotech (3 years)
+- Created features using TypeScript. Served 50+ users.
+- Created features using HTML. Served 24+ users.
+
+PROJECTS
+- Designed a TypeScript based dashboard used by 159+ people.
+- Built an end-to-end dashboard using HTML and presented it to the team.
+
+EDUCATION
+M.Tech in Computer Science, Sample University, 2025
+
+CERTIFICATIONS
+Google Data Analytics Certificate

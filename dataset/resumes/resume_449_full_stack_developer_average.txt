@@ -1,0 +1,24 @@
+Name: Lakshmi Reddy
+Email: lakshmi.reddy449@example.com
+Phone: +91 9709415004
+Location: Kolkata
+
+PROFESSIONAL SUMMARY
+Full Stack Developer with 3 years of experience in Node.js and related tools.
+
+SKILLS
+Node.js, MongoDB, HTML, CSS, React, Express
+
+EXPERIENCE
+Full Stack Developer, Vertex Analytics (3 years)
+- Implemented features using Node.js. Automated 33+ weekly tasks.
+- Created features using CSS. Improved performance by 24%.
+
+PROJECTS
+- Built an end-to-end mobile app using React and presented it to the team.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Hilltop College of Science, 2020
+
+CERTIFICATIONS
+freeCodeCamp Responsive Web Design

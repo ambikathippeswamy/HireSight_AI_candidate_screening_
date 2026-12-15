@@ -1,0 +1,21 @@
+Name: Tarun Sinha
+Email: tarun.sinha422@example.com
+Phone: +91 9591781133
+Location: Mumbai
+
+PROFESSIONAL SUMMARY
+Full Stack Developer with 2 years of experience in JavaScript and related tools.
+
+SKILLS
+JavaScript, React, Node.js, MongoDB, HTML, CSS, Git, SQL, REST API, Docker
+
+EXPERIENCE
+Full Stack Developer, Brightwave Systems (2 years)
+- Built features using React. Reduced manual work by 18%.
+- Designed features using JavaScript. Improved performance by 50%.
+
+PROJECTS
+- Built an end-to-end web application using MongoDB and presented it to the team.
+
+EDUCATION
+Bachelor of Engineering in Electronics and Communication, Riverside College, 2019

@@ -1,0 +1,21 @@
+Name: Tanvi Kumar
+Email: tanvi.kumar209@example.com
+Phone: +91 8574825925
+Location: Mumbai
+
+PROFESSIONAL SUMMARY
+Cloud Engineer with 7 years of experience in AWS and related tools.
+
+SKILLS
+AWS, Terraform, Linux, Docker, Python, Networking, Git, Bash, Kubernetes
+
+EXPERIENCE
+Cloud Engineer, Cobalt Networks (7 years)
+- Designed features using Docker. Automated 19+ weekly tasks.
+- Created features using Docker. Automated 13+ weekly tasks.
+
+PROJECTS
+- Implemented a Linux based internal tool used by 301+ people.
+
+EDUCATION
+M.Tech in Computer Science, Lakeview College of Engineering, 2012

@@ -1,0 +1,25 @@
+Name: Deepa Sinha
+Email: deepa.sinha352@example.com
+Phone: +91 7196399846
+Location: Chennai
+
+PROFESSIONAL SUMMARY
+NLP Engineer with 2 years of experience in Python and related tools.
+
+SKILLS
+Python, NLP, PyTorch, Deep Learning, Pandas, Docker, spaCy, Scikit-learn
+
+EXPERIENCE
+NLP Engineer, Lumina Software (2 years)
+- Created features using Python. Automated 12+ weekly tasks.
+- Built features using Deep Learning. Improved performance by 25%.
+- Developed features using PyTorch. Improved performance by 46%.
+
+PROJECTS
+- Developed an end-to-end data pipeline using Deep Learning and presented it to the team.
+
+EDUCATION
+B.Sc in Computer Science, Lakeview College of Engineering, 2021
+
+CERTIFICATIONS
+CompTIA Security+

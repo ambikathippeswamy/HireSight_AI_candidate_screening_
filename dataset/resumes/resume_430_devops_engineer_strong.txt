@@ -1,0 +1,26 @@
+Name: Deepa Gowda
+Email: deepa.gowda430@example.com
+Phone: +91 7807891240
+Location: Hyderabad
+
+PROFESSIONAL SUMMARY
+DevOps Engineer with 2 years of experience in Docker and related tools.
+
+SKILLS
+Docker, Kubernetes, Linux, Git, AWS, Terraform, Python, Prometheus
+
+EXPERIENCE
+DevOps Engineer, Lumina Software (2 years)
+- Implemented features using Terraform. Automated 44+ weekly tasks.
+- Implemented features using Kubernetes. Served 32+ users.
+- Created features using AWS. Cut processing time by 49%.
+
+PROJECTS
+- Designed a prototype with Terraform and documented the results.
+- Created a Terraform based report used by 419+ people.
+
+EDUCATION
+B.Sc in Computer Science, Greenfield University, 2022
+
+CERTIFICATIONS
+Microsoft PL-300

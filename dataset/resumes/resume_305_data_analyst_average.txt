@@ -1,0 +1,23 @@
+Name: Abhishek Desai
+Email: abhishek.desai305@example.com
+Phone: +91 8912363070
+Location: Pune
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Data Analyst opportunity. Keen to learn.
+
+SKILLS
+Data Analysis, Python, SQL, Excel, Tableau
+
+INTERNSHIP
+Intern, Nimbus Labs (6 months)
+- Implemented features using Excel. Improved performance by 31%.
+- Developed features using SQL. Served 51+ users.
+- Implemented features using Python. Cut processing time by 49%.
+
+PROJECTS
+- Designed a SQL based prototype used by 345+ people.
+- Built a Data Analysis based mobile app used by 474+ people.
+
+EDUCATION
+Bachelor of Business Administration, Lakeview College of Engineering, 2019

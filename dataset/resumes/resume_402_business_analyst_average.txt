@@ -1,0 +1,21 @@
+Name: Kavya Jain
+Email: kavya.jain402@example.com
+Phone: +91 9257797053
+Location: Kolkata
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Business Analyst opportunity. Keen to learn.
+
+SKILLS
+Communication, Power BI, SQL, Jira, Tableau
+
+INTERNSHIP
+Intern, Skyline Apps (6 months)
+- Built features using Power BI. Reduced manual work by 10%.
+- Developed features using Power BI. Automated 20+ weekly tasks.
+
+PROJECTS
+- Implemented a dashboard with SQL and documented the results.
+
+EDUCATION
+B.E. in Computer Science, Sample University, 2022

@@ -1,0 +1,26 @@
+Name: Kavya Rangan
+Email: kavya.rangan121@example.com
+Phone: +91 9095122361
+Location: Ahmedabad
+
+PROFESSIONAL SUMMARY
+DevOps Engineer with 4 years of experience in Docker and related tools.
+
+SKILLS
+Docker, Kubernetes, Linux, Git, AWS, Terraform, Python, Jenkins, Ansible
+
+EXPERIENCE
+DevOps Engineer, Vertex Analytics (4 years)
+- Built features using Git. Cut processing time by 34%.
+- Built features using AWS. Improved performance by 21%.
+- Built features using Docker. Improved performance by 49%.
+
+PROJECTS
+- Implemented an end-to-end internal tool using Git and presented it to the team.
+- Developed a Terraform based internal tool used by 199+ people.
+
+EDUCATION
+Bachelor of Engineering in Electronics and Communication, Northstar University, 2023
+
+CERTIFICATIONS
+Certified Kubernetes Administrator (CKA)

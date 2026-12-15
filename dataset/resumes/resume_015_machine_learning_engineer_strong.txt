@@ -1,0 +1,22 @@
+Name: Kavya Banerjee
+Email: kavya.banerjee15@example.com
+Phone: +91 9499132860
+Location: Mumbai
+
+PROFESSIONAL SUMMARY
+Machine Learning Engineer with 6 years of experience in Python and related tools.
+
+SKILLS
+Python, Machine Learning, Deep Learning, TensorFlow, Scikit-learn, NumPy, Keras, Docker
+
+EXPERIENCE
+Machine Learning Engineer, Brightwave Systems (6 years)
+- Designed features using Python. Improved performance by 58%.
+- Developed features using Scikit-learn. Served 41+ users.
+
+PROJECTS
+- Designed an end-to-end report using Python and presented it to the team.
+- Created a web application with Machine Learning and documented the results.
+
+EDUCATION
+B.Tech in Information Technology, Riverside College, 2013

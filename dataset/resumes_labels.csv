@@ -1,0 +1,501 @@
+filename,candidate_name,target_role,quality,skills_listed,years
+resume_001_mlops_engineer_average.txt,Divya Rao,MLOps Engineer,average,4,1
+resume_002_full_stack_developer_weak.txt,Yash Thakur,Full Stack Developer,weak,1,1
+resume_003_node_js_backend_developer_average.txt,Neha Bose,Node.js Backend Developer,average,3,2
+resume_004_nlp_engineer_strong.txt,Pranav Mishra,NLP Engineer,strong,6,2
+resume_005_qa_automation_engineer_average.txt,Shruti Verma,QA Automation Engineer,average,3,2
+resume_006_full_stack_developer_strong.txt,Aarav Mehta,Full Stack Developer,strong,7,3
+resume_007_cloud_engineer_weak.txt,Pooja Kamath,Cloud Engineer,weak,1,0
+resume_008_node_js_backend_developer_weak.txt,Jyoti Acharya,Node.js Backend Developer,weak,1,0
+resume_009_python_developer_weak.txt,Dinesh Murthy,Python Developer,weak,1,1
+resume_010_cybersecurity_analyst_average.txt,Gaurav Rangan,Cybersecurity Analyst,average,3,0
+resume_011_business_analyst_strong.txt,Naveen Prasad,Business Analyst,strong,5,4
+resume_012_bi_developer_average.txt,Nandini Desai,BI Developer,average,3,3
+resume_013_frontend_developer_strong.txt,Ajay Jain,Frontend Developer,strong,5,4
+resume_014_mlops_engineer_weak.txt,Mohan Sharma,MLOps Engineer,weak,1,1
+resume_015_machine_learning_engineer_strong.txt,Kavya Banerjee,Machine Learning Engineer,strong,6,6
+resume_016_node_js_backend_developer_average.txt,Pranav Bhat,Node.js Backend Developer,average,4,0
+resume_017_bi_developer_weak.txt,Varun Kulkarni,BI Developer,weak,1,1
+resume_018_bi_developer_weak.txt,Yash Rao,BI Developer,weak,2,0
+resume_019_bi_developer_average.txt,Naveen Das,BI Developer,average,4,4
+resume_020_full_stack_developer_weak.txt,Isha Sharma,Full Stack Developer,weak,2,1
+resume_021_data_analyst_strong.txt,Rahul Prasad,Data Analyst,strong,6,4
+resume_022_data_analyst_career_switcher.txt,Mohan Gupta,Data Analyst,career_switcher,2,0
+resume_023_cloud_engineer_weak.txt,Kiran Rao,Cloud Engineer,weak,1,1
+resume_024_mlops_engineer_average.txt,Deepa Iyer,MLOps Engineer,average,3,4
+resume_025_mlops_engineer_average.txt,Priya Naidu,MLOps Engineer,average,3,4
+resume_026_android_developer_average.txt,Ananya Naidu,Android Developer,average,3,1
+resume_027_frontend_developer_average.txt,Vidya Rangan,Frontend Developer,average,4,1
+resume_028_business_analyst_strong.txt,Yash Malhotra,Business Analyst,strong,5,6
+resume_029_machine_learning_engineer_strong.txt,Naveen Banerjee,Machine Learning Engineer,strong,6,5
+resume_030_android_developer_strong.txt,Meera Malhotra,Android Developer,strong,5,1
+resume_031_frontend_developer_strong.txt,Sagar Singh,Frontend Developer,strong,5,3
+resume_032_cybersecurity_analyst_weak.txt,Suresh Saxena,Cybersecurity Analyst,weak,2,1
+resume_033_android_developer_average.txt,Anjali Fernandes,Android Developer,average,3,2
+resume_034_android_developer_strong.txt,Ritu Acharya,Android Developer,strong,5,3
+resume_035_data_analyst_weak.txt,Nikhil Das,Data Analyst,weak,1,0
+resume_036_devops_engineer_strong.txt,Abhishek Agarwal,DevOps Engineer,strong,6,2
+resume_037_node_js_backend_developer_strong.txt,Chaitra Dutta,Node.js Backend Developer,strong,5,2
+resume_038_nlp_engineer_strong.txt,Keerthi Gowda,NLP Engineer,strong,6,3
+resume_039_python_developer_strong.txt,Bhavana Kulkarni,Python Developer,strong,5,5
+resume_040_qa_automation_engineer_weak.txt,Ishaan Iyer,QA Automation Engineer,weak,1,0
+resume_041_cybersecurity_analyst_strong.txt,Vidya Verma,Cybersecurity Analyst,strong,5,6
+resume_042_machine_learning_engineer_strong.txt,Isha Bose,Machine Learning Engineer,strong,6,2
+resume_043_cloud_engineer_career_switcher.txt,Madhuri Pillai,Cloud Engineer,career_switcher,1,0
+resume_044_android_developer_weak.txt,Harsha Tiwari,Android Developer,weak,2,0
+resume_045_frontend_developer_average.txt,Vivek Chandra,Frontend Developer,average,3,2
+resume_046_cloud_engineer_average.txt,Aditya Iyer,Cloud Engineer,average,4,5
+resume_047_machine_learning_engineer_average.txt,Varun Kumar,Machine Learning Engineer,average,3,1
+resume_048_bi_developer_average.txt,Bhavana Srinivas,BI Developer,average,3,3
+resume_049_full_stack_developer_weak.txt,Tanvi Iyer,Full Stack Developer,weak,2,1
+resume_050_nlp_engineer_weak.txt,Bhavana Pereira,NLP Engineer,weak,2,1
+resume_051_python_developer_weak.txt,Vikram Patel,Python Developer,weak,2,0
+resume_052_node_js_backend_developer_strong.txt,Rahul Tiwari,Node.js Backend Developer,strong,5,4
+resume_053_devops_engineer_average.txt,Shruti Desai,DevOps Engineer,average,5,4
+resume_054_mlops_engineer_average.txt,Dinesh Bose,MLOps Engineer,average,3,3
+resume_055_data_analyst_career_switcher.txt,Kiran Sinha,Data Analyst,career_switcher,2,0
+resume_056_devops_engineer_weak.txt,Kavya Rao,DevOps Engineer,weak,1,0
+resume_057_node_js_backend_developer_weak.txt,Sagar Rao,Node.js Backend Developer,weak,2,0
+resume_058_cloud_engineer_average.txt,Akash Naidu,Cloud Engineer,average,4,5
+resume_059_python_developer_weak.txt,Tanvi Verma,Python Developer,weak,2,0
+resume_060_full_stack_developer_strong.txt,Anjali Prasad,Full Stack Developer,strong,7,5
+resume_061_cybersecurity_analyst_strong.txt,Karthik Kaur,Cybersecurity Analyst,strong,5,4
+resume_062_business_analyst_average.txt,Kiran Pandey,Business Analyst,average,4,3
+resume_063_mlops_engineer_strong.txt,Mohan Banerjee,MLOps Engineer,strong,5,3
+resume_064_frontend_developer_weak.txt,Gaurav Mehta,Frontend Developer,weak,2,1
+resume_065_bi_developer_weak.txt,Ajay Rao,BI Developer,weak,2,1
+resume_066_node_js_backend_developer_average.txt,Madhuri Shenoy,Node.js Backend Developer,average,3,2
+resume_067_devops_engineer_average.txt,Priya Pillai,DevOps Engineer,average,5,5
+resume_068_frontend_developer_strong.txt,Abhishek Mishra,Frontend Developer,strong,5,2
+resume_069_cloud_engineer_strong.txt,Divya Nair,Cloud Engineer,strong,5,3
+resume_070_machine_learning_engineer_career_switcher.txt,Ananya Chandra,Machine Learning Engineer,career_switcher,2,0
+resume_071_python_developer_average.txt,Abhishek Mehta,Python Developer,average,3,2
+resume_072_cybersecurity_analyst_strong.txt,Pallavi Chandra,Cybersecurity Analyst,strong,5,4
+resume_073_qa_automation_engineer_average.txt,Swati Gowda,QA Automation Engineer,average,4,4
+resume_074_mlops_engineer_weak.txt,Lakshmi Das,MLOps Engineer,weak,1,1
+resume_075_android_developer_average.txt,Shruti Kamath,Android Developer,average,3,2
+resume_076_business_analyst_average.txt,Suresh Acharya,Business Analyst,average,4,2
+resume_077_cloud_engineer_career_switcher.txt,Manoj Saxena,Cloud Engineer,career_switcher,1,0
+resume_078_android_developer_strong.txt,Vikram Rao,Android Developer,strong,5,2
+resume_079_devops_engineer_career_switcher.txt,Dinesh Verma,DevOps Engineer,career_switcher,2,0
+resume_080_android_developer_weak.txt,Manoj Reddy,Android Developer,weak,1,0
+resume_081_node_js_backend_developer_average.txt,Aarav Nair,Node.js Backend Developer,average,4,3
+resume_082_nlp_engineer_strong.txt,Isha Thakur,NLP Engineer,strong,6,7
+resume_083_business_analyst_strong.txt,Meera Murthy,Business Analyst,strong,5,4
+resume_084_python_developer_strong.txt,Kavya Reddy,Python Developer,strong,5,5
+resume_085_frontend_developer_weak.txt,Sindhu Shetty,Frontend Developer,weak,1,0
+resume_086_cybersecurity_analyst_strong.txt,Mohan Chopra,Cybersecurity Analyst,strong,5,2
+resume_087_data_analyst_strong.txt,Shruti Kaur,Data Analyst,strong,6,2
+resume_088_qa_automation_engineer_strong.txt,Aishwarya Shenoy,QA Automation Engineer,strong,5,1
+resume_089_frontend_developer_average.txt,Pooja Chandra,Frontend Developer,average,3,0
+resume_090_python_developer_average.txt,Sanjay Shenoy,Python Developer,average,4,1
+resume_091_data_analyst_strong.txt,Divya Rangan,Data Analyst,strong,6,2
+resume_092_business_analyst_average.txt,Ananya Joshi,Business Analyst,average,3,2
+resume_093_cloud_engineer_strong.txt,Karthik Gowda,Cloud Engineer,strong,5,6
+resume_094_node_js_backend_developer_average.txt,Isha Kaur,Node.js Backend Developer,average,3,0
+resume_095_qa_automation_engineer_strong.txt,Suresh Ghosh,QA Automation Engineer,strong,5,4
+resume_096_business_analyst_weak.txt,Divya Gowda,Business Analyst,weak,1,0
+resume_097_bi_developer_strong.txt,Gaurav Sharma,BI Developer,strong,5,3
+resume_098_data_analyst_career_switcher.txt,Sahana Verma,Data Analyst,career_switcher,2,0
+resume_099_qa_automation_engineer_weak.txt,Priya Menon,QA Automation Engineer,weak,1,0
+resume_100_qa_automation_engineer_weak.txt,Ishaan Prasad,QA Automation Engineer,weak,2,1
+resume_101_cloud_engineer_strong.txt,Tanvi Shenoy,Cloud Engineer,strong,5,3
+resume_102_node_js_backend_developer_average.txt,Deepa Hosur,Node.js Backend Developer,average,4,4
+resume_103_qa_automation_engineer_average.txt,Varun Pillai,QA Automation Engineer,average,3,1
+resume_104_nlp_engineer_strong.txt,Yash Srinivas,NLP Engineer,strong,6,3
+resume_105_business_analyst_average.txt,Meera Banerjee,Business Analyst,average,3,3
+resume_106_bi_developer_strong.txt,Anjali Saxena,BI Developer,strong,5,1
+resume_107_data_analyst_average.txt,Dinesh Singh,Data Analyst,average,4,1
+resume_108_business_analyst_weak.txt,Aishwarya Dutta,Business Analyst,weak,2,0
+resume_109_devops_engineer_average.txt,Ishaan Bose,DevOps Engineer,average,4,2
+resume_110_full_stack_developer_strong.txt,Aditya Rangan,Full Stack Developer,strong,7,5
+resume_111_bi_developer_weak.txt,Madhuri Kumar,BI Developer,weak,2,0
+resume_112_cloud_engineer_career_switcher.txt,Swati Thakur,Cloud Engineer,career_switcher,1,0
+resume_113_business_analyst_weak.txt,Rohan Sinha,Business Analyst,weak,1,1
+resume_114_machine_learning_engineer_career_switcher.txt,Sahana Hegde,Machine Learning Engineer,career_switcher,2,0
+resume_115_python_developer_average.txt,Ishaan Sinha,Python Developer,average,3,2
+resume_116_bi_developer_strong.txt,Isha Rangan,BI Developer,strong,5,4
+resume_117_business_analyst_average.txt,Madhuri Gupta,Business Analyst,average,4,0
+resume_118_android_developer_average.txt,Riya Pereira,Android Developer,average,3,0
+resume_119_machine_learning_engineer_strong.txt,Sagar Tiwari,Machine Learning Engineer,strong,6,2
+resume_120_devops_engineer_strong.txt,Pallavi Malhotra,DevOps Engineer,strong,6,2
+resume_121_devops_engineer_strong.txt,Kavya Rangan,DevOps Engineer,strong,6,4
+resume_122_cloud_engineer_career_switcher.txt,Manoj Murthy,Cloud Engineer,career_switcher,1,0
+resume_123_mlops_engineer_weak.txt,Tanvi Chandra,MLOps Engineer,weak,1,1
+resume_124_node_js_backend_developer_weak.txt,Ajay Srinivas,Node.js Backend Developer,weak,2,0
+resume_125_data_analyst_average.txt,Pooja Shenoy,Data Analyst,average,5,1
+resume_126_business_analyst_weak.txt,Pallavi Banerjee,Business Analyst,weak,1,1
+resume_127_machine_learning_engineer_average.txt,Aarav Hegde,Machine Learning Engineer,average,4,4
+resume_128_nlp_engineer_average.txt,Swati Kulkarni,NLP Engineer,average,5,3
+resume_129_frontend_developer_average.txt,Dinesh Gowda,Frontend Developer,average,4,3
+resume_130_bi_developer_strong.txt,Akash Sinha,BI Developer,strong,5,4
+resume_131_cloud_engineer_average.txt,Swati Gupta,Cloud Engineer,average,3,4
+resume_132_business_analyst_weak.txt,Shruti Chopra,Business Analyst,weak,2,0
+resume_133_cloud_engineer_strong.txt,Mohan Kamath,Cloud Engineer,strong,5,7
+resume_134_node_js_backend_developer_strong.txt,Sindhu Mishra,Node.js Backend Developer,strong,5,2
+resume_135_node_js_backend_developer_weak.txt,Pooja Banerjee,Node.js Backend Developer,weak,1,1
+resume_136_mlops_engineer_average.txt,Pranav Verma,MLOps Engineer,average,4,4
+resume_137_cloud_engineer_weak.txt,Ananya Rangan,Cloud Engineer,weak,1,0
+resume_138_business_analyst_strong.txt,Manoj Chopra,Business Analyst,strong,5,4
+resume_139_nlp_engineer_weak.txt,Bhavana Iyer,NLP Engineer,weak,1,1
+resume_140_full_stack_developer_average.txt,Kiran Pillai,Full Stack Developer,average,4,1
+resume_141_frontend_developer_average.txt,Tanvi Ghosh,Frontend Developer,average,4,3
+resume_142_node_js_backend_developer_average.txt,Yash Jain,Node.js Backend Developer,average,4,0
+resume_143_full_stack_developer_average.txt,Keerthi Reddy,Full Stack Developer,average,5,1
+resume_144_business_analyst_average.txt,Aditya Rao,Business Analyst,average,3,2
+resume_145_mlops_engineer_weak.txt,Ajay Kamath,MLOps Engineer,weak,2,1
+resume_146_devops_engineer_weak.txt,Mohan Pillai,DevOps Engineer,weak,1,1
+resume_147_qa_automation_engineer_strong.txt,Naveen Joshi,QA Automation Engineer,strong,5,4
+resume_148_python_developer_career_switcher.txt,Pooja Das,Python Developer,career_switcher,1,0
+resume_149_mlops_engineer_strong.txt,Aditya Thakur,MLOps Engineer,strong,5,5
+resume_150_business_analyst_strong.txt,Amrita Fernandes,Business Analyst,strong,5,5
+resume_151_cloud_engineer_weak.txt,Sahana Dutta,Cloud Engineer,weak,2,0
+resume_152_full_stack_developer_average.txt,Dinesh Bhat,Full Stack Developer,average,5,0
+resume_153_cybersecurity_analyst_average.txt,Amrita Prasad,Cybersecurity Analyst,average,4,0
+resume_154_business_analyst_weak.txt,Bhavana Yadav,Business Analyst,weak,2,1
+resume_155_devops_engineer_average.txt,Rohan Kumar,DevOps Engineer,average,5,4
+resume_156_full_stack_developer_average.txt,Divya Pereira,Full Stack Developer,average,4,0
+resume_157_nlp_engineer_average.txt,Amrita Pandey,NLP Engineer,average,4,4
+resume_158_cloud_engineer_average.txt,Rohit Das,Cloud Engineer,average,4,1
+resume_159_nlp_engineer_weak.txt,Pranav Sharma,NLP Engineer,weak,1,1
+resume_160_python_developer_average.txt,Sneha Rangan,Python Developer,average,3,2
+resume_161_cloud_engineer_average.txt,Nikhil Mehta,Cloud Engineer,average,4,3
+resume_162_python_developer_weak.txt,Pooja Jain,Python Developer,weak,2,1
+resume_163_full_stack_developer_weak.txt,Vidya Raman,Full Stack Developer,weak,3,0
+resume_164_cloud_engineer_weak.txt,Aarav Sinha,Cloud Engineer,weak,2,1
+resume_165_cybersecurity_analyst_strong.txt,Priya Mehta,Cybersecurity Analyst,strong,5,2
+resume_166_android_developer_average.txt,Chaitra Bhat,Android Developer,average,4,1
+resume_167_bi_developer_strong.txt,Lokesh Reddy,BI Developer,strong,5,6
+resume_168_node_js_backend_developer_average.txt,Lokesh Pillai,Node.js Backend Developer,average,3,1
+resume_169_python_developer_average.txt,Tarun Prasad,Python Developer,average,3,2
+resume_170_devops_engineer_weak.txt,Sneha Dutta,DevOps Engineer,weak,2,1
+resume_171_frontend_developer_strong.txt,Vikram Kulkarni,Frontend Developer,strong,5,4
+resume_172_qa_automation_engineer_weak.txt,Anjali Bose,QA Automation Engineer,weak,1,1
+resume_173_frontend_developer_weak.txt,Lakshmi Dutta,Frontend Developer,weak,1,1
+resume_174_node_js_backend_developer_weak.txt,Yash Kamath,Node.js Backend Developer,weak,1,1
+resume_175_data_analyst_strong.txt,Sanjay Hosur,Data Analyst,strong,6,0
+resume_176_full_stack_developer_average.txt,Pallavi Hosur,Full Stack Developer,average,4,1
+resume_177_qa_automation_engineer_strong.txt,Sindhu Das,QA Automation Engineer,strong,5,3
+resume_178_cybersecurity_analyst_average.txt,Naveen Yadav,Cybersecurity Analyst,average,3,0
+resume_179_nlp_engineer_average.txt,Arjun Yadav,NLP Engineer,average,4,5
+resume_180_machine_learning_engineer_average.txt,Madhuri Shetty,Machine Learning Engineer,average,4,3
+resume_181_nlp_engineer_weak.txt,Ajay Hegde,NLP Engineer,weak,2,1
+resume_182_cloud_engineer_average.txt,Varun Ghosh,Cloud Engineer,average,3,4
+resume_183_android_developer_average.txt,Priya Kamath,Android Developer,average,3,4
+resume_184_frontend_developer_average.txt,Madhuri Saxena,Frontend Developer,average,4,3
+resume_185_node_js_backend_developer_average.txt,Sindhu Pandey,Node.js Backend Developer,average,3,1
+resume_186_data_analyst_average.txt,Lokesh Das,Data Analyst,average,5,2
+resume_187_cloud_engineer_average.txt,Dinesh Srinivas,Cloud Engineer,average,4,1
+resume_188_data_analyst_weak.txt,Gaurav Ghosh,Data Analyst,weak,2,0
+resume_189_nlp_engineer_average.txt,Akash Singh,NLP Engineer,average,5,3
+resume_190_cybersecurity_analyst_average.txt,Sneha Murthy,Cybersecurity Analyst,average,3,3
+resume_191_full_stack_developer_strong.txt,Aditya Prasad,Full Stack Developer,strong,7,5
+resume_192_business_analyst_average.txt,Sanjay Prasad,Business Analyst,average,4,2
+resume_193_bi_developer_average.txt,Chaitra Prasad,BI Developer,average,4,0
+resume_194_qa_automation_engineer_average.txt,Kiran Acharya,QA Automation Engineer,average,4,3
+resume_195_android_developer_average.txt,Sahana Kulkarni,Android Developer,average,4,4
+resume_196_bi_developer_average.txt,Neha Joshi,BI Developer,average,4,4
+resume_197_frontend_developer_weak.txt,Suresh Gupta,Frontend Developer,weak,1,0
+resume_198_bi_developer_average.txt,Tarun Menon,BI Developer,average,3,3
+resume_199_node_js_backend_developer_average.txt,Mohan Bhat,Node.js Backend Developer,average,3,0
+resume_200_python_developer_average.txt,Tanvi Agarwal,Python Developer,average,3,1
+resume_201_mlops_engineer_strong.txt,Aarav Bose,MLOps Engineer,strong,5,5
+resume_202_bi_developer_strong.txt,Karthik Srinivas,BI Developer,strong,5,6
+resume_203_bi_developer_weak.txt,Deepa Verma,BI Developer,weak,1,0
+resume_204_qa_automation_engineer_average.txt,Ananya Gupta,QA Automation Engineer,average,4,0
+resume_205_cloud_engineer_average.txt,Ritu Chopra,Cloud Engineer,average,3,2
+resume_206_bi_developer_weak.txt,Divya Kamath,BI Developer,weak,1,0
+resume_207_python_developer_average.txt,Swati Fernandes,Python Developer,average,4,0
+resume_208_business_analyst_weak.txt,Pranav Kamath,Business Analyst,weak,1,1
+resume_209_cloud_engineer_strong.txt,Tanvi Kumar,Cloud Engineer,strong,5,7
+resume_210_qa_automation_engineer_average.txt,Sagar Nair,QA Automation Engineer,average,3,2
+resume_211_devops_engineer_strong.txt,Aishwarya Singh,DevOps Engineer,strong,6,6
+resume_212_full_stack_developer_average.txt,Sagar Hosur,Full Stack Developer,average,5,0
+resume_213_nlp_engineer_average.txt,Sowmya Shetty,NLP Engineer,average,4,3
+resume_214_python_developer_career_switcher.txt,Pallavi Iyer,Python Developer,career_switcher,1,0
+resume_215_devops_engineer_weak.txt,Swati Patel,DevOps Engineer,weak,1,0
+resume_216_python_developer_strong.txt,Vidya Jain,Python Developer,strong,5,4
+resume_217_frontend_developer_weak.txt,Lokesh Verma,Frontend Developer,weak,2,1
+resume_218_mlops_engineer_career_switcher.txt,Ananya Fernandes,MLOps Engineer,career_switcher,1,0
+resume_219_frontend_developer_average.txt,Tarun Joshi,Frontend Developer,average,3,1
+resume_220_devops_engineer_average.txt,Riya Acharya,DevOps Engineer,average,3,4
+resume_221_mlops_engineer_average.txt,Nandini Patel,MLOps Engineer,average,3,1
+resume_222_qa_automation_engineer_strong.txt,Ajay Kumar,QA Automation Engineer,strong,5,3
+resume_223_cybersecurity_analyst_average.txt,Lakshmi Patel,Cybersecurity Analyst,average,3,0
+resume_224_machine_learning_engineer_strong.txt,Akash Banerjee,Machine Learning Engineer,strong,6,3
+resume_225_full_stack_developer_strong.txt,Ananya Acharya,Full Stack Developer,strong,7,1
+resume_226_business_analyst_average.txt,Harsha Chandra,Business Analyst,average,3,2
+resume_227_qa_automation_engineer_strong.txt,Tarun Murthy,QA Automation Engineer,strong,5,3
+resume_228_machine_learning_engineer_weak.txt,Vivek Fernandes,Machine Learning Engineer,weak,2,1
+resume_229_devops_engineer_strong.txt,Sneha Sinha,DevOps Engineer,strong,6,5
+resume_230_full_stack_developer_weak.txt,Isha Kumar,Full Stack Developer,weak,1,1
+resume_231_frontend_developer_weak.txt,Abhishek Naidu,Frontend Developer,weak,1,0
+resume_232_nlp_engineer_average.txt,Isha Desai,NLP Engineer,average,4,4
+resume_233_nlp_engineer_strong.txt,Neha Kaur,NLP Engineer,strong,6,4
+resume_234_machine_learning_engineer_average.txt,Isha Nair,Machine Learning Engineer,average,5,3
+resume_235_cloud_engineer_average.txt,Deepa Mehta,Cloud Engineer,average,3,3
+resume_236_qa_automation_engineer_average.txt,Aishwarya Tiwari,QA Automation Engineer,average,4,4
+resume_237_devops_engineer_weak.txt,Sindhu Pillai,DevOps Engineer,weak,1,0
+resume_238_business_analyst_career_switcher.txt,Bhavana Mishra,Business Analyst,career_switcher,1,0
+resume_239_full_stack_developer_strong.txt,Lokesh Tiwari,Full Stack Developer,strong,7,4
+resume_240_android_developer_weak.txt,Rohit Verma,Android Developer,weak,1,0
+resume_241_full_stack_developer_career_switcher.txt,Priya Tiwari,Full Stack Developer,career_switcher,2,0
+resume_242_devops_engineer_average.txt,Pooja Shetty,DevOps Engineer,average,4,2
+resume_243_machine_learning_engineer_average.txt,Aarav Verma,Machine Learning Engineer,average,4,4
+resume_244_android_developer_average.txt,Nikhil Shenoy,Android Developer,average,4,2
+resume_245_business_analyst_strong.txt,Vikram Acharya,Business Analyst,strong,5,6
+resume_246_python_developer_weak.txt,Meera Kumar,Python Developer,weak,2,0
+resume_247_data_analyst_average.txt,Amrita Tiwari,Data Analyst,average,4,0
+resume_248_machine_learning_engineer_weak.txt,Divya Jain,Machine Learning Engineer,weak,1,1
+resume_249_cybersecurity_analyst_average.txt,Keerthi Pandey,Cybersecurity Analyst,average,3,2
+resume_250_full_stack_developer_average.txt,Pallavi Desai,Full Stack Developer,average,4,1
+resume_251_devops_engineer_average.txt,Riya Jain,DevOps Engineer,average,4,4
+resume_252_qa_automation_engineer_average.txt,Tarun Chandra,QA Automation Engineer,average,3,4
+resume_253_machine_learning_engineer_average.txt,Isha Tiwari,Machine Learning Engineer,average,4,2
+resume_254_frontend_developer_average.txt,Aditya Srinivas,Frontend Developer,average,4,3
+resume_255_cloud_engineer_weak.txt,Aishwarya Chandra,Cloud Engineer,weak,2,0
+resume_256_qa_automation_engineer_weak.txt,Isha Jain,QA Automation Engineer,weak,1,1
+resume_257_mlops_engineer_average.txt,Aishwarya Kulkarni,MLOps Engineer,average,3,3
+resume_258_bi_developer_average.txt,Swati Pillai,BI Developer,average,3,4
+resume_259_android_developer_weak.txt,Rohan Nair,Android Developer,weak,1,1
+resume_260_data_analyst_average.txt,Pranav Reddy,Data Analyst,average,5,2
+resume_261_devops_engineer_strong.txt,Bhavana Hegde,DevOps Engineer,strong,6,4
+resume_262_qa_automation_engineer_average.txt,Jyoti Banerjee,QA Automation Engineer,average,4,1
+resume_263_devops_engineer_average.txt,Neha Thakur,DevOps Engineer,average,4,3
+resume_264_mlops_engineer_average.txt,Chaitra Tiwari,MLOps Engineer,average,4,5
+resume_265_python_developer_average.txt,Manoj Iyer,Python Developer,average,4,3
+resume_266_cybersecurity_analyst_average.txt,Tanvi Reddy,Cybersecurity Analyst,average,4,4
+resume_267_cybersecurity_analyst_strong.txt,Sahana Prasad,Cybersecurity Analyst,strong,5,5
+resume_268_python_developer_strong.txt,Lokesh Chopra,Python Developer,strong,5,3
+resume_269_nlp_engineer_average.txt,Manoj Kulkarni,NLP Engineer,average,5,5
+resume_270_android_developer_strong.txt,Rakesh Agarwal,Android Developer,strong,5,2
+resume_271_frontend_developer_weak.txt,Vivek Chopra,Frontend Developer,weak,2,1
+resume_272_android_developer_career_switcher.txt,Aishwarya Joshi,Android Developer,career_switcher,1,0
+resume_273_cloud_engineer_strong.txt,Lokesh Banerjee,Cloud Engineer,strong,5,5
+resume_274_qa_automation_engineer_average.txt,Ishaan Nair,QA Automation Engineer,average,4,3
+resume_275_cybersecurity_analyst_weak.txt,Suresh Prasad,Cybersecurity Analyst,weak,2,1
+resume_276_python_developer_weak.txt,Gaurav Kaur,Python Developer,weak,1,1
+resume_277_cybersecurity_analyst_average.txt,Neha Raman,Cybersecurity Analyst,average,4,1
+resume_278_python_developer_average.txt,Vidya Gupta,Python Developer,average,3,0
+resume_279_qa_automation_engineer_weak.txt,Naveen Chopra,QA Automation Engineer,weak,2,0
+resume_280_frontend_developer_average.txt,Vidya Mehta,Frontend Developer,average,3,1
+resume_281_mlops_engineer_strong.txt,Arjun Kumar,MLOps Engineer,strong,5,3
+resume_282_nlp_engineer_career_switcher.txt,Swati Banerjee,NLP Engineer,career_switcher,2,0
+resume_283_android_developer_strong.txt,Dinesh Shenoy,Android Developer,strong,5,1
+resume_284_full_stack_developer_strong.txt,Neha Chopra,Full Stack Developer,strong,7,5
+resume_285_node_js_backend_developer_strong.txt,Naveen Kulkarni,Node.js Backend Developer,strong,5,2
+resume_286_python_developer_average.txt,Yash Dutta,Python Developer,average,4,3
+resume_287_nlp_engineer_average.txt,Nikhil Ghosh,NLP Engineer,average,5,4
+resume_288_node_js_backend_developer_average.txt,Rakesh Kamath,Node.js Backend Developer,average,3,4
+resume_289_cloud_engineer_strong.txt,Nandini Rao,Cloud Engineer,strong,5,6
+resume_290_node_js_backend_developer_weak.txt,Aishwarya Patel,Node.js Backend Developer,weak,1,1
+resume_291_business_analyst_weak.txt,Varun Yadav,Business Analyst,weak,2,1
+resume_292_frontend_developer_strong.txt,Yash Desai,Frontend Developer,strong,5,5
+resume_293_business_analyst_weak.txt,Vikram Rangan,Business Analyst,weak,2,0
+resume_294_nlp_engineer_average.txt,Amrita Raman,NLP Engineer,average,5,2
+resume_295_qa_automation_engineer_strong.txt,Yash Rangan,QA Automation Engineer,strong,5,1
+resume_296_mlops_engineer_strong.txt,Ishaan Reddy,MLOps Engineer,strong,5,4
+resume_297_python_developer_weak.txt,Sahana Pandey,Python Developer,weak,1,0
+resume_298_devops_engineer_weak.txt,Sindhu Acharya,DevOps Engineer,weak,1,1
+resume_299_nlp_engineer_average.txt,Sindhu Mehta,NLP Engineer,average,4,3
+resume_300_android_developer_average.txt,Suresh Iyer,Android Developer,average,4,3
+resume_301_bi_developer_average.txt,Suresh Srinivas,BI Developer,average,3,1
+resume_302_data_analyst_average.txt,Sagar Menon,Data Analyst,average,5,1
+resume_303_data_analyst_weak.txt,Arjun Mehta,Data Analyst,weak,2,1
+resume_304_android_developer_average.txt,Divya Banerjee,Android Developer,average,3,3
+resume_305_data_analyst_average.txt,Abhishek Desai,Data Analyst,average,4,0
+resume_306_data_analyst_average.txt,Priya Saxena,Data Analyst,average,4,0
+resume_307_business_analyst_strong.txt,Suresh Shenoy,Business Analyst,strong,5,4
+resume_308_android_developer_average.txt,Tanvi Thakur,Android Developer,average,3,1
+resume_309_full_stack_developer_weak.txt,Pooja Hegde,Full Stack Developer,weak,2,0
+resume_310_business_analyst_average.txt,Arjun Sinha,Business Analyst,average,3,4
+resume_311_frontend_developer_weak.txt,Rahul Srinivas,Frontend Developer,weak,1,0
+resume_312_mlops_engineer_average.txt,Kiran Patel,MLOps Engineer,average,4,2
+resume_313_data_analyst_weak.txt,Nandini Sinha,Data Analyst,weak,2,1
+resume_314_python_developer_average.txt,Sowmya Singh,Python Developer,average,4,3
+resume_315_full_stack_developer_weak.txt,Sahana Das,Full Stack Developer,weak,2,1
+resume_316_mlops_engineer_strong.txt,Nandini Dutta,MLOps Engineer,strong,5,2
+resume_317_frontend_developer_average.txt,Madhuri Verma,Frontend Developer,average,4,3
+resume_318_node_js_backend_developer_average.txt,Pallavi Pillai,Node.js Backend Developer,average,3,3
+resume_319_cloud_engineer_weak.txt,Ishaan Gupta,Cloud Engineer,weak,2,1
+resume_320_cloud_engineer_weak.txt,Pallavi Bhat,Cloud Engineer,weak,1,0
+resume_321_business_analyst_average.txt,Priya Reddy,Business Analyst,average,4,1
+resume_322_data_analyst_average.txt,Ritu Gowda,Data Analyst,average,4,0
+resume_323_devops_engineer_average.txt,Varun Srinivas,DevOps Engineer,average,5,2
+resume_324_data_analyst_weak.txt,Bhavana Shetty,Data Analyst,weak,2,1
+resume_325_machine_learning_engineer_weak.txt,Nandini Saxena,Machine Learning Engineer,weak,2,0
+resume_326_machine_learning_engineer_average.txt,Amrita Thakur,Machine Learning Engineer,average,4,4
+resume_327_bi_developer_average.txt,Kavya Srinivas,BI Developer,average,3,1
+resume_328_mlops_engineer_average.txt,Neha Fernandes,MLOps Engineer,average,3,3
+resume_329_qa_automation_engineer_average.txt,Karthik Mehta,QA Automation Engineer,average,3,1
+resume_330_python_developer_weak.txt,Jyoti Desai,Python Developer,weak,1,1
+resume_331_full_stack_developer_average.txt,Sindhu Patel,Full Stack Developer,average,5,0
+resume_332_cybersecurity_analyst_weak.txt,Karthik Kamath,Cybersecurity Analyst,weak,1,0
+resume_333_python_developer_career_switcher.txt,Yash Reddy,Python Developer,career_switcher,1,0
+resume_334_mlops_engineer_weak.txt,Keerthi Kulkarni,MLOps Engineer,weak,1,1
+resume_335_android_developer_weak.txt,Anjali Sharma,Android Developer,weak,1,1
+resume_336_qa_automation_engineer_strong.txt,Sanjay Srinivas,QA Automation Engineer,strong,5,1
+resume_337_cybersecurity_analyst_average.txt,Madhuri Sharma,Cybersecurity Analyst,average,4,0
+resume_338_cybersecurity_analyst_strong.txt,Anjali Hegde,Cybersecurity Analyst,strong,5,2
+resume_339_business_analyst_average.txt,Arjun Malhotra,Business Analyst,average,4,4
+resume_340_mlops_engineer_weak.txt,Madhuri Murthy,MLOps Engineer,weak,2,0
+resume_341_nlp_engineer_weak.txt,Anjali Gowda,NLP Engineer,weak,1,0
+resume_342_cybersecurity_analyst_strong.txt,Nandini Gowda,Cybersecurity Analyst,strong,5,5
+resume_343_python_developer_average.txt,Amrita Mehta,Python Developer,average,4,1
+resume_344_data_analyst_weak.txt,Bhavana Nair,Data Analyst,weak,2,0
+resume_345_machine_learning_engineer_weak.txt,Sowmya Kulkarni,Machine Learning Engineer,weak,1,0
+resume_346_android_developer_strong.txt,Vikram Mehta,Android Developer,strong,5,4
+resume_347_cloud_engineer_average.txt,Vikram Bhat,Cloud Engineer,average,4,2
+resume_348_mlops_engineer_strong.txt,Neha Prasad,MLOps Engineer,strong,5,2
+resume_349_full_stack_developer_average.txt,Chaitra Reddy,Full Stack Developer,average,4,1
+resume_350_machine_learning_engineer_weak.txt,Neha Shetty,Machine Learning Engineer,weak,1,1
+resume_351_nlp_engineer_weak.txt,Aditya Banerjee,NLP Engineer,weak,2,1
+resume_352_nlp_engineer_strong.txt,Deepa Sinha,NLP Engineer,strong,6,2
+resume_353_node_js_backend_developer_average.txt,Nandini Jain,Node.js Backend Developer,average,4,1
+resume_354_business_analyst_weak.txt,Sanjay Banerjee,Business Analyst,weak,1,1
+resume_355_mlops_engineer_weak.txt,Karthik Mishra,MLOps Engineer,weak,1,1
+resume_356_nlp_engineer_average.txt,Varun Sinha,NLP Engineer,average,5,5
+resume_357_full_stack_developer_average.txt,Tarun Singh,Full Stack Developer,average,6,0
+resume_358_qa_automation_engineer_average.txt,Naveen Pillai,QA Automation Engineer,average,4,3
+resume_359_mlops_engineer_weak.txt,Sowmya Bhat,MLOps Engineer,weak,1,0
+resume_360_cybersecurity_analyst_average.txt,Aishwarya Verma,Cybersecurity Analyst,average,4,1
+resume_361_node_js_backend_developer_strong.txt,Kiran Shenoy,Node.js Backend Developer,strong,5,1
+resume_362_frontend_developer_average.txt,Pallavi Mehta,Frontend Developer,average,3,0
+resume_363_python_developer_average.txt,Lokesh Naidu,Python Developer,average,3,1
+resume_364_data_analyst_strong.txt,Mohan Dutta,Data Analyst,strong,6,4
+resume_365_mlops_engineer_strong.txt,Pranav Jain,MLOps Engineer,strong,5,3
+resume_366_cybersecurity_analyst_weak.txt,Pranav Srinivas,Cybersecurity Analyst,weak,1,1
+resume_367_machine_learning_engineer_strong.txt,Rohit Tiwari,Machine Learning Engineer,strong,6,4
+resume_368_cybersecurity_analyst_average.txt,Sanjay Verma,Cybersecurity Analyst,average,3,2
+resume_369_full_stack_developer_strong.txt,Keerthi Singh,Full Stack Developer,strong,7,2
+resume_370_devops_engineer_weak.txt,Bhavana Saxena,DevOps Engineer,weak,1,0
+resume_371_bi_developer_average.txt,Nikhil Sharma,BI Developer,average,3,3
+resume_372_data_analyst_average.txt,Arjun Gupta,Data Analyst,average,4,0
+resume_373_cloud_engineer_average.txt,Riya Reddy,Cloud Engineer,average,3,5
+resume_374_machine_learning_engineer_strong.txt,Sahana Kumar,Machine Learning Engineer,strong,6,4
+resume_375_android_developer_average.txt,Karthik Rangan,Android Developer,average,4,3
+resume_376_nlp_engineer_average.txt,Abhishek Shetty,NLP Engineer,average,5,4
+resume_377_cybersecurity_analyst_strong.txt,Yash Iyer,Cybersecurity Analyst,strong,5,2
+resume_378_cloud_engineer_strong.txt,Kiran Das,Cloud Engineer,strong,5,4
+resume_379_qa_automation_engineer_weak.txt,Harsha Joshi,QA Automation Engineer,weak,2,1
+resume_380_mlops_engineer_strong.txt,Pallavi Shenoy,MLOps Engineer,strong,5,5
+resume_381_machine_learning_engineer_average.txt,Arjun Das,Machine Learning Engineer,average,5,2
+resume_382_full_stack_developer_average.txt,Rohit Kaur,Full Stack Developer,average,4,1
+resume_383_python_developer_strong.txt,Vikram Verma,Python Developer,strong,5,3
+resume_384_machine_learning_engineer_weak.txt,Gaurav Iyer,Machine Learning Engineer,weak,1,1
+resume_385_android_developer_strong.txt,Sanjay Agarwal,Android Developer,strong,5,6
+resume_386_devops_engineer_average.txt,Deepa Gupta,DevOps Engineer,average,3,4
+resume_387_node_js_backend_developer_strong.txt,Abhishek Ghosh,Node.js Backend Developer,strong,5,3
+resume_388_node_js_backend_developer_strong.txt,Tarun Sharma,Node.js Backend Developer,strong,5,2
+resume_389_nlp_engineer_strong.txt,Abhishek Reddy,NLP Engineer,strong,6,4
+resume_390_machine_learning_engineer_average.txt,Ishaan Gowda,Machine Learning Engineer,average,4,4
+resume_391_data_analyst_average.txt,Swati Acharya,Data Analyst,average,4,0
+resume_392_cybersecurity_analyst_average.txt,Vikram Murthy,Cybersecurity Analyst,average,4,0
+resume_393_android_developer_weak.txt,Varun Das,Android Developer,weak,1,0
+resume_394_android_developer_average.txt,Vikram Naidu,Android Developer,average,3,4
+resume_395_cloud_engineer_weak.txt,Naveen Agarwal,Cloud Engineer,weak,2,0
+resume_396_frontend_developer_average.txt,Shruti Acharya,Frontend Developer,average,3,0
+resume_397_cybersecurity_analyst_weak.txt,Manoj Desai,Cybersecurity Analyst,weak,2,1
+resume_398_frontend_developer_average.txt,Rahul Kaur,Frontend Developer,average,4,2
+resume_399_machine_learning_engineer_strong.txt,Sanjay Shetty,Machine Learning Engineer,strong,6,3
+resume_400_android_developer_weak.txt,Pooja Verma,Android Developer,weak,1,0
+resume_401_bi_developer_strong.txt,Abhishek Pandey,BI Developer,strong,5,1
+resume_402_business_analyst_average.txt,Kavya Jain,Business Analyst,average,3,0
+resume_403_machine_learning_engineer_average.txt,Jyoti Kaur,Machine Learning Engineer,average,5,1
+resume_404_data_analyst_strong.txt,Ritu Patel,Data Analyst,strong,6,4
+resume_405_business_analyst_average.txt,Kavya Hosur,Business Analyst,average,3,4
+resume_406_business_analyst_average.txt,Shruti Bose,Business Analyst,average,3,0
+resume_407_bi_developer_average.txt,Sindhu Murthy,BI Developer,average,4,2
+resume_408_bi_developer_strong.txt,Vivek Bhat,BI Developer,strong,5,1
+resume_409_nlp_engineer_average.txt,Riya Naidu,NLP Engineer,average,3,1
+resume_410_data_analyst_strong.txt,Karthik Patel,Data Analyst,strong,6,2
+resume_411_python_developer_average.txt,Nikhil Reddy,Python Developer,average,4,2
+resume_412_frontend_developer_weak.txt,Manoj Menon,Frontend Developer,weak,1,1
+resume_413_node_js_backend_developer_average.txt,Vivek Patel,Node.js Backend Developer,average,3,3
+resume_414_android_developer_strong.txt,Ritu Desai,Android Developer,strong,5,6
+resume_415_cloud_engineer_average.txt,Vivek Desai,Cloud Engineer,average,4,3
+resume_416_python_developer_strong.txt,Gaurav Das,Python Developer,strong,5,2
+resume_417_mlops_engineer_weak.txt,Nikhil Chopra,MLOps Engineer,weak,2,1
+resume_418_machine_learning_engineer_average.txt,Swati Sharma,Machine Learning Engineer,average,4,3
+resume_419_cybersecurity_analyst_weak.txt,Shruti Pandey,Cybersecurity Analyst,weak,1,0
+resume_420_machine_learning_engineer_average.txt,Anjali Kamath,Machine Learning Engineer,average,4,2
+resume_421_node_js_backend_developer_strong.txt,Abhishek Jain,Node.js Backend Developer,strong,5,6
+resume_422_full_stack_developer_strong.txt,Tarun Sinha,Full Stack Developer,strong,7,2
+resume_423_frontend_developer_strong.txt,Akash Shetty,Frontend Developer,strong,5,4
+resume_424_qa_automation_engineer_strong.txt,Anjali Shetty,QA Automation Engineer,strong,5,2
+resume_425_cybersecurity_analyst_weak.txt,Sneha Das,Cybersecurity Analyst,weak,2,0
+resume_426_mlops_engineer_average.txt,Kavya Dutta,MLOps Engineer,average,4,1
+resume_427_mlops_engineer_average.txt,Madhuri Banerjee,MLOps Engineer,average,4,3
+resume_428_android_developer_weak.txt,Ajay Chopra,Android Developer,weak,1,1
+resume_429_python_developer_strong.txt,Ananya Mishra,Python Developer,strong,5,4
+resume_430_devops_engineer_strong.txt,Deepa Gowda,DevOps Engineer,strong,6,2
+resume_431_machine_learning_engineer_weak.txt,Kavya Shenoy,Machine Learning Engineer,weak,1,1
+resume_432_machine_learning_engineer_weak.txt,Kavya Shetty,Machine Learning Engineer,weak,2,1
+resume_433_devops_engineer_weak.txt,Bhavana Reddy,DevOps Engineer,weak,2,0
+resume_434_bi_developer_weak.txt,Lakshmi Kaur,BI Developer,weak,1,1
+resume_435_bi_developer_average.txt,Pooja Naidu,BI Developer,average,3,4
+resume_436_android_developer_weak.txt,Vidya Ghosh,Android Developer,weak,2,0
+resume_437_python_developer_strong.txt,Swati Bhat,Python Developer,strong,5,2
+resume_438_qa_automation_engineer_average.txt,Rohit Desai,QA Automation Engineer,average,3,1
+resume_439_full_stack_developer_weak.txt,Sahana Malhotra,Full Stack Developer,weak,3,0
+resume_440_data_analyst_average.txt,Anjali Patel,Data Analyst,average,5,2
+resume_441_machine_learning_engineer_average.txt,Mohan Mehta,Machine Learning Engineer,average,5,4
+resume_442_data_analyst_strong.txt,Kiran Chopra,Data Analyst,strong,6,2
+resume_443_python_developer_strong.txt,Isha Pandey,Python Developer,strong,5,1
+resume_444_python_developer_weak.txt,Ritu Sinha,Python Developer,weak,2,0
+resume_445_devops_engineer_average.txt,Varun Shetty,DevOps Engineer,average,4,1
+resume_446_frontend_developer_average.txt,Aarav Gowda,Frontend Developer,average,4,2
+resume_447_bi_developer_average.txt,Yash Das,BI Developer,average,4,1
+resume_448_business_analyst_weak.txt,Lokesh Iyer,Business Analyst,weak,1,1
+resume_449_full_stack_developer_average.txt,Lakshmi Reddy,Full Stack Developer,average,5,3
+resume_450_full_stack_developer_weak.txt,Pranav Iyer,Full Stack Developer,weak,3,1
+resume_451_devops_engineer_strong.txt,Dinesh Rangan,DevOps Engineer,strong,6,6
+resume_452_mlops_engineer_average.txt,Pooja Pandey,MLOps Engineer,average,3,1
+resume_453_frontend_developer_weak.txt,Rahul Shenoy,Frontend Developer,weak,2,0
+resume_454_frontend_developer_weak.txt,Anjali Chopra,Frontend Developer,weak,2,0
+resume_455_nlp_engineer_weak.txt,Harsha Das,NLP Engineer,weak,2,0
+resume_456_data_analyst_strong.txt,Deepa Pandey,Data Analyst,strong,6,2
+resume_457_cybersecurity_analyst_average.txt,Karthik Verma,Cybersecurity Analyst,average,4,2
+resume_458_cybersecurity_analyst_average.txt,Bhavana Patel,Cybersecurity Analyst,average,4,4
+resume_459_data_analyst_weak.txt,Tarun Gowda,Data Analyst,weak,2,1
+resume_460_bi_developer_strong.txt,Priya Verma,BI Developer,strong,5,6
+resume_461_data_analyst_average.txt,Nandini Murthy,Data Analyst,average,4,0
+resume_462_full_stack_developer_average.txt,Gaurav Nair,Full Stack Developer,average,5,2
+resume_463_nlp_engineer_strong.txt,Sowmya Acharya,NLP Engineer,strong,6,6
+resume_464_devops_engineer_weak.txt,Sneha Ghosh,DevOps Engineer,weak,2,0
+resume_465_devops_engineer_average.txt,Vidya Agarwal,DevOps Engineer,average,5,4
+resume_466_mlops_engineer_average.txt,Priya Raman,MLOps Engineer,average,4,5
+resume_467_nlp_engineer_strong.txt,Shruti Shetty,NLP Engineer,strong,6,2
+resume_468_android_developer_strong.txt,Tanvi Patel,Android Developer,strong,5,2
+resume_469_python_developer_weak.txt,Aishwarya Banerjee,Python Developer,weak,1,1
+resume_470_machine_learning_engineer_average.txt,Anjali Mishra,Machine Learning Engineer,average,4,4
+resume_471_frontend_developer_strong.txt,Rohit Pandey,Frontend Developer,strong,5,2
+resume_472_android_developer_average.txt,Rohan Verma,Android Developer,average,3,0
+resume_473_devops_engineer_strong.txt,Amrita Menon,DevOps Engineer,strong,6,2
+resume_474_cloud_engineer_strong.txt,Gaurav Singh,Cloud Engineer,strong,5,3
+resume_475_node_js_backend_developer_strong.txt,Ishaan Jain,Node.js Backend Developer,strong,5,5
+resume_476_cybersecurity_analyst_weak.txt,Rohit Chopra,Cybersecurity Analyst,weak,1,0
+resume_477_devops_engineer_average.txt,Riya Nair,DevOps Engineer,average,4,2
+resume_478_nlp_engineer_weak.txt,Sanjay Chandra,NLP Engineer,weak,2,0
+resume_479_machine_learning_engineer_strong.txt,Shruti Gupta,Machine Learning Engineer,strong,6,3
+resume_480_business_analyst_strong.txt,Ajay Acharya,Business Analyst,strong,5,1
+resume_481_frontend_developer_strong.txt,Kavya Verma,Frontend Developer,strong,5,3
+resume_482_cloud_engineer_average.txt,Rohit Jain,Cloud Engineer,average,4,2
+resume_483_nlp_engineer_average.txt,Pooja Yadav,NLP Engineer,average,4,2
+resume_484_mlops_engineer_weak.txt,Sagar Malhotra,MLOps Engineer,weak,2,0
+resume_485_machine_learning_engineer_weak.txt,Naveen Kaur,Machine Learning Engineer,weak,1,0
+resume_486_data_analyst_average.txt,Isha Gupta,Data Analyst,average,4,2
+resume_487_python_developer_career_switcher.txt,Amrita Malhotra,Python Developer,career_switcher,1,0
+resume_488_python_developer_weak.txt,Sneha Singh,Python Developer,weak,1,1
+resume_489_devops_engineer_average.txt,Ishaan Rao,DevOps Engineer,average,4,5
+resume_490_cloud_engineer_average.txt,Tarun Bhat,Cloud Engineer,average,3,2
+resume_491_qa_automation_engineer_weak.txt,Sanjay Malhotra,QA Automation Engineer,weak,1,1
+resume_492_nlp_engineer_weak.txt,Abhishek Sinha,NLP Engineer,weak,1,0
+resume_493_frontend_developer_strong.txt,Swati Tiwari,Frontend Developer,strong,5,2
+resume_494_bi_developer_average.txt,Ritu Bhat,BI Developer,average,3,0
+resume_495_business_analyst_strong.txt,Ananya Thakur,Business Analyst,strong,5,6
+resume_496_data_analyst_weak.txt,Arjun Kamath,Data Analyst,weak,2,1
+resume_497_full_stack_developer_average.txt,Sagar Banerjee,Full Stack Developer,average,4,2
+resume_498_node_js_backend_developer_weak.txt,Sahana Bose,Node.js Backend Developer,weak,1,1
+resume_499_business_analyst_career_switcher.txt,Vikram Gupta,Business Analyst,career_switcher,1,0
+resume_500_qa_automation_engineer_average.txt,Chaitra Kumar,QA Automation Engineer,average,4,3

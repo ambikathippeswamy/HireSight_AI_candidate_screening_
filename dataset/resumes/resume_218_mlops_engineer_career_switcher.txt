@@ -1,0 +1,22 @@
+Name: Ananya Fernandes
+Email: ananya.fernandes218@example.com
+Phone: +91 9528214705
+Location: Mysuru
+
+PROFESSIONAL SUMMARY
+Professional moving into MLOps Engineer roles after a career in operations. Learning MLflow.
+
+SKILLS
+MLflow, Communication, Excel, Project management
+
+INTERNSHIP
+Intern, Quantix Digital (6 months)
+- Built features using MLflow. Cut processing time by 20%.
+- Implemented features using MLflow. Reduced manual work by 22%.
+- Designed features using MLflow. Automated 41+ weekly tasks.
+
+PROJECTS
+- Built a dashboard with MLflow and documented the results.
+
+EDUCATION
+B.E. in Computer Science, Lakeview College of Engineering, 2017

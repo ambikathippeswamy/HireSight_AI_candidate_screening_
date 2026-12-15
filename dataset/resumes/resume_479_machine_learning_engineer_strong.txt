@@ -1,0 +1,21 @@
+Name: Shruti Gupta
+Email: shruti.gupta479@example.com
+Phone: +91 8694767650
+Location: Delhi
+
+PROFESSIONAL SUMMARY
+Machine Learning Engineer with 3 years of experience in Python and related tools.
+
+SKILLS
+Python, Machine Learning, Deep Learning, TensorFlow, Scikit-learn, NumPy, SQL, Docker
+
+EXPERIENCE
+Machine Learning Engineer, Nimbus Labs (3 years)
+- Implemented features using Machine Learning. Served 37+ users.
+- Implemented features using TensorFlow. Reduced manual work by 32%.
+
+PROJECTS
+- Developed an end-to-end dashboard using NumPy and presented it to the team.
+
+EDUCATION
+Bachelor of Engineering in Electronics and Communication, Greenfield University, 2015

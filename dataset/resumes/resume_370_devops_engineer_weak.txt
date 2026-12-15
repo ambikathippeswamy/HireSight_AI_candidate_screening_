@@ -1,0 +1,20 @@
+Name: Bhavana Saxena
+Email: bhavana.saxena370@example.com
+Phone: +91 9056811706
+Location: Mumbai
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level DevOps Engineer opportunity. Keen to learn.
+
+SKILLS
+Docker, MS Office, Communication
+
+INTERNSHIP
+Two-week workshop on computer basics.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Bachelor of Engineering in Electronics and Communication, Lakeview College of Engineering, 2024

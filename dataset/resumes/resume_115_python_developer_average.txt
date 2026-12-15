@@ -1,0 +1,24 @@
+Name: Ishaan Sinha
+Email: ishaan.sinha115@example.com
+Phone: +91 7937941554
+Location: Jaipur
+
+PROFESSIONAL SUMMARY
+Python Developer with 2 years of experience in SQL and related tools.
+
+SKILLS
+SQL, Git, Python, Django, MySQL
+
+EXPERIENCE
+Python Developer, Brightwave Systems (2 years)
+- Created features using Git. Served 17+ users.
+- Designed features using SQL. Served 54+ users.
+
+PROJECTS
+- Designed a Python based internal tool used by 329+ people.
+
+EDUCATION
+B.Tech in Information Technology, Hilltop College of Science, 2024
+
+CERTIFICATIONS
+AWS Certified Cloud Practitioner

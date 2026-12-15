@@ -1,0 +1,26 @@
+Name: Amrita Thakur
+Email: amrita.thakur326@example.com
+Phone: +91 7878753336
+Location: Hyderabad
+
+PROFESSIONAL SUMMARY
+Machine Learning Engineer with 4 years of experience in Python and related tools.
+
+SKILLS
+Python, Deep Learning, NumPy, Scikit-learn, Git
+
+EXPERIENCE
+Machine Learning Engineer, Aurora Infotech (4 years)
+- Developed features using Deep Learning. Cut processing time by 51%.
+- Created features using Deep Learning. Automated 22+ weekly tasks.
+- Created features using NumPy. Served 59+ users.
+
+PROJECTS
+- Implemented a Deep Learning based data pipeline used by 398+ people.
+- Implemented a NumPy based report used by 350+ people.
+
+EDUCATION
+Bachelor of Engineering in Electronics and Communication, Greenfield University, 2016
+
+CERTIFICATIONS
+CompTIA Security+

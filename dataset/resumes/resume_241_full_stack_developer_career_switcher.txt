@@ -1,0 +1,21 @@
+Name: Priya Tiwari
+Email: priya.tiwari241@example.com
+Phone: +91 7302224247
+Location: Kochi
+
+PROFESSIONAL SUMMARY
+Professional moving into Full Stack Developer roles after a career in operations. Learning Node.js.
+
+SKILLS
+Node.js, HTML, Communication, Excel, Project management
+
+INTERNSHIP
+Intern, Lumina Software (6 months)
+- Built features using Node.js. Improved performance by 17%.
+- Built features using HTML. Improved performance by 41%.
+
+PROJECTS
+- Created a Node.js based report used by 109+ people.
+
+EDUCATION
+B.Tech in Information Technology, Lakeview College of Engineering, 2016

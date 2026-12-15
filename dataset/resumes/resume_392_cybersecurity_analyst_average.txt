@@ -1,0 +1,22 @@
+Name: Vikram Murthy
+Email: vikram.murthy392@example.com
+Phone: +91 7898622284
+Location: Pune
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Cybersecurity Analyst opportunity. Keen to learn.
+
+SKILLS
+SIEM, Linux, Networking, Security, Splunk, AWS
+
+INTERNSHIP
+Intern, Brightwave Systems (6 months)
+- Implemented features using Security. Improved performance by 24%.
+- Developed features using Linux. Cut processing time by 31%.
+- Built features using Security. Automated 48+ weekly tasks.
+
+PROJECTS
+- Built a Security based prototype used by 472+ people.
+
+EDUCATION
+Bachelor of Engineering in Electronics and Communication, Hilltop College of Science, 2023

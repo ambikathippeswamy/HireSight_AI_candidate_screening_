@@ -1,0 +1,21 @@
+Name: Suresh Iyer
+Email: suresh.iyer300@example.com
+Phone: +91 7245047171
+Location: Kochi
+
+PROFESSIONAL SUMMARY
+Android Developer with 3 years of experience in Android and related tools.
+
+SKILLS
+Android, Kotlin, Java, Git, SQLite, Retrofit, Jetpack Compose
+
+EXPERIENCE
+Android Developer, Nimbus Labs (3 years)
+- Created features using Kotlin. Cut processing time by 54%.
+- Created features using Kotlin. Automated 54+ weekly tasks.
+
+PROJECTS
+- Created a data pipeline with Git and documented the results.
+
+EDUCATION
+Bachelor of Engineering in Electronics and Communication, Sample University, 2024

@@ -1,0 +1,22 @@
+Name: Madhuri Banerjee
+Email: madhuri.banerjee427@example.com
+Phone: +91 9315611145
+Location: Pune
+
+PROFESSIONAL SUMMARY
+MLOps Engineer with 3 years of experience in AWS and related tools.
+
+SKILLS
+AWS, Kubernetes, MLflow, Python, Jenkins
+
+EXPERIENCE
+MLOps Engineer, Zenith Solutions (3 years)
+- Developed features using AWS. Improved performance by 37%.
+- Designed features using AWS. Served 37+ users.
+- Developed features using AWS. Reduced manual work by 60%.
+
+PROJECTS
+- Built a Kubernetes based mobile app used by 68+ people.
+
+EDUCATION
+M.Tech in Computer Science, Northstar University, 2018

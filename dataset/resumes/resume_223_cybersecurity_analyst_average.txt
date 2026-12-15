@@ -1,0 +1,23 @@
+Name: Lakshmi Patel
+Email: lakshmi.patel223@example.com
+Phone: +91 9897752821
+Location: Jaipur
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Cybersecurity Analyst opportunity. Keen to learn.
+
+SKILLS
+Networking, Linux, Security, Nmap
+
+INTERNSHIP
+Intern, Lumina Software (6 months)
+- Built features using Networking. Improved performance by 37%.
+- Created features using Networking. Cut processing time by 49%.
+- Implemented features using Networking. Improved performance by 27%.
+
+PROJECTS
+- Developed a Networking based dashboard used by 287+ people.
+- Created a automation tool with Security and documented the results.
+
+EDUCATION
+B.Sc in Computer Science, Northstar University, 2023

@@ -1,0 +1,24 @@
+Name: Dinesh Shenoy
+Email: dinesh.shenoy283@example.com
+Phone: +91 7414013682
+Location: Kochi
+
+PROFESSIONAL SUMMARY
+Android Developer with 1 years of experience in Kotlin and related tools.
+
+SKILLS
+Kotlin, Java, Android, REST API, Git, Firebase, Jetpack Compose, SQLite
+
+EXPERIENCE
+Android Developer, Vertex Analytics (1 years)
+- Designed features using Kotlin. Served 59+ users.
+- Developed features using Java. Automated 36+ weekly tasks.
+- Created features using Kotlin. Cut processing time by 24%.
+
+PROJECTS
+- Implemented a mobile app with Git and documented the results.
+- Developed an end-to-end automation tool using REST API and presented it to the team.
+- Built a Kotlin based mobile app used by 53+ people.
+
+EDUCATION
+B.E. in Computer Science, Bright Valley Institute of Technology, 2014

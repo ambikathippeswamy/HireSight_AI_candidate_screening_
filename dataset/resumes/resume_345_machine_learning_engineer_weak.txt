@@ -1,0 +1,20 @@
+Name: Sowmya Kulkarni
+Email: sowmya.kulkarni345@example.com
+Phone: +91 8783571444
+Location: Bengaluru
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Machine Learning Engineer opportunity. Keen to learn.
+
+SKILLS
+NumPy, Teamwork
+
+INTERNSHIP
+Short training programme at a local centre.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Greenfield University, 2019

@@ -1,0 +1,24 @@
+Name: Sindhu Mishra
+Email: sindhu.mishra134@example.com
+Phone: +91 9468598519
+Location: Delhi
+
+PROFESSIONAL SUMMARY
+Node.js Backend Developer with 2 years of experience in Node.js and related tools.
+
+SKILLS
+Node.js, Express, MongoDB, REST API, JavaScript, SQL, Docker
+
+EXPERIENCE
+Node.js Backend Developer, Pinnacle Technologies (2 years)
+- Implemented features using JavaScript. Automated 51+ weekly tasks.
+- Developed features using Express. Reduced manual work by 23%.
+- Created features using Express. Served 37+ users.
+
+PROJECTS
+- Developed a mobile app with REST API and documented the results.
+- Implemented an end-to-end automation tool using Express and presented it to the team.
+- Created a web application with Express and documented the results.
+
+EDUCATION
+B.Sc in Computer Science, Lakeview College of Engineering, 2013

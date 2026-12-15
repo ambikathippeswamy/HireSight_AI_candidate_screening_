@@ -1,0 +1,20 @@
+Name: Tanvi Verma
+Email: tanvi.verma59@example.com
+Phone: +91 7026979375
+Location: Hyderabad
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Python Developer opportunity. Keen to learn.
+
+SKILLS
+SQL, REST API, Communication
+
+INTERNSHIP
+Short training programme at a local centre.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Master of Computer Applications (MCA), Lakeview College of Engineering, 2015

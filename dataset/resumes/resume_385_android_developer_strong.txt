@@ -1,0 +1,22 @@
+Name: Sanjay Agarwal
+Email: sanjay.agarwal385@example.com
+Phone: +91 8855956310
+Location: Delhi
+
+PROFESSIONAL SUMMARY
+Android Developer with 6 years of experience in Kotlin and related tools.
+
+SKILLS
+Kotlin, Java, Android, REST API, Git, Retrofit, SQLite, Firebase
+
+EXPERIENCE
+Android Developer, Quantix Digital (6 years)
+- Created features using Java. Cut processing time by 44%.
+- Implemented features using REST API. Cut processing time by 43%.
+
+PROJECTS
+- Built a Kotlin based report used by 44+ people.
+- Developed a Android based dashboard used by 71+ people.
+
+EDUCATION
+B.Sc in Computer Science, Hilltop College of Science, 2014

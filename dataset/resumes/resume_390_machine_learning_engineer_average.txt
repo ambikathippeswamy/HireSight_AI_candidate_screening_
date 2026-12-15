@@ -1,0 +1,25 @@
+Name: Ishaan Gowda
+Email: ishaan.gowda390@example.com
+Phone: +91 9452883404
+Location: Gurugram
+
+PROFESSIONAL SUMMARY
+Machine Learning Engineer with 4 years of experience in Machine Learning and related tools.
+
+SKILLS
+Machine Learning, Scikit-learn, TensorFlow, Deep Learning, SQL, Docker
+
+EXPERIENCE
+Machine Learning Engineer, Cobalt Networks (4 years)
+- Designed features using Deep Learning. Reduced manual work by 23%.
+- Implemented features using Machine Learning. Cut processing time by 29%.
+
+PROJECTS
+- Created a prototype with TensorFlow and documented the results.
+- Implemented a automation tool with TensorFlow and documented the results.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Lakeview College of Engineering, 2014
+
+CERTIFICATIONS
+Microsoft PL-300

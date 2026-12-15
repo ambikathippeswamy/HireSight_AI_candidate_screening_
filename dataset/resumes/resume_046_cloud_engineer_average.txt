@@ -1,0 +1,23 @@
+Name: Aditya Iyer
+Email: aditya.iyer46@example.com
+Phone: +91 8930335148
+Location: Kolkata
+
+PROFESSIONAL SUMMARY
+Cloud Engineer with 5 years of experience in Docker and related tools.
+
+SKILLS
+Docker, AWS, Python, Linux, Kubernetes, Git
+
+EXPERIENCE
+Cloud Engineer, Zenith Solutions (5 years)
+- Implemented features using Linux. Served 54+ users.
+- Implemented features using Linux. Improved performance by 13%.
+- Created features using Docker. Served 22+ users.
+
+PROJECTS
+- Created a web application with Docker and documented the results.
+- Developed a AWS based prototype used by 324+ people.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Bright Valley Institute of Technology, 2019

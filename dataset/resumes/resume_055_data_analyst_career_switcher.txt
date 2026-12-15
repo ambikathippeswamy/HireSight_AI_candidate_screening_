@@ -1,0 +1,22 @@
+Name: Kiran Sinha
+Email: kiran.sinha55@example.com
+Phone: +91 7197562428
+Location: Kochi
+
+PROFESSIONAL SUMMARY
+Professional moving into Data Analyst roles after a career in operations. Learning Python.
+
+SKILLS
+Python, Data Analysis, Communication, Excel, Project management
+
+INTERNSHIP
+Intern, Zenith Solutions (6 months)
+- Developed features using Python. Cut processing time by 16%.
+- Designed features using Data Analysis. Cut processing time by 39%.
+- Built features using Data Analysis. Served 46+ users.
+
+PROJECTS
+- Developed a report with Data Analysis and documented the results.
+
+EDUCATION
+Bachelor of Science in Statistics, Greenfield University, 2015

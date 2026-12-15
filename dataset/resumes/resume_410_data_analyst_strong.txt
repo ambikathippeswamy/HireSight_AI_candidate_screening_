@@ -1,0 +1,22 @@
+Name: Karthik Patel
+Email: karthik.patel410@example.com
+Phone: +91 8980189717
+Location: Chennai
+
+PROFESSIONAL SUMMARY
+Data Analyst with 2 years of experience in Python and related tools.
+
+SKILLS
+Python, SQL, Excel, Power BI, Data Analysis, Pandas, Matplotlib, Google Sheets, Tableau
+
+EXPERIENCE
+Data Analyst, Skyline Apps (2 years)
+- Implemented features using Pandas. Served 40+ users.
+- Implemented features using Excel. Reduced manual work by 26%.
+- Implemented features using Excel. Reduced manual work by 19%.
+
+PROJECTS
+- Designed an end-to-end automation tool using Data Analysis and presented it to the team.
+
+EDUCATION
+B.E. in Computer Science, Northstar University, 2023

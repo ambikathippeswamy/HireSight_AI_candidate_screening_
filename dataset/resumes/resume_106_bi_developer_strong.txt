@@ -1,0 +1,23 @@
+Name: Anjali Saxena
+Email: anjali.saxena106@example.com
+Phone: +91 9104840359
+Location: Jaipur
+
+PROFESSIONAL SUMMARY
+BI Developer with 1 years of experience in Power BI and related tools.
+
+SKILLS
+Power BI, SQL, DAX, Data Modeling, Excel, Tableau, Azure, Communication
+
+EXPERIENCE
+BI Developer, Nimbus Labs (1 years)
+- Implemented features using DAX. Cut processing time by 22%.
+- Created features using SQL. Cut processing time by 27%.
+- Developed features using Excel. Improved performance by 51%.
+
+PROJECTS
+- Created a Power BI based mobile app used by 405+ people.
+- Developed a prototype with Power BI and documented the results.
+
+EDUCATION
+Bachelor of Business Administration, Bright Valley Institute of Technology, 2024

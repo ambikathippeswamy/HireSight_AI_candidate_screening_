@@ -1,0 +1,20 @@
+Name: Jyoti Desai
+Email: jyoti.desai330@example.com
+Phone: +91 7489156201
+Location: Mumbai
+
+PROFESSIONAL SUMMARY
+Python Developer with 1 years of experience in Git and related tools.
+
+SKILLS
+Git, MS Office, C
+
+INTERNSHIP
+Two-week workshop on computer basics.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Master of Computer Applications (MCA), Bright Valley Institute of Technology, 2023

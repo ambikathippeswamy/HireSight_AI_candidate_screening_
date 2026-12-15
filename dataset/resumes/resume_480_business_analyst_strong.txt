@@ -1,0 +1,22 @@
+Name: Ajay Acharya
+Email: ajay.acharya480@example.com
+Phone: +91 9789511423
+Location: Mumbai
+
+PROFESSIONAL SUMMARY
+Business Analyst with 1 years of experience in SQL and related tools.
+
+SKILLS
+SQL, Excel, Power BI, Requirements Gathering, Communication, Process mapping, Python, Jira
+
+EXPERIENCE
+Business Analyst, Pinnacle Technologies (1 years)
+- Implemented features using Excel. Automated 24+ weekly tasks.
+- Designed features using Excel. Cut processing time by 12%.
+
+PROJECTS
+- Designed a internal tool with Power BI and documented the results.
+- Implemented an end-to-end mobile app using SQL and presented it to the team.
+
+EDUCATION
+B.Tech in Information Technology, Hilltop College of Science, 2012

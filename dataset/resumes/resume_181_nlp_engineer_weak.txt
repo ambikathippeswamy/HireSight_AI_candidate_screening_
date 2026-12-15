@@ -1,0 +1,20 @@
+Name: Ajay Hegde
+Email: ajay.hegde181@example.com
+Phone: +91 7735061358
+Location: Hyderabad
+
+PROFESSIONAL SUMMARY
+NLP Engineer with 1 years of experience in Docker and related tools.
+
+SKILLS
+Docker, NLP, Java, Teamwork
+
+INTERNSHIP
+Short training programme at a local centre.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Diploma in Computer Applications, City Training Centre, 2021

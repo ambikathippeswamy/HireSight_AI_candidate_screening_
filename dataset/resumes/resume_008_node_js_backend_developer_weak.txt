@@ -1,0 +1,20 @@
+Name: Jyoti Acharya
+Email: jyoti.acharya8@example.com
+Phone: +91 7500254614
+Location: Coimbatore
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Node.js Backend Developer opportunity. Keen to learn.
+
+SKILLS
+Node.js, Teamwork, MS Office
+
+INTERNSHIP
+Short training programme at a local centre.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Diploma in Computer Applications, Sample Polytechnic, 2020

@@ -1,0 +1,21 @@
+Name: Amrita Pandey
+Email: amrita.pandey157@example.com
+Phone: +91 8174867169
+Location: Kochi
+
+PROFESSIONAL SUMMARY
+NLP Engineer with 4 years of experience in PyTorch and related tools.
+
+SKILLS
+PyTorch, NLP, Deep Learning, Docker, Scikit-learn
+
+EXPERIENCE
+NLP Engineer, Vertex Analytics (4 years)
+- Created features using Docker. Improved performance by 11%.
+- Created features using PyTorch. Served 28+ users.
+
+PROJECTS
+- Built a dashboard with Docker and documented the results.
+
+EDUCATION
+B.Tech in Information Technology, Greenfield University, 2013

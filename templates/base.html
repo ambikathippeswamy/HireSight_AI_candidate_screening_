@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}HireSight | AI Candidate Screening{% endblock %}</title>
+<meta name="theme-color" content="#4f46e5">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%234f46e5'/%3E%3Cpath d='M32 14l5 13 13 5-13 5-5 13-5-13-13-5 13-5z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f5f6fa; --panel:#ffffff; --ink:#0f172a; --ink2:#334155; --muted:#64748b; --faint:#94a3b8;
+  --line:#e5e8ef; --line2:#eef0f5;
+  --brand:#4f46e5; --brand-dark:#4338ca; --brand-soft:#eef2ff; --brand-ring:#c7d2fe;
+  --side:#0b1020; --side2:#151b30; --side-ink:#aab2c8;
+  --green:#059669; --green-soft:#d1fae5; --amber:#b45309; --amber-soft:#fef3c7; --red:#dc2626; --red-soft:#fee2e2;
+  --radius:14px; --shadow:0 1px 2px rgba(15,23,42,.04),0 4px 16px rgba(15,23,42,.05);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-size:14px;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-dark)}
+h1,h2,h3{margin:0;color:var(--ink);letter-spacing:-.02em}
+h1{font-size:26px;font-weight:800;line-height:1.2}
+h2{font-size:16px;font-weight:700}
+h3{font-size:14px;font-weight:700}
+p{margin:0}
+.muted{color:var(--muted)}
+.sub{color:var(--muted);margin-top:6px;font-size:14px}
+
+/* ---------- Layout ---------- */
+.shell{display:flex;min-height:100vh}
+.sidebar{width:252px;flex:0 0 252px;background:var(--side);color:var(--side-ink);display:flex;flex-direction:column;padding:22px 14px;position:sticky;top:0;height:100vh}
+.brand{display:flex;align-items:center;gap:11px;padding:4px 10px 24px;color:#fff;font-weight:800;font-size:18px;letter-spacing:-.02em}
+.brand:hover{color:#fff}
+.brand-mark{width:36px;height:36px;border-radius:11px;background:linear-gradient(135deg,#818cf8,#4f46e5);display:grid;place-items:center;box-shadow:0 6px 16px rgba(79,70,229,.45)}
+.brand-mark svg{width:19px;height:19px;stroke:#fff}
+.brand small{display:block;font-size:11px;font-weight:500;color:#7c86a2;letter-spacing:.02em;margin-top:1px}
+.nav-label{font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#59627f;padding:14px 12px 8px}
+.nav a{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:10px;color:var(--side-ink);font-weight:600;margin-bottom:2px;transition:background .15s,color .15s}
+.nav a svg{width:18px;height:18px;flex:0 0 18px;stroke:currentColor}
+.nav a:hover{background:var(--side2);color:#fff}
+.nav a.active{background:linear-gradient(90deg,rgba(99,102,241,.28),rgba(99,102,241,.10));color:#fff;box-shadow:inset 3px 0 0 #818cf8}
+.side-note{margin-top:auto;background:var(--side2);border:1px solid #232a45;border-radius:12px;padding:14px;font-size:12px;line-height:1.55;color:#8b94b0}
+.side-note b{color:#d5daea;display:block;margin-bottom:4px;font-size:12.5px}
+.blind-btn{width:100%;margin-top:12px;display:flex;align-items:center;justify-content:space-between;background:var(--side2);border:1px solid #232a45;color:#aab2c8;border-radius:12px;padding:10px 12px;font:600 12.5px Inter,sans-serif;cursor:pointer}
+.blind-btn:hover{color:#fff;background:#1d2540}
+.blind-btn b{font-size:11px;letter-spacing:.08em;padding:2px 8px;border-radius:99px;background:#232a45;color:#aab2c8}
+.blind-btn.on{border-color:#818cf8;color:#fff}.blind-btn.on b{background:#4f46e5;color:#fff}
+.acct{margin-top:12px;display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--side2);border:1px solid #232a45;border-radius:12px;padding:10px 12px;font-size:12.5px;color:#d5daea}
+.acct span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}
+.acct small{display:block;font-size:10.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#7c86a2}
+.acct button{background:transparent;border:1px solid #2a3150;color:#aab2c8;border-radius:8px;padding:6px 10px;font:600 12px Inter,sans-serif;cursor:pointer}
+.acct button:hover{background:#1d2540;color:#fff}
+.sidebar{height:100vh;height:100dvh;overflow:hidden}
+.side-scroll{flex:1 1 auto;min-height:0;overflow-y:auto;display:flex;flex-direction:column;margin:0 -6px;padding:0 6px;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#2a3150 transparent}
+.side-scroll::-webkit-scrollbar{width:6px}
+.side-scroll::-webkit-scrollbar-thumb{background:#2a3150;border-radius:6px}
+.acct{flex:0 0 auto}
+
+.content{flex:1;min-width:0;display:flex;flex-direction:column}
+.topbar{display:none;align-items:center;justify-content:space-between;background:var(--side);color:#fff;padding:12px 18px;position:sticky;top:0;z-index:30}
+.menu-btn{background:transparent;border:1px solid #2a3150;color:#fff;border-radius:9px;width:38px;height:38px;display:grid;place-items:center;cursor:pointer}
+.menu-btn svg{width:20px;height:20px;stroke:#fff}
+main{width:100%;max-width:1240px;margin:0 auto;padding:34px 36px 60px}
+.crumbs{font-size:12.5px;color:var(--faint);margin-bottom:10px;font-weight:500}
+.crumbs a{color:var(--muted)}
+.crumbs a:hover{color:var(--brand)}
+.page-head{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-bottom:26px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+
+/* ---------- Cards / grid ---------- */
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:22px;margin-bottom:20px;box-shadow:var(--shadow)}
+.card-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px;flex-wrap:wrap}
+.card.flush{padding:0;overflow:hidden}
+.card.flush .card-head{padding:20px 22px 0;margin-bottom:14px}
+.grid{display:grid;gap:16px}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.split{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:20px;align-items:start}
+.stat-card{position:relative;margin-bottom:0;padding:20px}
+.stat-label{color:var(--muted);font-weight:600;font-size:13px}
+.stat{font-size:32px;font-weight:800;letter-spacing:-.03em;margin:8px 0 2px;line-height:1.1}
+.stat-note{font-size:12px;color:var(--faint)}
+.stat-icon{position:absolute;right:18px;top:18px;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--brand-soft);color:var(--brand)}
+.stat-icon svg{width:19px;height:19px;stroke:currentColor}
+.stat-icon.green{background:var(--green-soft);color:var(--green)}
+.stat-icon.amber{background:var(--amber-soft);color:var(--amber)}
+.stat-icon.red{background:var(--red-soft);color:var(--red)}
+.stat-wrap{margin-bottom:20px}
+
+/* ---------- Buttons / forms ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--brand);color:#fff;border:1px solid var(--brand);border-radius:10px;padding:10px 16px;font:600 13.5px Inter,sans-serif;cursor:pointer;text-decoration:none;box-shadow:0 1px 2px rgba(79,70,229,.25),0 4px 10px rgba(79,70,229,.18);transition:background .15s,transform .05s}
+.btn:hover{background:var(--brand-dark);color:#fff}
+.btn:active{transform:translateY(1px)}
+.btn svg{width:16px;height:16px;stroke:currentColor}
+.btn.ghost{background:#fff;color:var(--ink2);border-color:var(--line);box-shadow:0 1px 2px rgba(15,23,42,.04)}
+.btn.ghost:hover{background:#f8fafc;color:var(--ink);border-color:#d5dae6}
+.btn.block{width:100%}
+.btn[disabled]{opacity:.6;cursor:not-allowed}
+label,.lbl{display:block;color:var(--ink2);font-size:12.5px;font-weight:600;margin:0 0 7px}
+.hint{font-size:12px;color:var(--faint);margin-top:6px}
+input,textarea,select{width:100%;padding:10px 12px;border:1px solid #d9deea;border-radius:10px;font:inherit;background:#fff;color:var(--ink);outline:none;transition:border-color .15s,box-shadow .15s}
+input::placeholder,textarea::placeholder{color:#a3adc2}
+input:focus,textarea:focus,select:focus{border-color:var(--brand);box-shadow:0 0 0 4px var(--brand-soft)}
+select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='%2364748b' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;padding-right:34px}
+.field{margin-bottom:18px}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.filters{display:grid;grid-template-columns:1fr 1fr 1.6fr auto;gap:14px;align-items:end}
+
+/* ---------- Tables ---------- */
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th{text-align:left;padding:11px 18px;color:var(--muted);font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;background:#f9fafc;border-top:1px solid var(--line2);border-bottom:1px solid var(--line)}
+td{padding:14px 18px;border-bottom:1px solid var(--line2);vertical-align:middle}
+tbody tr{transition:background .12s}
+tbody tr:hover{background:#fafbff}
+tbody tr:last-child td{border-bottom:0}
+.who{display:flex;align-items:center;gap:12px;min-width:200px}
+.avatar{width:38px;height:38px;flex:0 0 38px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:13px;letter-spacing:.02em}
+.avatar.lg{width:64px;height:64px;flex-basis:64px;font-size:21px}
+.who-name{font-weight:650;color:var(--ink);display:block;line-height:1.3}
+.who-name:hover{color:var(--brand)}
+.who-sub{font-size:12px;color:var(--muted)}
+.job-link{font-weight:650;color:var(--ink)}
+.job-link:hover{color:var(--brand)}
+
+/* ---------- Badges / chips / score ---------- */
+.badge{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;font-size:12px;font-weight:600;white-space:nowrap}
+.badge::before{content:"";width:6px;height:6px;border-radius:50%;background:currentColor}
+.b-Shortlisted{background:var(--green-soft);color:#047857}
+.b-Review{background:var(--amber-soft);color:#92400e}
+.b-Not{background:var(--red-soft);color:#b91c1c}
+.chip{display:inline-block;background:var(--brand-soft);color:var(--brand-dark);padding:3px 9px;border-radius:7px;font-size:12px;font-weight:500;margin:0 4px 5px 0}
+.chip.miss{background:var(--red-soft);color:#b91c1c}
+.chip.more{background:#f1f5f9;color:var(--muted)}
+.chip.job{background:#f1f5f9;color:var(--ink2)}
+.score{min-width:128px}
+.score b{font-weight:700;font-size:14px}
+.bar{height:6px;background:#eceff5;border-radius:99px;overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%;border-radius:99px;background:var(--brand)}
+.bar.high i{background:linear-gradient(90deg,#10b981,#059669)}
+.bar.mid i{background:linear-gradient(90deg,#fbbf24,#d97706)}
+.bar.low i{background:linear-gradient(90deg,#f87171,#dc2626)}
+.row-link{font-weight:600;white-space:nowrap}
+
+/* ---------- Misc ---------- */
+.flash{display:flex;gap:10px;align-items:flex-start;padding:12px 16px;border-radius:12px;margin-bottom:14px;font-weight:500;border:1px solid transparent}
+.flash.success{background:#ecfdf5;color:#047857;border-color:#a7f3d0}
+.flash.error{background:#fef2f2;color:#b91c1c;border-color:#fecaca}
+.flash svg{width:18px;height:18px;flex:0 0 18px;margin-top:1px;stroke:currentColor}
+.empty{text-align:center;padding:52px 20px}
+.empty .ico{width:56px;height:56px;border-radius:16px;background:var(--brand-soft);color:var(--brand);display:grid;place-items:center;margin:0 auto 14px}
+.empty .ico svg{width:26px;height:26px;stroke:currentColor}
+.empty h2{margin-bottom:6px}
+.empty p{margin-bottom:18px;max-width:420px;margin-left:auto;margin-right:auto}
+.pager{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:14px 22px;border-top:1px solid var(--line2);color:var(--muted);font-size:13px;background:#fcfcfe}
+.pager .btn{padding:7px 13px;font-size:13px}
+.stack{display:flex;flex-direction:column;gap:10px}
+.divider{height:1px;background:var(--line2);margin:18px 0}
+.kv{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:13px}
+.kv:last-child{border-bottom:0}
+.kv span:first-child{color:var(--muted);flex:0 0 auto}
+.kv span:last-child{font-weight:600;text-align:right;min-width:0;overflow-wrap:anywhere;word-break:break-word}
+
+
+/* ---------- Extra UI: rings, charts, tabs, motion ---------- */
+.ring{position:relative;width:104px;height:104px;flex:0 0 104px;border-radius:50%;background:conic-gradient(var(--c,#4f46e5) calc(var(--p,0)*1%),#eceff5 0);display:grid;place-items:center}
+.ring::after{content:"";position:absolute;inset:10px;border-radius:50%;background:#fff}
+.ring span{position:relative;z-index:1;font-weight:800;font-size:22px;letter-spacing:-.02em}
+.ring.sm{width:64px;height:64px;flex-basis:64px}.ring.sm::after{inset:7px}.ring.sm span{font-size:15px}
+.chart{display:flex;align-items:flex-end;gap:12px;height:150px;padding-top:8px}
+.chart .col{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:6px}
+.chart .col i{display:block;width:100%;max-width:64px;border-radius:8px 8px 0 0;min-height:3px;background:linear-gradient(180deg,#818cf8,#4f46e5)}
+.chart .col b{font-size:12.5px}.chart .col span{font-size:11px;color:var(--muted);white-space:nowrap}
+.pills{display:flex;gap:8px;flex-wrap:wrap}
+.pill{border:1px solid var(--line);background:#fff;color:var(--ink2);border-radius:999px;padding:6px 13px;font:600 12.5px Inter,sans-serif;cursor:pointer}
+.pill:hover{border-color:var(--brand-ring);color:var(--brand)}
+.pill.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.mini{display:inline-block;width:64px;height:6px;border-radius:99px;background:#eceff5;overflow:hidden;vertical-align:middle;margin-right:8px}
+.mini i{display:block;height:100%;background:var(--brand)}
+.rank{width:26px;height:26px;border-radius:8px;display:inline-grid;place-items:center;background:var(--brand-soft);color:var(--brand-dark);font-weight:800;font-size:12px}
+@keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+main>*{animation:rise .35s ease both}
+@media (prefers-reduced-motion:reduce){main>*{animation:none}}
+
+@media(max-width:1080px){.split{grid-template-columns:1fr}.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){
+  .sidebar{position:fixed;left:0;top:0;z-index:40;transform:translateX(-100%);transition:transform .22s ease;width:270px}
+  body.menu-open .sidebar{transform:none;box-shadow:0 0 0 100vmax rgba(8,12,28,.55)}
+  .topbar{display:flex}
+  main{padding:24px 18px 50px}
+  .filters{grid-template-columns:1fr 1fr}
+  .form-row{grid-template-columns:1fr}
+}
+@media(max-width:560px){.g4,.g3{grid-template-columns:1fr 1fr}.filters{grid-template-columns:1fr}h1{font-size:22px}.card{padding:18px}.stat{font-size:26px}}
+@media(max-width:400px){.g4,.g3{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+{% set ep = request.endpoint or '' %}
+{% set role = session.get('role') %}
+{% set home_url = url_for('portal.home') if role == 'user' else url_for('dashboard') %}
+<div class="shell">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="{{ home_url }}">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/><path d="M19 17l.7 1.8 1.8.7-1.8.7L19 22l-.7-1.8-1.8-.7 1.8-.7L19 17z"/></svg></span>
+      <span>HireSight<small>AI Candidate Screening</small></span>
+    </a>
+
+    <div class="side-scroll">
+    {% if role == 'user' %}
+    <div class="nav-label">Job seeker</div>
+    <nav class="nav">
+      <a href="{{ url_for('portal.home') }}" class="{{ 'active' if ep == 'portal.home' }}">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></svg>
+        Home
+      </a>
+      <a href="{{ url_for('portal.resume') }}" class="{{ 'active' if ep == 'portal.resume' }}">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="m9 15 2 2 4-4"/></svg>
+        Resume match
+      </a>
+      <a href="{{ url_for('portal.applications') }}" class="{{ 'active' if ep in ['portal.applications','portal.apply'] }}">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4z"/></svg>
+        My applications
+      </a>
+      <a href="{{ url_for('portal.future') }}" class="{{ 'active' if ep == 'portal.future' }}">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg>
+        Future roadmap
+      </a>
+      <a href="{{ url_for('career.page') }}" class="{{ 'active' if ep == 'career.page' }}">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        AI Career Hub
+      </a>
+    </nav>
+    {% else %}
+    <div class="nav-label">Workspace</div>
+    <nav class="nav">
+      <a href="{{ url_for('dashboard') }}" class="{{ 'active' if ep == 'dashboard' }}">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>
+        Overview
+      </a>
+      <a href="{{ url_for('all_candidates') }}" class="{{ 'active' if ep in ['all_candidates','candidate_detail','job_candidates'] }}">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        Candidates
+      </a>
+      <a href="{{ url_for('new_job') }}" class="{{ 'active' if ep in ['new_job','upload_resumes'] }}">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><path d="M12 12v4M10 14h4"/></svg>
+        Create job
+      </a>
+    </nav>
+    {% endif %}
+
+    {% if role == 'user' %}
+    <div class="side-note"><b>Your resume</b>Match scores are an automated estimate. Recruiters make the final hiring decision.</div>
+    {% else %}
+    <div class="side-note"><b>Human-in-the-loop</b>Scores are a rule-based screening aid. Recruiters should always review resumes before making a hiring decision.</div>
+    {% endif %}
+    {% if role == 'recruiter' %}
+    <form method="post" action="{{ url_for('recruiter.toggle_blind') }}" style="margin:0">
+      <button type="submit" class="blind-btn {{ 'on' if session.get('blind') }}" title="Hide candidate names and e-mails to reduce bias"><span>Blind screening</span><b>{{ 'ON' if session.get('blind') else 'OFF' }}</b></button>
+    </form>
+    {% endif %}
+    </div>
+    {% if session.get('uid') %}
+    <div class="acct">
+      <span><small>{{ 'Recruiter' if role == 'recruiter' else 'Job seeker' }}</small>{{ session.get('name') }}</span>
+      <form method="post" action="{{ url_for('auth.logout') }}" style="margin:0"><button type="submit">Sign out</button></form>
+    </div>
+    {% endif %}
+  </aside>
+
+  <div class="content">
+    <div class="topbar">
+      <a class="brand" style="padding:0" href="{{ home_url }}"><span class="brand-mark" style="width:32px;height:32px"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/></svg></span>HireSight</a>
+      <button class="menu-btn" type="button" id="menuBtn" aria-label="Toggle menu"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+    </div>
+    <main>
+      {% if role == 'recruiter' and session.get('blind') %}
+      <div class="flash success"><span><b>Blind screening is ON.</b> Candidate names and e-mails are hidden so you can judge on skills only.</span></div>
+      {% endif %}
+      {% with messages = get_flashed_messages(with_categories=true) %}
+        {% for cat, msg in messages %}
+        <div class="flash {{ cat }}">
+          {% if cat == 'success' %}<svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+          {% else %}<svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v4M12 16h.01"/></svg>{% endif %}
+          <span>{{ msg }}</span>
+        </div>
+        {% endfor %}
+      {% endwith %}
+      {% block content %}{% endblock %}
+    </main>
+  </div>
+</div>
+<script>
+(function(){
+  var b=document.body, btn=document.getElementById('menuBtn');
+  if(btn){btn.addEventListener('click',function(e){e.stopPropagation();b.classList.toggle('menu-open');});}
+  document.addEventListener('click',function(e){
+    if(b.classList.contains('menu-open') && !e.target.closest('#sidebar')){b.classList.remove('menu-open');}
+  });
+})();
+</script>
+{% block scripts %}{% endblock %}
+</body>
+</html>

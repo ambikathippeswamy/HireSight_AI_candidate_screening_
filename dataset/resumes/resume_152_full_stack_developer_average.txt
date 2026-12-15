@@ -1,0 +1,22 @@
+Name: Dinesh Bhat
+Email: dinesh.bhat152@example.com
+Phone: +91 9274880631
+Location: Gurugram
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Full Stack Developer opportunity. Keen to learn.
+
+SKILLS
+JavaScript, React, Node.js, MongoDB, CSS, TypeScript, SQL, Redux
+
+INTERNSHIP
+Intern, Cobalt Networks (6 months)
+- Created features using CSS. Automated 21+ weekly tasks.
+- Implemented features using JavaScript. Automated 42+ weekly tasks.
+- Implemented features using JavaScript. Automated 16+ weekly tasks.
+
+PROJECTS
+- Implemented a report with JavaScript and documented the results.
+
+EDUCATION
+B.Sc in Computer Science, Bright Valley Institute of Technology, 2015

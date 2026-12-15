@@ -1,0 +1,26 @@
+Name: Shruti Shetty
+Email: shruti.shetty467@example.com
+Phone: +91 8792391403
+Location: Chandigarh
+
+PROFESSIONAL SUMMARY
+NLP Engineer with 2 years of experience in Python and related tools.
+
+SKILLS
+Python, NLP, PyTorch, Deep Learning, Pandas, Docker, Transformers, Scikit-learn, Git
+
+EXPERIENCE
+NLP Engineer, Nimbus Labs (2 years)
+- Created features using PyTorch. Served 36+ users.
+- Designed features using Deep Learning. Improved performance by 48%.
+- Created features using Docker. Automated 44+ weekly tasks.
+
+PROJECTS
+- Developed a automation tool with Pandas and documented the results.
+- Implemented a dashboard with PyTorch and documented the results.
+
+EDUCATION
+B.Sc in Computer Science, Riverside College, 2014
+
+CERTIFICATIONS
+Microsoft PL-300

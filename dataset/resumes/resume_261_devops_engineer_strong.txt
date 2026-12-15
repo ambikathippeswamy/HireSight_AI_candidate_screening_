@@ -1,0 +1,21 @@
+Name: Bhavana Hegde
+Email: bhavana.hegde261@example.com
+Phone: +91 8582789466
+Location: Noida
+
+PROFESSIONAL SUMMARY
+DevOps Engineer with 4 years of experience in Docker and related tools.
+
+SKILLS
+Docker, Kubernetes, Linux, Git, AWS, Terraform, Python, Ansible, Bash, Jenkins
+
+EXPERIENCE
+DevOps Engineer, Cobalt Networks (4 years)
+- Created features using Kubernetes. Automated 60+ weekly tasks.
+- Designed features using Docker. Improved performance by 43%.
+
+PROJECTS
+- Created an end-to-end mobile app using Terraform and presented it to the team.
+
+EDUCATION
+Master of Computer Applications (MCA), Greenfield University, 2023

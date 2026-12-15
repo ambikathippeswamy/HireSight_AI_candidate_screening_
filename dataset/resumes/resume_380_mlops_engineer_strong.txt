@@ -1,0 +1,23 @@
+Name: Pallavi Shenoy
+Email: pallavi.shenoy380@example.com
+Phone: +91 8220598052
+Location: Mumbai
+
+PROFESSIONAL SUMMARY
+MLOps Engineer with 5 years of experience in Python and related tools.
+
+SKILLS
+Python, Docker, Kubernetes, MLflow, AWS, Airflow, Jenkins, Terraform, Git
+
+EXPERIENCE
+MLOps Engineer, Pinnacle Technologies (5 years)
+- Built features using Docker. Automated 33+ weekly tasks.
+- Built features using Python. Improved performance by 31%.
+- Designed features using MLflow. Improved performance by 46%.
+
+PROJECTS
+- Designed a mobile app with Kubernetes and documented the results.
+- Built a internal tool with Docker and documented the results.
+
+EDUCATION
+B.Sc in Computer Science, Northstar University, 2016

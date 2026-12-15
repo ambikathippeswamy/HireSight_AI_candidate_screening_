@@ -1,0 +1,26 @@
+Name: Nikhil Ghosh
+Email: nikhil.ghosh287@example.com
+Phone: +91 8209798692
+Location: Chennai
+
+PROFESSIONAL SUMMARY
+NLP Engineer with 4 years of experience in PyTorch and related tools.
+
+SKILLS
+PyTorch, NLP, Pandas, Docker, Deep Learning, NLTK, SQL
+
+EXPERIENCE
+NLP Engineer, Orbit Cloud (4 years)
+- Implemented features using NLP. Reduced manual work by 46%.
+- Created features using Deep Learning. Improved performance by 50%.
+- Implemented features using NLP. Served 40+ users.
+
+PROJECTS
+- Implemented a Docker based mobile app used by 256+ people.
+- Designed an end-to-end internal tool using Docker and presented it to the team.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Sample University, 2014
+
+CERTIFICATIONS
+Python for Everybody (Coursera)

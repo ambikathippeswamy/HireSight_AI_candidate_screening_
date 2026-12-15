@@ -1,0 +1,23 @@
+Name: Chaitra Kumar
+Email: chaitra.kumar500@example.com
+Phone: +91 9113264428
+Location: Noida
+
+PROFESSIONAL SUMMARY
+QA Automation Engineer with 3 years of experience in SQL and related tools.
+
+SKILLS
+SQL, Git, Testing, Python, Java, Docker
+
+EXPERIENCE
+QA Automation Engineer, Zenith Solutions (3 years)
+- Developed features using Git. Improved performance by 29%.
+- Developed features using SQL. Automated 41+ weekly tasks.
+- Implemented features using Python. Served 28+ users.
+
+PROJECTS
+- Implemented a internal tool with Python and documented the results.
+- Implemented an end-to-end data pipeline using Python and presented it to the team.
+
+EDUCATION
+M.Tech in Computer Science, Northstar University, 2015

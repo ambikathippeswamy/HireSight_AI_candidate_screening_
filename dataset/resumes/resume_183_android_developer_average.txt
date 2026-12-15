@@ -1,0 +1,21 @@
+Name: Priya Kamath
+Email: priya.kamath183@example.com
+Phone: +91 9426065579
+Location: Jaipur
+
+PROFESSIONAL SUMMARY
+Android Developer with 4 years of experience in Java and related tools.
+
+SKILLS
+Java, REST API, Kotlin, Jetpack Compose, Firebase, Retrofit
+
+EXPERIENCE
+Android Developer, Quantix Digital (4 years)
+- Designed features using Kotlin. Improved performance by 21%.
+- Developed features using Kotlin. Served 27+ users.
+
+PROJECTS
+- Implemented a Kotlin based report used by 138+ people.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Hilltop College of Science, 2012

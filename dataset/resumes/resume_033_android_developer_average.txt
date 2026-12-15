@@ -1,0 +1,22 @@
+Name: Anjali Fernandes
+Email: anjali.fernandes33@example.com
+Phone: +91 7847155406
+Location: Jaipur
+
+PROFESSIONAL SUMMARY
+Android Developer with 2 years of experience in REST API and related tools.
+
+SKILLS
+REST API, Android, Git, SQLite
+
+EXPERIENCE
+Android Developer, Quantix Digital (2 years)
+- Built features using Android. Reduced manual work by 38%.
+- Implemented features using Android. Automated 18+ weekly tasks.
+
+PROJECTS
+- Built a Git based data pipeline used by 444+ people.
+- Implemented a Git based data pipeline used by 299+ people.
+
+EDUCATION
+B.Sc in Computer Science, Hilltop College of Science, 2018

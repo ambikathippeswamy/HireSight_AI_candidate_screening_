@@ -1,0 +1,24 @@
+Name: Pallavi Chandra
+Email: pallavi.chandra72@example.com
+Phone: +91 8873827252
+Location: Jaipur
+
+PROFESSIONAL SUMMARY
+Cybersecurity Analyst with 4 years of experience in Networking and related tools.
+
+SKILLS
+Networking, Linux, Security, SIEM, Python, Nmap, Bash, Splunk
+
+EXPERIENCE
+Cybersecurity Analyst, Zenith Solutions (4 years)
+- Developed features using Linux. Served 41+ users.
+- Implemented features using Security. Reduced manual work by 16%.
+
+PROJECTS
+- Created a Python based report used by 60+ people.
+
+EDUCATION
+B.Tech in Information Technology, Sample University, 2017
+
+CERTIFICATIONS
+Google Data Analytics Certificate

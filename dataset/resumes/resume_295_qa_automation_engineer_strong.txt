@@ -1,0 +1,23 @@
+Name: Yash Rangan
+Email: yash.rangan295@example.com
+Phone: +91 9919754203
+Location: Pune
+
+PROFESSIONAL SUMMARY
+QA Automation Engineer with 1 years of experience in Selenium and related tools.
+
+SKILLS
+Selenium, Python, Testing, Git, SQL, Java, Agile, Postman, Jenkins
+
+EXPERIENCE
+QA Automation Engineer, Cobalt Networks (1 years)
+- Built features using SQL. Improved performance by 22%.
+- Implemented features using Python. Cut processing time by 48%.
+- Implemented features using SQL. Cut processing time by 50%.
+
+PROJECTS
+- Developed a SQL based web application used by 156+ people.
+- Developed a data pipeline with Testing and documented the results.
+
+EDUCATION
+B.E. in Computer Science, Lakeview College of Engineering, 2022

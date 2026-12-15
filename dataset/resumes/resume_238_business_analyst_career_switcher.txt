@@ -1,0 +1,25 @@
+Name: Bhavana Mishra
+Email: bhavana.mishra238@example.com
+Phone: +91 7993576712
+Location: Hyderabad
+
+PROFESSIONAL SUMMARY
+Professional moving into Business Analyst roles after a career in operations. Learning Excel.
+
+SKILLS
+Excel, Communication, Excel, Project management
+
+INTERNSHIP
+Intern, Aurora Infotech (6 months)
+- Built features using Excel. Automated 18+ weekly tasks.
+- Implemented features using Excel. Automated 36+ weekly tasks.
+- Developed features using Excel. Cut processing time by 51%.
+
+PROJECTS
+- Designed an end-to-end report using Excel and presented it to the team.
+
+EDUCATION
+B.Tech in Information Technology, Riverside College, 2012
+
+CERTIFICATIONS
+CompTIA Security+

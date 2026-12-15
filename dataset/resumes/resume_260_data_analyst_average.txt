@@ -1,0 +1,26 @@
+Name: Pranav Reddy
+Email: pranav.reddy260@example.com
+Phone: +91 7651794166
+Location: Chandigarh
+
+PROFESSIONAL SUMMARY
+Data Analyst with 2 years of experience in Python and related tools.
+
+SKILLS
+Python, Data Analysis, Pandas, SQL, Excel, Statistics, Google Sheets, Matplotlib
+
+EXPERIENCE
+Data Analyst, Aurora Infotech (2 years)
+- Developed features using SQL. Automated 34+ weekly tasks.
+- Created features using Excel. Improved performance by 49%.
+- Created features using Python. Cut processing time by 42%.
+
+PROJECTS
+- Developed a Python based report used by 329+ people.
+- Developed a web application with Python and documented the results.
+
+EDUCATION
+B.E. in Computer Science, Greenfield University, 2024
+
+CERTIFICATIONS
+freeCodeCamp Responsive Web Design

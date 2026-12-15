@@ -1,0 +1,20 @@
+Name: Ajay Srinivas
+Email: ajay.srinivas124@example.com
+Phone: +91 7518524907
+Location: Coimbatore
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Node.js Backend Developer opportunity. Keen to learn.
+
+SKILLS
+MongoDB, REST API, MS Office, HTML
+
+INTERNSHIP
+Short training programme at a local centre.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+B.Tech in Information Technology, Northstar University, 2017

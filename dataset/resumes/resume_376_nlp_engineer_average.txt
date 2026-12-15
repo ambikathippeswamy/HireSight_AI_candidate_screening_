@@ -1,0 +1,22 @@
+Name: Abhishek Shetty
+Email: abhishek.shetty376@example.com
+Phone: +91 7191839813
+Location: Gurugram
+
+PROFESSIONAL SUMMARY
+NLP Engineer with 4 years of experience in Docker and related tools.
+
+SKILLS
+Docker, NLP, PyTorch, Python, Pandas, NLTK
+
+EXPERIENCE
+NLP Engineer, Lumina Software (4 years)
+- Designed features using NLP. Reduced manual work by 55%.
+- Created features using Pandas. Served 60+ users.
+- Developed features using NLP. Served 21+ users.
+
+PROJECTS
+- Built a web application with Python and documented the results.
+
+EDUCATION
+M.Tech in Computer Science, Greenfield University, 2025

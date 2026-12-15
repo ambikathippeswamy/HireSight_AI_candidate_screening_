@@ -1,0 +1,22 @@
+Name: Anjali Mishra
+Email: anjali.mishra470@example.com
+Phone: +91 8490348992
+Location: Kochi
+
+PROFESSIONAL SUMMARY
+Machine Learning Engineer with 4 years of experience in Deep Learning and related tools.
+
+SKILLS
+Deep Learning, Scikit-learn, NumPy, TensorFlow, SQL, Git, Pandas
+
+EXPERIENCE
+Machine Learning Engineer, Quantix Digital (4 years)
+- Created features using Scikit-learn. Served 56+ users.
+- Built features using NumPy. Reduced manual work by 47%.
+- Designed features using TensorFlow. Improved performance by 41%.
+
+PROJECTS
+- Built a Scikit-learn based data pipeline used by 220+ people.
+
+EDUCATION
+B.Sc in Computer Science, Lakeview College of Engineering, 2019

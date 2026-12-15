@@ -1,0 +1,20 @@
+Name: Harsha Tiwari
+Email: harsha.tiwari44@example.com
+Phone: +91 8649170080
+Location: Ahmedabad
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Android Developer opportunity. Keen to learn.
+
+SKILLS
+Android, Kotlin, HTML, MS Office
+
+INTERNSHIP
+Two-week workshop on computer basics.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Bachelor of Engineering in Electronics and Communication, Lakeview College of Engineering, 2025

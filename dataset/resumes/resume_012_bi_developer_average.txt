@@ -1,0 +1,22 @@
+Name: Nandini Desai
+Email: nandini.desai12@example.com
+Phone: +91 9963841565
+Location: Kochi
+
+PROFESSIONAL SUMMARY
+BI Developer with 3 years of experience in Data Modeling and related tools.
+
+SKILLS
+Data Modeling, DAX, Power BI, Python, Tableau, SSIS
+
+EXPERIENCE
+BI Developer, Aurora Infotech (3 years)
+- Implemented features using Data Modeling. Improved performance by 55%.
+- Developed features using Power BI. Served 42+ users.
+- Developed features using DAX. Reduced manual work by 27%.
+
+PROJECTS
+- Designed a data pipeline with DAX and documented the results.
+
+EDUCATION
+Master of Business Administration (MBA), Greenfield University, 2022

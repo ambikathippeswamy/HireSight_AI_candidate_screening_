@@ -1,0 +1,20 @@
+Name: Pooja Jain
+Email: pooja.jain162@example.com
+Phone: +91 9025514306
+Location: Jaipur
+
+PROFESSIONAL SUMMARY
+Python Developer with 1 years of experience in Python and related tools.
+
+SKILLS
+Python, Flask, Teamwork, Java
+
+INTERNSHIP
+Two-week workshop on computer basics.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+B.Sc in Computer Science, Northstar University, 2013

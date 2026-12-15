@@ -1,0 +1,26 @@
+Name: Priya Reddy
+Email: priya.reddy321@example.com
+Phone: +91 7140166208
+Location: Noida
+
+PROFESSIONAL SUMMARY
+Business Analyst with 1 years of experience in Excel and related tools.
+
+SKILLS
+Excel, Requirements Gathering, Power BI, Communication, Tableau
+
+EXPERIENCE
+Business Analyst, Skyline Apps (1 years)
+- Designed features using Excel. Served 36+ users.
+- Created features using Requirements Gathering. Improved performance by 30%.
+- Developed features using Excel. Automated 14+ weekly tasks.
+
+PROJECTS
+- Built an end-to-end dashboard using Requirements Gathering and presented it to the team.
+- Created an end-to-end data pipeline using Requirements Gathering and presented it to the team.
+
+EDUCATION
+Bachelor of Science in Statistics, Greenfield University, 2017
+
+CERTIFICATIONS
+CompTIA Security+

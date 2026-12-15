@@ -1,0 +1,23 @@
+Name: Arjun Gupta
+Email: arjun.gupta372@example.com
+Phone: +91 7563152836
+Location: Coimbatore
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Data Analyst opportunity. Keen to learn.
+
+SKILLS
+Data Analysis, Pandas, Excel, Python, Communication
+
+INTERNSHIP
+Intern, Pinnacle Technologies (6 months)
+- Developed features using Python. Cut processing time by 13%.
+- Developed features using Pandas. Reduced manual work by 17%.
+- Developed features using Excel. Improved performance by 40%.
+
+PROJECTS
+- Designed a mobile app with Data Analysis and documented the results.
+- Created an end-to-end dashboard using Pandas and presented it to the team.
+
+EDUCATION
+B.E. in Computer Science, Bright Valley Institute of Technology, 2016

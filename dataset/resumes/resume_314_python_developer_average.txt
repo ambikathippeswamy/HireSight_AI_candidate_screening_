@@ -1,0 +1,25 @@
+Name: Sowmya Singh
+Email: sowmya.singh314@example.com
+Phone: +91 8266969147
+Location: Coimbatore
+
+PROFESSIONAL SUMMARY
+Python Developer with 3 years of experience in Python and related tools.
+
+SKILLS
+Python, Git, SQL, Flask, Django, Docker, Linux
+
+EXPERIENCE
+Python Developer, Helix Data (3 years)
+- Implemented features using SQL. Automated 50+ weekly tasks.
+- Created features using Python. Automated 60+ weekly tasks.
+
+PROJECTS
+- Created a dashboard with Flask and documented the results.
+- Built an end-to-end mobile app using Git and presented it to the team.
+
+EDUCATION
+B.E. in Computer Science, Bright Valley Institute of Technology, 2013
+
+CERTIFICATIONS
+Google Data Analytics Certificate

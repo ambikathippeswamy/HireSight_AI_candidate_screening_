@@ -1,0 +1,24 @@
+Name: Aishwarya Shenoy
+Email: aishwarya.shenoy88@example.com
+Phone: +91 7297887774
+Location: Ahmedabad
+
+PROFESSIONAL SUMMARY
+QA Automation Engineer with 1 years of experience in Selenium and related tools.
+
+SKILLS
+Selenium, Python, Testing, Git, SQL, Docker, Postman
+
+EXPERIENCE
+QA Automation Engineer, Nimbus Labs (1 years)
+- Built features using Python. Cut processing time by 13%.
+- Built features using Selenium. Automated 54+ weekly tasks.
+- Implemented features using Python. Reduced manual work by 57%.
+
+PROJECTS
+- Implemented an end-to-end prototype using SQL and presented it to the team.
+- Built a SQL based report used by 214+ people.
+- Designed a SQL based prototype used by 235+ people.
+
+EDUCATION
+Bachelor of Engineering in Electronics and Communication, Bright Valley Institute of Technology, 2016

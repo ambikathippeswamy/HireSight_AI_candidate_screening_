@@ -1,0 +1,20 @@
+Name: Sneha Ghosh
+Email: sneha.ghosh464@example.com
+Phone: +91 8664439095
+Location: Bengaluru
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level DevOps Engineer opportunity. Keen to learn.
+
+SKILLS
+AWS, Git, Java
+
+INTERNSHIP
+Short training programme at a local centre.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+M.Tech in Computer Science, Hilltop College of Science, 2016

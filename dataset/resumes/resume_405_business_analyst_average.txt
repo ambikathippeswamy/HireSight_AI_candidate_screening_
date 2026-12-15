@@ -1,0 +1,26 @@
+Name: Kavya Hosur
+Email: kavya.hosur405@example.com
+Phone: +91 8695975749
+Location: Mysuru
+
+PROFESSIONAL SUMMARY
+Business Analyst with 4 years of experience in Communication and related tools.
+
+SKILLS
+Communication, Excel, SQL, Tableau, Agile, Jira
+
+EXPERIENCE
+Business Analyst, Zenith Solutions (4 years)
+- Developed features using Communication. Cut processing time by 14%.
+- Designed features using Communication. Improved performance by 30%.
+- Designed features using SQL. Automated 30+ weekly tasks.
+
+PROJECTS
+- Built a SQL based automation tool used by 386+ people.
+- Built a automation tool with Communication and documented the results.
+
+EDUCATION
+B.Tech in Information Technology, Sample University, 2018
+
+CERTIFICATIONS
+AWS Certified Cloud Practitioner

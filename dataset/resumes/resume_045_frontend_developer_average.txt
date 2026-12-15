@@ -1,0 +1,25 @@
+Name: Vivek Chandra
+Email: vivek.chandra45@example.com
+Phone: +91 8087399787
+Location: Hyderabad
+
+PROFESSIONAL SUMMARY
+Frontend Developer with 2 years of experience in React and related tools.
+
+SKILLS
+React, HTML, JavaScript, Tailwind CSS
+
+EXPERIENCE
+Frontend Developer, Quantix Digital (2 years)
+- Designed features using HTML. Automated 38+ weekly tasks.
+- Implemented features using HTML. Cut processing time by 33%.
+- Implemented features using JavaScript. Served 39+ users.
+
+PROJECTS
+- Implemented a HTML based prototype used by 88+ people.
+
+EDUCATION
+B.Tech in Information Technology, Hilltop College of Science, 2014
+
+CERTIFICATIONS
+CompTIA Security+

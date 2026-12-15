@@ -1,0 +1,22 @@
+Name: Ritu Bhat
+Email: ritu.bhat494@example.com
+Phone: +91 8513362901
+Location: Indore
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level BI Developer opportunity. Keen to learn.
+
+SKILLS
+DAX, SQL, Data Modeling, Azure, Tableau, Communication
+
+INTERNSHIP
+Intern, Quantix Digital (6 months)
+- Designed features using DAX. Served 55+ users.
+- Designed features using SQL. Improved performance by 17%.
+- Implemented features using DAX. Automated 32+ weekly tasks.
+
+PROJECTS
+- Designed an end-to-end web application using DAX and presented it to the team.
+
+EDUCATION
+Bachelor of Science in Statistics, Bright Valley Institute of Technology, 2019

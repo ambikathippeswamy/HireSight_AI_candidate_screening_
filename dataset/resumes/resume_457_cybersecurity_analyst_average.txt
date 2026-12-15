@@ -1,0 +1,22 @@
+Name: Karthik Verma
+Email: karthik.verma457@example.com
+Phone: +91 9453137354
+Location: Kochi
+
+PROFESSIONAL SUMMARY
+Cybersecurity Analyst with 2 years of experience in Python and related tools.
+
+SKILLS
+Python, Security, SIEM, Networking, AWS
+
+EXPERIENCE
+Cybersecurity Analyst, Nimbus Labs (2 years)
+- Created features using Python. Automated 33+ weekly tasks.
+- Created features using SIEM. Served 24+ users.
+- Created features using Python. Reduced manual work by 22%.
+
+PROJECTS
+- Implemented a web application with Security and documented the results.
+
+EDUCATION
+B.E. in Computer Science, Northstar University, 2023

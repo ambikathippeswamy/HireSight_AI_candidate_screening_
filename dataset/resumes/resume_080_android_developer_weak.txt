@@ -1,0 +1,20 @@
+Name: Manoj Reddy
+Email: manoj.reddy80@example.com
+Phone: +91 9371640950
+Location: Kolkata
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Android Developer opportunity. Keen to learn.
+
+SKILLS
+Android, MS Office, Teamwork
+
+INTERNSHIP
+Two-week workshop on computer basics.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Sample University, 2018

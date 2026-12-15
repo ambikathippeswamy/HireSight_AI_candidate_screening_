@@ -1,0 +1,22 @@
+Name: Gaurav Das
+Email: gaurav.das416@example.com
+Phone: +91 9166245582
+Location: Hyderabad
+
+PROFESSIONAL SUMMARY
+Python Developer with 2 years of experience in Python and related tools.
+
+SKILLS
+Python, Flask, SQL, Git, REST API, Django, Docker, HTML, MySQL
+
+EXPERIENCE
+Python Developer, Helix Data (2 years)
+- Built features using Flask. Cut processing time by 55%.
+- Developed features using Git. Cut processing time by 55%.
+- Developed features using SQL. Served 38+ users.
+
+PROJECTS
+- Built an end-to-end report using Python and presented it to the team.
+
+EDUCATION
+Bachelor of Engineering in Electronics and Communication, Hilltop College of Science, 2022

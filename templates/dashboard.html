@@ -1,0 +1,109 @@
+{% extends "base.html" %}
+{% from "_macros.html" import avatar, badge, score_cell, skill_chips %}
+{% block title %}Overview | HireSight{% endblock %}
+{% block content %}
+{% set total = candidate_count %}
+{% set not_short = total - shortlisted - review %}
+{% set labels = ['Below 40', '40-49', '50-59', '60-74', '75 and above'] %}
+{% set top_n = ([1] + score_dist) | max %}
+<div class="page-head">
+  <div><h1>Recruitment overview</h1><p class="sub">Track job openings and AI-assisted screening results in one place.</p></div>
+  <div class="actions"><a class="btn ghost" href="{{ url_for('all_candidates') }}">View candidates</a><a class="btn" href="{{ url_for('new_job') }}">+ Create job</a></div>
+</div>
+
+<div class="grid g4 stat-wrap">
+  <div class="card stat-card"><div class="stat-label">Job openings</div><div class="stat">{{ '{:,}'.format(jobs|length) }}</div><div class="stat-note">Roles being screened</div>
+    <span class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg></span></div>
+  <div class="card stat-card"><div class="stat-label">Screening results</div><div class="stat">{{ '{:,}'.format(total) }}</div><div class="stat-note">Candidate-to-job matches</div>
+    <span class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg></span></div>
+  <div class="card stat-card"><div class="stat-label">Shortlisted</div><div class="stat">{{ '{:,}'.format(shortlisted) }}</div><div class="stat-note">{{ ((shortlisted / total * 100)|round(1)) if total else 0 }}% of all results</div>
+    <span class="stat-icon green"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span></div>
+  <div class="card stat-card"><div class="stat-label">Needs review</div><div class="stat">{{ '{:,}'.format(review) }}</div><div class="stat-note">Recruiter review required</div>
+    <span class="stat-icon amber"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span></div>
+</div>
+
+<div class="split" style="grid-template-columns:minmax(0,1fr) minmax(0,1fr)">
+  <div class="card">
+    <div class="card-head"><div><h2>Screening outcome</h2><p class="muted">How all screening results are distributed</p></div></div>
+    <div style="display:flex;height:10px;border-radius:99px;overflow:hidden;background:#eceff5">
+      {% if total %}
+      <span style="display:block;width:{{ shortlisted / total * 100 }}%;background:#059669"></span>
+      <span style="display:block;width:{{ review / total * 100 }}%;background:#f59e0b"></span>
+      <span style="display:block;width:{{ not_short / total * 100 }}%;background:#ef4444"></span>
+      {% endif %}
+    </div>
+    <div class="actions" style="margin-top:14px">
+      <span>{{ badge('Shortlisted') }} <b>{{ '{:,}'.format(shortlisted) }}</b></span>
+      <span>{{ badge('Review') }} <b>{{ '{:,}'.format(review) }}</b></span>
+      <span>{{ badge('Not shortlisted') }} <b>{{ '{:,}'.format(not_short) }}</b></span>
+    </div>
+  </div>
+  <div class="card">
+    <div class="card-head"><div><h2>Score distribution</h2><p class="muted">Number of results in each match band</p></div></div>
+    <div class="chart">
+      {% for n in score_dist %}
+      <div class="col"><b>{{ '{:,}'.format(n) }}</b><i style="height:{{ (n / top_n * 100)|round(1) }}%;{{ 'background:linear-gradient(180deg,#34d399,#059669)' if loop.index == 5 else 'background:linear-gradient(180deg,#fbbf24,#d97706)' if loop.index in [3, 4] else 'background:linear-gradient(180deg,#f87171,#dc2626)' }}"></i><span>{{ labels[loop.index0] }}</span></div>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+
+<div class="card flush">
+  <div class="card-head"><div><h2>Job openings</h2><p class="muted">{{ jobs|length }} roles configured, with their screening numbers</p></div>
+    <a class="btn ghost" href="{{ url_for('new_job') }}">+ Add job</a></div>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Job title</th><th>Required skills</th><th>Vacancies</th><th>Screened</th><th>Shortlisted</th><th>Avg. match</th><th style="text-align:right">Actions</th></tr></thead>
+    <tbody>
+    {% for job in jobs %}
+      <tr>
+        <td><a class="job-link" href="{{ url_for('job_candidates', job_id=job['id']) }}">{{ job['title'] }}</a><div class="who-sub">{{ job['experience'] or 'Any experience' }}</div></td>
+        <td>{{ skill_chips(job['skills'], 4) }}</td>
+        <td><b>{{ job['vacancies'] }}</b></td>
+        <td>{{ '{:,}'.format(job['total']) }}</td>
+        <td>{% if job['total'] %}<b>{{ job['shortlisted'] }}</b> <span class="muted">({{ (job['shortlisted'] / job['total'] * 100)|round|int }}%)</span>{% else %}<span class="muted">-</span>{% endif %}</td>
+        <td>{% if job['total'] %}<span class="mini"><i style="width:{{ job['avg_score'] }}%"></i></span>{{ job['avg_score']|int }}%{% else %}<span class="muted">-</span>{% endif %}</td>
+        <td style="text-align:right;white-space:nowrap"><a class="row-link" href="{{ url_for('upload_resumes', job_id=job['id']) }}">Upload resumes</a> &middot; <a class="row-link" href="{{ url_for('job_candidates', job_id=job['id']) }}">Results &rarr;</a></td>
+      </tr>
+    {% else %}
+      <tr><td colspan="7"><div class="empty"><h2>No jobs yet</h2><p class="muted">Create your first job opening to start screening resumes.</p><a class="btn" href="{{ url_for('new_job') }}">Create job</a></div></td></tr>
+    {% endfor %}
+    </tbody></table></div>
+</div>
+
+{% if top %}
+<div class="card flush">
+  <div class="card-head"><div><h2>Best matches</h2><p class="muted">The five highest scoring results</p></div><a class="row-link" href="{{ url_for('all_candidates') }}">See all &rarr;</a></div>
+  <div class="table-wrap"><table>
+    <thead><tr><th>#</th><th>Candidate</th><th>Job</th><th>Match</th><th>Status</th></tr></thead>
+    <tbody>
+    {% for c in top %}
+      <tr>
+        <td><span class="rank">{{ loop.index }}</span></td>
+        <td><div class="who">{{ avatar(c) }}<div><a class="who-name" href="{{ url_for('candidate_detail', candidate_id=c['id']) }}">{{ c['name'] }}</a><span class="who-sub">{{ c['email'] or 'No email found' }}</span></div></div></td>
+        <td>{{ c['job_title'] }}</td>
+        <td>{{ score_cell(c['score']) }}</td>
+        <td>{{ badge(c['status']) }}</td>
+      </tr>
+    {% endfor %}
+    </tbody></table></div>
+</div>
+{% endif %}
+
+{% if recent %}
+<div class="card flush">
+  <div class="card-head"><div><h2>Recent screenings</h2><p class="muted">The latest candidates analysed</p></div><a class="row-link" href="{{ url_for('all_candidates') }}">See all &rarr;</a></div>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Candidate</th><th>Job</th><th>Match</th><th>Status</th></tr></thead>
+    <tbody>
+    {% for c in recent %}
+      <tr>
+        <td><div class="who">{{ avatar(c) }}<div><a class="who-name" href="{{ url_for('candidate_detail', candidate_id=c['id']) }}">{{ c['name'] }}</a><span class="who-sub">{{ c['email'] or 'No email found' }}</span></div></div></td>
+        <td>{{ c['job_title'] }}</td>
+        <td>{{ score_cell(c['score']) }}</td>
+        <td>{{ badge(c['status']) }}</td>
+      </tr>
+    {% endfor %}
+    </tbody></table></div>
+</div>
+{% endif %}
+{% endblock %}

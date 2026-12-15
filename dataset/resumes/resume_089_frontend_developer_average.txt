@@ -1,0 +1,25 @@
+Name: Pooja Chandra
+Email: pooja.chandra89@example.com
+Phone: +91 7416459168
+Location: Mysuru
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Frontend Developer opportunity. Keen to learn.
+
+SKILLS
+JavaScript, HTML, CSS, Git, Tailwind CSS
+
+INTERNSHIP
+Intern, Nimbus Labs (6 months)
+- Created features using JavaScript. Served 29+ users.
+- Designed features using JavaScript. Served 60+ users.
+- Implemented features using JavaScript. Automated 32+ weekly tasks.
+
+PROJECTS
+- Built a CSS based report used by 338+ people.
+
+EDUCATION
+B.E. in Computer Science, Hilltop College of Science, 2023
+
+CERTIFICATIONS
+CompTIA Security+

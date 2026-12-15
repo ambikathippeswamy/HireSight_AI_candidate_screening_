@@ -1,0 +1,22 @@
+Name: Sagar Menon
+Email: sagar.menon302@example.com
+Phone: +91 8596077748
+Location: Kochi
+
+PROFESSIONAL SUMMARY
+Data Analyst with 1 years of experience in Python and related tools.
+
+SKILLS
+Python, Pandas, Data Analysis, SQL, Power BI, Communication, Statistics, Tableau
+
+EXPERIENCE
+Data Analyst, Skyline Apps (1 years)
+- Developed features using Python. Served 28+ users.
+- Designed features using Pandas. Reduced manual work by 27%.
+
+PROJECTS
+- Built a SQL based internal tool used by 176+ people.
+- Designed a Python based automation tool used by 59+ people.
+
+EDUCATION
+Bachelor of Science in Statistics, Northstar University, 2012

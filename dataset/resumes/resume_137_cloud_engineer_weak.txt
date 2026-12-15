@@ -1,0 +1,20 @@
+Name: Ananya Rangan
+Email: ananya.rangan137@example.com
+Phone: +91 9592755804
+Location: Gurugram
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Cloud Engineer opportunity. Keen to learn.
+
+SKILLS
+Python, MS Office, C
+
+INTERNSHIP
+Short training programme at a local centre.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Master of Computer Applications (MCA), Sample University, 2013

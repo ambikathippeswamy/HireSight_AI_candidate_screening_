@@ -1,0 +1,22 @@
+Name: Nandini Jain
+Email: nandini.jain353@example.com
+Phone: +91 9044248839
+Location: Chennai
+
+PROFESSIONAL SUMMARY
+Node.js Backend Developer with 1 years of experience in Express and related tools.
+
+SKILLS
+Express, Node.js, REST API, MongoDB, SQL
+
+EXPERIENCE
+Node.js Backend Developer, Lumina Software (1 years)
+- Created features using REST API. Cut processing time by 45%.
+- Created features using Express. Automated 21+ weekly tasks.
+
+PROJECTS
+- Built a automation tool with Node.js and documented the results.
+- Designed a web application with Express and documented the results.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Sample University, 2021

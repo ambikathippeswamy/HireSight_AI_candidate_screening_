@@ -1,0 +1,22 @@
+Name: Shruti Kamath
+Email: shruti.kamath75@example.com
+Phone: +91 8047752649
+Location: Gurugram
+
+PROFESSIONAL SUMMARY
+Android Developer with 2 years of experience in Android and related tools.
+
+SKILLS
+Android, Java, REST API, Firebase
+
+EXPERIENCE
+Android Developer, Skyline Apps (2 years)
+- Built features using REST API. Reduced manual work by 32%.
+- Designed features using Java. Improved performance by 13%.
+
+PROJECTS
+- Built an end-to-end dashboard using Android and presented it to the team.
+- Designed a Android based prototype used by 357+ people.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Lakeview College of Engineering, 2024

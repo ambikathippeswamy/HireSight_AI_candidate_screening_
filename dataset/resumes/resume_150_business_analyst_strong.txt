@@ -1,0 +1,22 @@
+Name: Amrita Fernandes
+Email: amrita.fernandes150@example.com
+Phone: +91 9808827961
+Location: Jaipur
+
+PROFESSIONAL SUMMARY
+Business Analyst with 5 years of experience in SQL and related tools.
+
+SKILLS
+SQL, Excel, Power BI, Requirements Gathering, Communication, Jira, Process mapping, Agile
+
+EXPERIENCE
+Business Analyst, Pinnacle Technologies (5 years)
+- Designed features using Excel. Cut processing time by 42%.
+- Created features using Communication. Improved performance by 11%.
+
+PROJECTS
+- Built a report with Communication and documented the results.
+- Created an end-to-end internal tool using Requirements Gathering and presented it to the team.
+
+EDUCATION
+Bachelor of Commerce, Northstar University, 2022

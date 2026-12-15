@@ -1,0 +1,20 @@
+Name: Isha Kumar
+Email: isha.kumar230@example.com
+Phone: +91 8018090762
+Location: Bengaluru
+
+PROFESSIONAL SUMMARY
+Full Stack Developer with 1 years of experience in Git and related tools.
+
+SKILLS
+Git, Teamwork, Communication
+
+INTERNSHIP
+Two-week workshop on computer basics.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Diploma in Computer Applications, Sample Polytechnic, 2022

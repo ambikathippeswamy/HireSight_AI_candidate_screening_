@@ -1,0 +1,22 @@
+Name: Madhuri Pillai
+Email: madhuri.pillai43@example.com
+Phone: +91 9494499220
+Location: Gurugram
+
+PROFESSIONAL SUMMARY
+Professional moving into Cloud Engineer roles after a career in operations. Learning Terraform.
+
+SKILLS
+Terraform, Communication, Excel, Project management
+
+INTERNSHIP
+Intern, Orbit Cloud (6 months)
+- Developed features using Terraform. Automated 50+ weekly tasks.
+- Implemented features using Terraform. Cut processing time by 21%.
+
+PROJECTS
+- Created a data pipeline with Terraform and documented the results.
+- Designed a Terraform based web application used by 359+ people.
+
+EDUCATION
+M.Tech in Computer Science, Hilltop College of Science, 2023

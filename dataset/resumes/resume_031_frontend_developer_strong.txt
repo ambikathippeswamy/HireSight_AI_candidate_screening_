@@ -1,0 +1,23 @@
+Name: Sagar Singh
+Email: sagar.singh31@example.com
+Phone: +91 8886725044
+Location: Coimbatore
+
+PROFESSIONAL SUMMARY
+Frontend Developer with 3 years of experience in JavaScript and related tools.
+
+SKILLS
+JavaScript, React, HTML, CSS, TypeScript, Jest, Tailwind CSS, Git, Figma
+
+EXPERIENCE
+Frontend Developer, Quantix Digital (3 years)
+- Built features using TypeScript. Reduced manual work by 26%.
+- Designed features using React. Reduced manual work by 14%.
+- Implemented features using TypeScript. Cut processing time by 60%.
+
+PROJECTS
+- Created an end-to-end automation tool using HTML and presented it to the team.
+- Developed an end-to-end web application using HTML and presented it to the team.
+
+EDUCATION
+M.Tech in Computer Science, Northstar University, 2017

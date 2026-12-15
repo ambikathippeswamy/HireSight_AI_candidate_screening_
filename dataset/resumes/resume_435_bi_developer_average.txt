@@ -1,0 +1,21 @@
+Name: Pooja Naidu
+Email: pooja.naidu435@example.com
+Phone: +91 8257417286
+Location: Mumbai
+
+PROFESSIONAL SUMMARY
+BI Developer with 4 years of experience in Excel and related tools.
+
+SKILLS
+Excel, Data Modeling, DAX, Python, Communication, Tableau
+
+EXPERIENCE
+BI Developer, Vertex Analytics (4 years)
+- Designed features using Excel. Reduced manual work by 44%.
+- Created features using Data Modeling. Improved performance by 16%.
+
+PROJECTS
+- Implemented a Data Modeling based internal tool used by 34+ people.
+
+EDUCATION
+Bachelor of Commerce, Lakeview College of Engineering, 2018

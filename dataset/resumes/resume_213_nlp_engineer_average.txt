@@ -1,0 +1,25 @@
+Name: Sowmya Shetty
+Email: sowmya.shetty213@example.com
+Phone: +91 7513615783
+Location: Gurugram
+
+PROFESSIONAL SUMMARY
+NLP Engineer with 3 years of experience in Deep Learning and related tools.
+
+SKILLS
+Deep Learning, PyTorch, Docker, Python, Scikit-learn, spaCy, NLTK
+
+EXPERIENCE
+NLP Engineer, Pinnacle Technologies (3 years)
+- Designed features using PyTorch. Reduced manual work by 32%.
+- Developed features using Python. Served 48+ users.
+
+PROJECTS
+- Created a Docker based web application used by 344+ people.
+- Built a Docker based internal tool used by 38+ people.
+
+EDUCATION
+Bachelor of Engineering in Electronics and Communication, Greenfield University, 2019
+
+CERTIFICATIONS
+CompTIA Security+

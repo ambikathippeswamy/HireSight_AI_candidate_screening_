@@ -1,0 +1,26 @@
+Name: Rohit Das
+Email: rohit.das158@example.com
+Phone: +91 9584037732
+Location: Noida
+
+PROFESSIONAL SUMMARY
+Cloud Engineer with 1 years of experience in Docker and related tools.
+
+SKILLS
+Docker, Python, Linux, AWS, Networking
+
+EXPERIENCE
+Cloud Engineer, Skyline Apps (1 years)
+- Developed features using AWS. Automated 43+ weekly tasks.
+- Created features using Docker. Improved performance by 32%.
+- Created features using Docker. Improved performance by 39%.
+
+PROJECTS
+- Implemented a Linux based mobile app used by 489+ people.
+- Implemented a Docker based automation tool used by 173+ people.
+
+EDUCATION
+B.E. in Computer Science, Lakeview College of Engineering, 2025
+
+CERTIFICATIONS
+Certified Kubernetes Administrator (CKA)

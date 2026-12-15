@@ -1,0 +1,23 @@
+Name: Sneha Sinha
+Email: sneha.sinha229@example.com
+Phone: +91 9047878415
+Location: Chandigarh
+
+PROFESSIONAL SUMMARY
+DevOps Engineer with 5 years of experience in Docker and related tools.
+
+SKILLS
+Docker, Kubernetes, Linux, Git, AWS, Terraform, Jenkins, Python, Prometheus, Ansible
+
+EXPERIENCE
+DevOps Engineer, Brightwave Systems (5 years)
+- Developed features using Linux. Reduced manual work by 11%.
+- Designed features using Git. Improved performance by 26%.
+
+PROJECTS
+- Designed a report with AWS and documented the results.
+- Designed an end-to-end dashboard using Terraform and presented it to the team.
+- Created a automation tool with Git and documented the results.
+
+EDUCATION
+B.Sc in Computer Science, Lakeview College of Engineering, 2015

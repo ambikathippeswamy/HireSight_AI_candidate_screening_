@@ -1,0 +1,25 @@
+Name: Swati Gowda
+Email: swati.gowda73@example.com
+Phone: +91 8347484992
+Location: Kochi
+
+PROFESSIONAL SUMMARY
+QA Automation Engineer with 4 years of experience in Selenium and related tools.
+
+SKILLS
+Selenium, Git, SQL, Python, Agile, Jenkins, Docker
+
+EXPERIENCE
+QA Automation Engineer, Vertex Analytics (4 years)
+- Designed features using Selenium. Served 10+ users.
+- Developed features using SQL. Improved performance by 14%.
+
+PROJECTS
+- Implemented an end-to-end mobile app using Git and presented it to the team.
+- Created a SQL based dashboard used by 95+ people.
+
+EDUCATION
+Bachelor of Engineering in Electronics and Communication, Bright Valley Institute of Technology, 2015
+
+CERTIFICATIONS
+freeCodeCamp Responsive Web Design

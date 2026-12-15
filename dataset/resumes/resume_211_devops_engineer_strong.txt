@@ -1,0 +1,25 @@
+Name: Aishwarya Singh
+Email: aishwarya.singh211@example.com
+Phone: +91 9084643094
+Location: Jaipur
+
+PROFESSIONAL SUMMARY
+DevOps Engineer with 6 years of experience in Docker and related tools.
+
+SKILLS
+Docker, Kubernetes, Linux, Git, AWS, Terraform, Prometheus, Python, Bash
+
+EXPERIENCE
+DevOps Engineer, Zenith Solutions (6 years)
+- Created features using AWS. Reduced manual work by 41%.
+- Developed features using Terraform. Reduced manual work by 35%.
+- Created features using Docker. Served 18+ users.
+
+PROJECTS
+- Built a Kubernetes based mobile app used by 181+ people.
+
+EDUCATION
+B.E. in Computer Science, Greenfield University, 2021
+
+CERTIFICATIONS
+Google Data Analytics Certificate

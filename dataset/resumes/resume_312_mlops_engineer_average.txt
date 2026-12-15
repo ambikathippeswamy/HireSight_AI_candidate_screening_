@@ -1,0 +1,25 @@
+Name: Kiran Patel
+Email: kiran.patel312@example.com
+Phone: +91 7450893086
+Location: Chennai
+
+PROFESSIONAL SUMMARY
+MLOps Engineer with 2 years of experience in MLflow and related tools.
+
+SKILLS
+MLflow, AWS, Python, Docker, Airflow, Jenkins, Linux
+
+EXPERIENCE
+MLOps Engineer, Quantix Digital (2 years)
+- Built features using AWS. Cut processing time by 25%.
+- Implemented features using Python. Reduced manual work by 50%.
+
+PROJECTS
+- Developed a automation tool with AWS and documented the results.
+- Designed a Docker based web application used by 322+ people.
+
+EDUCATION
+M.Tech in Computer Science, Greenfield University, 2025
+
+CERTIFICATIONS
+AWS Certified Cloud Practitioner

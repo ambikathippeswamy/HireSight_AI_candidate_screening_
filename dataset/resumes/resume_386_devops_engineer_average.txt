@@ -1,0 +1,24 @@
+Name: Deepa Gupta
+Email: deepa.gupta386@example.com
+Phone: +91 8793667459
+Location: Kolkata
+
+PROFESSIONAL SUMMARY
+DevOps Engineer with 4 years of experience in Docker and related tools.
+
+SKILLS
+Docker, Kubernetes, AWS, Python
+
+EXPERIENCE
+DevOps Engineer, Zenith Solutions (4 years)
+- Created features using Docker. Improved performance by 54%.
+- Designed features using Docker. Cut processing time by 31%.
+
+PROJECTS
+- Built a AWS based data pipeline used by 344+ people.
+
+EDUCATION
+M.Tech in Computer Science, Lakeview College of Engineering, 2024
+
+CERTIFICATIONS
+freeCodeCamp Responsive Web Design

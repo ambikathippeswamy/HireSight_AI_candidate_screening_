@@ -1,0 +1,21 @@
+Name: Ananya Naidu
+Email: ananya.naidu26@example.com
+Phone: +91 9720241585
+Location: Mumbai
+
+PROFESSIONAL SUMMARY
+Android Developer with 1 years of experience in Kotlin and related tools.
+
+SKILLS
+Kotlin, Java, Android, Firebase, Jetpack Compose, Retrofit
+
+EXPERIENCE
+Android Developer, Nimbus Labs (1 years)
+- Designed features using Android. Automated 25+ weekly tasks.
+- Built features using Android. Cut processing time by 51%.
+
+PROJECTS
+- Designed a Android based prototype used by 493+ people.
+
+EDUCATION
+B.Sc in Computer Science, Sample University, 2025

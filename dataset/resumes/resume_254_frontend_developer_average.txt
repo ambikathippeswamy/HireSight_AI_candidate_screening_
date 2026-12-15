@@ -1,0 +1,22 @@
+Name: Aditya Srinivas
+Email: aditya.srinivas254@example.com
+Phone: +91 9375065112
+Location: Kolkata
+
+PROFESSIONAL SUMMARY
+Frontend Developer with 3 years of experience in TypeScript and related tools.
+
+SKILLS
+TypeScript, CSS, JavaScript, HTML, Redux
+
+EXPERIENCE
+Frontend Developer, Helix Data (3 years)
+- Developed features using HTML. Reduced manual work by 11%.
+- Developed features using TypeScript. Reduced manual work by 57%.
+
+PROJECTS
+- Developed a prototype with HTML and documented the results.
+- Developed an end-to-end automation tool using HTML and presented it to the team.
+
+EDUCATION
+Master of Computer Applications (MCA), Lakeview College of Engineering, 2013

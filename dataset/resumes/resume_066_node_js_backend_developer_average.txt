@@ -1,0 +1,22 @@
+Name: Madhuri Shenoy
+Email: madhuri.shenoy66@example.com
+Phone: +91 7844589260
+Location: Mysuru
+
+PROFESSIONAL SUMMARY
+Node.js Backend Developer with 2 years of experience in Node.js and related tools.
+
+SKILLS
+Node.js, MongoDB, JavaScript, SQL
+
+EXPERIENCE
+Node.js Backend Developer, Brightwave Systems (2 years)
+- Created features using JavaScript. Served 10+ users.
+- Implemented features using MongoDB. Automated 23+ weekly tasks.
+- Built features using Node.js. Reduced manual work by 11%.
+
+PROJECTS
+- Built an end-to-end data pipeline using JavaScript and presented it to the team.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Hilltop College of Science, 2024

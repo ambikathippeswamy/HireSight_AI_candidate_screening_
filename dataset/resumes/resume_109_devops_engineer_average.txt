@@ -1,0 +1,25 @@
+Name: Ishaan Bose
+Email: ishaan.bose109@example.com
+Phone: +91 8210957489
+Location: Ahmedabad
+
+PROFESSIONAL SUMMARY
+DevOps Engineer with 2 years of experience in Git and related tools.
+
+SKILLS
+Git, Terraform, Kubernetes, Linux, Python, Jenkins
+
+EXPERIENCE
+DevOps Engineer, Helix Data (2 years)
+- Designed features using Git. Automated 21+ weekly tasks.
+- Built features using Terraform. Improved performance by 57%.
+- Created features using Terraform. Reduced manual work by 24%.
+
+PROJECTS
+- Built a Git based automation tool used by 306+ people.
+
+EDUCATION
+M.Tech in Computer Science, Greenfield University, 2019
+
+CERTIFICATIONS
+CompTIA Security+

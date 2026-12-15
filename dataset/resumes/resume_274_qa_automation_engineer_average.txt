@@ -1,0 +1,22 @@
+Name: Ishaan Nair
+Email: ishaan.nair274@example.com
+Phone: +91 9439845791
+Location: Chandigarh
+
+PROFESSIONAL SUMMARY
+QA Automation Engineer with 3 years of experience in Testing and related tools.
+
+SKILLS
+Testing, SQL, Git, Python, Postman
+
+EXPERIENCE
+QA Automation Engineer, Helix Data (3 years)
+- Built features using Python. Cut processing time by 23%.
+- Designed features using Python. Automated 42+ weekly tasks.
+
+PROJECTS
+- Implemented a Python based report used by 245+ people.
+- Built a internal tool with SQL and documented the results.
+
+EDUCATION
+M.Tech in Computer Science, Lakeview College of Engineering, 2014

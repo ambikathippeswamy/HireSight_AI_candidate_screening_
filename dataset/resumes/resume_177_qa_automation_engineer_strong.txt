@@ -1,0 +1,27 @@
+Name: Sindhu Das
+Email: sindhu.das177@example.com
+Phone: +91 9288219735
+Location: Hyderabad
+
+PROFESSIONAL SUMMARY
+QA Automation Engineer with 3 years of experience in Selenium and related tools.
+
+SKILLS
+Selenium, Python, Testing, Git, SQL, Java, Agile, Docker, Postman
+
+EXPERIENCE
+QA Automation Engineer, Helix Data (3 years)
+- Developed features using Selenium. Reduced manual work by 25%.
+- Built features using Python. Automated 24+ weekly tasks.
+- Developed features using Selenium. Cut processing time by 55%.
+
+PROJECTS
+- Built an end-to-end report using SQL and presented it to the team.
+- Built a SQL based mobile app used by 243+ people.
+- Implemented an end-to-end mobile app using SQL and presented it to the team.
+
+EDUCATION
+M.Tech in Computer Science, Sample University, 2019
+
+CERTIFICATIONS
+AWS Certified Cloud Practitioner

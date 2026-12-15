@@ -1,0 +1,501 @@
+filename,role,quality,years_listed,skills_listed,score,skill,education,experience,projects,similarity,decision
+resume_001_mlops_engineer_average.txt,MLOps Engineer,average,1,4,71,80,85,35,90,48,Review
+resume_002_full_stack_developer_weak.txt,Full Stack Developer,weak,1,1,44,14,85,100,30,40,Not shortlisted
+resume_003_node_js_backend_developer_average.txt,Node.js Backend Developer,average,2,3,81,80,85,100,90,51,Shortlisted
+resume_004_nlp_engineer_strong.txt,NLP Engineer,strong,2,6,90,100,85,100,90,58,Shortlisted
+resume_005_qa_automation_engineer_average.txt,QA Automation Engineer,average,2,3,72,60,85,100,90,42,Review
+resume_006_full_stack_developer_strong.txt,Full Stack Developer,strong,3,7,92,100,85,100,90,73,Shortlisted
+resume_007_cloud_engineer_weak.txt,Cloud Engineer,weak,0,1,27,20,35,35,30,28,Not shortlisted
+resume_008_node_js_backend_developer_weak.txt,Node.js Backend Developer,weak,0,1,35,40,35,35,30,27,Not shortlisted
+resume_009_python_developer_weak.txt,Python Developer,weak,1,1,52,40,85,100,30,27,Review
+resume_010_cybersecurity_analyst_average.txt,Cybersecurity Analyst,average,0,3,62,60,85,35,90,41,Review
+resume_011_business_analyst_strong.txt,Business Analyst,strong,4,5,91,100,85,100,90,62,Shortlisted
+resume_012_bi_developer_average.txt,BI Developer,average,3,3,73,60,85,100,90,51,Review
+resume_013_frontend_developer_strong.txt,Frontend Developer,strong,4,5,87,100,85,75,90,62,Shortlisted
+resume_014_mlops_engineer_weak.txt,MLOps Engineer,weak,1,1,27,20,35,35,30,28,Not shortlisted
+resume_015_machine_learning_engineer_strong.txt,Machine Learning Engineer,strong,6,6,87,100,85,75,90,65,Shortlisted
+resume_016_node_js_backend_developer_average.txt,Node.js Backend Developer,average,0,4,72,80,85,35,90,56,Review
+resume_017_bi_developer_weak.txt,BI Developer,weak,1,1,36,20,35,100,30,19,Not shortlisted
+resume_018_bi_developer_weak.txt,BI Developer,weak,0,2,35,40,35,35,30,27,Not shortlisted
+resume_019_bi_developer_average.txt,BI Developer,average,4,4,82,80,85,100,90,60,Shortlisted
+resume_020_full_stack_developer_weak.txt,Full Stack Developer,weak,1,2,50,29,85,100,30,40,Review
+resume_021_data_analyst_strong.txt,Data Analyst,strong,4,6,86,100,85,75,90,56,Shortlisted
+resume_022_data_analyst_career_switcher.txt,Data Analyst,career_switcher,0,2,67,50,85,100,90,38,Review
+resume_023_cloud_engineer_weak.txt,Cloud Engineer,weak,1,1,35,20,85,35,30,29,Not shortlisted
+resume_024_mlops_engineer_average.txt,MLOps Engineer,average,4,3,72,60,85,100,90,42,Review
+resume_025_mlops_engineer_average.txt,MLOps Engineer,average,4,3,71,60,85,100,90,41,Review
+resume_026_android_developer_average.txt,Android Developer,average,1,3,71,60,85,100,90,37,Review
+resume_027_frontend_developer_average.txt,Frontend Developer,average,1,4,90,100,85,100,90,55,Shortlisted
+resume_028_business_analyst_strong.txt,Business Analyst,strong,6,5,88,100,85,75,90,68,Shortlisted
+resume_029_machine_learning_engineer_strong.txt,Machine Learning Engineer,strong,5,6,86,100,85,75,90,59,Shortlisted
+resume_030_android_developer_strong.txt,Android Developer,strong,1,5,90,100,85,100,90,59,Shortlisted
+resume_031_frontend_developer_strong.txt,Frontend Developer,strong,3,5,91,100,85,100,90,62,Shortlisted
+resume_032_cybersecurity_analyst_weak.txt,Cybersecurity Analyst,weak,1,2,48,40,35,100,30,46,Not shortlisted
+resume_033_android_developer_average.txt,Android Developer,average,2,3,72,60,85,100,90,47,Review
+resume_034_android_developer_strong.txt,Android Developer,strong,3,5,90,100,85,100,90,60,Shortlisted
+resume_035_data_analyst_weak.txt,Data Analyst,weak,0,1,43,17,85,100,30,25,Not shortlisted
+resume_036_devops_engineer_strong.txt,DevOps Engineer,strong,2,6,90,100,85,100,90,56,Shortlisted
+resume_037_node_js_backend_developer_strong.txt,Node.js Backend Developer,strong,2,5,92,100,85,100,90,71,Shortlisted
+resume_038_nlp_engineer_strong.txt,NLP Engineer,strong,3,6,90,100,85,100,90,60,Shortlisted
+resume_039_python_developer_strong.txt,Python Developer,strong,5,5,86,100,85,75,90,60,Shortlisted
+resume_040_qa_automation_engineer_weak.txt,QA Automation Engineer,weak,0,1,27,20,35,35,30,26,Not shortlisted
+resume_041_cybersecurity_analyst_strong.txt,Cybersecurity Analyst,strong,6,5,86,100,85,75,90,55,Shortlisted
+resume_042_machine_learning_engineer_strong.txt,Machine Learning Engineer,strong,2,6,90,100,85,100,90,58,Shortlisted
+resume_043_cloud_engineer_career_switcher.txt,Cloud Engineer,career_switcher,0,1,43,20,85,35,90,24,Not shortlisted
+resume_044_android_developer_weak.txt,Android Developer,weak,0,2,43,40,85,35,30,28,Not shortlisted
+resume_045_frontend_developer_average.txt,Frontend Developer,average,2,3,80,80,85,100,90,48,Shortlisted
+resume_046_cloud_engineer_average.txt,Cloud Engineer,average,5,4,81,80,85,100,90,50,Shortlisted
+resume_047_machine_learning_engineer_average.txt,Machine Learning Engineer,average,1,3,58,50,85,35,90,41,Review
+resume_048_bi_developer_average.txt,BI Developer,average,3,3,72,60,85,100,90,43,Review
+resume_049_full_stack_developer_weak.txt,Full Stack Developer,weak,1,2,56,57,35,100,30,55,Review
+resume_050_nlp_engineer_weak.txt,NLP Engineer,weak,1,2,49,50,85,35,30,43,Not shortlisted
+resume_051_python_developer_weak.txt,Python Developer,weak,0,2,52,60,85,35,30,35,Review
+resume_052_node_js_backend_developer_strong.txt,Node.js Backend Developer,strong,4,5,91,100,85,100,90,68,Shortlisted
+resume_053_devops_engineer_average.txt,DevOps Engineer,average,4,5,82,83,85,100,90,52,Shortlisted
+resume_054_mlops_engineer_average.txt,MLOps Engineer,average,3,3,71,60,85,100,90,40,Review
+resume_055_data_analyst_career_switcher.txt,Data Analyst,career_switcher,0,2,67,50,85,100,90,38,Review
+resume_056_devops_engineer_weak.txt,DevOps Engineer,weak,0,1,33,17,85,35,30,24,Not shortlisted
+resume_057_node_js_backend_developer_weak.txt,Node.js Backend Developer,weak,0,2,62,80,85,35,30,52,Review
+resume_058_cloud_engineer_average.txt,Cloud Engineer,average,5,4,81,80,85,100,90,51,Shortlisted
+resume_059_python_developer_weak.txt,Python Developer,weak,0,2,54,60,85,35,30,51,Review
+resume_060_full_stack_developer_strong.txt,Full Stack Developer,strong,5,7,89,100,85,75,90,74,Shortlisted
+resume_061_cybersecurity_analyst_strong.txt,Cybersecurity Analyst,strong,4,5,90,100,85,100,90,58,Shortlisted
+resume_062_business_analyst_average.txt,Business Analyst,average,3,4,80,80,85,100,90,48,Shortlisted
+resume_063_mlops_engineer_strong.txt,MLOps Engineer,strong,3,5,90,100,85,100,90,57,Shortlisted
+resume_064_frontend_developer_weak.txt,Frontend Developer,weak,1,2,54,40,85,100,30,36,Review
+resume_065_bi_developer_weak.txt,BI Developer,weak,1,2,46,40,35,100,30,37,Not shortlisted
+resume_066_node_js_backend_developer_average.txt,Node.js Backend Developer,average,2,3,73,60,85,100,90,51,Review
+resume_067_devops_engineer_average.txt,DevOps Engineer,average,5,5,82,83,85,100,90,52,Shortlisted
+resume_068_frontend_developer_strong.txt,Frontend Developer,strong,2,5,90,100,85,100,90,61,Shortlisted
+resume_069_cloud_engineer_strong.txt,Cloud Engineer,strong,3,5,90,100,85,100,90,55,Shortlisted
+resume_070_machine_learning_engineer_career_switcher.txt,Machine Learning Engineer,career_switcher,0,2,58,50,85,35,90,42,Review
+resume_071_python_developer_average.txt,Python Developer,average,2,3,72,60,85,100,90,44,Review
+resume_072_cybersecurity_analyst_strong.txt,Cybersecurity Analyst,strong,4,5,90,100,85,100,90,55,Shortlisted
+resume_073_qa_automation_engineer_average.txt,QA Automation Engineer,average,4,4,81,80,85,100,90,50,Shortlisted
+resume_074_mlops_engineer_weak.txt,MLOps Engineer,weak,1,1,36,20,85,35,30,35,Not shortlisted
+resume_075_android_developer_average.txt,Android Developer,average,2,3,73,60,85,100,90,54,Review
+resume_076_business_analyst_average.txt,Business Analyst,average,2,4,82,80,85,100,90,57,Shortlisted
+resume_077_cloud_engineer_career_switcher.txt,Cloud Engineer,career_switcher,0,1,43,20,85,35,90,25,Not shortlisted
+resume_078_android_developer_strong.txt,Android Developer,strong,2,5,90,100,85,100,90,60,Shortlisted
+resume_079_devops_engineer_career_switcher.txt,DevOps Engineer,career_switcher,0,2,49,33,85,35,90,31,Not shortlisted
+resume_080_android_developer_weak.txt,Android Developer,weak,0,1,33,20,85,35,30,19,Not shortlisted
+resume_081_node_js_backend_developer_average.txt,Node.js Backend Developer,average,3,4,83,80,85,100,90,62,Shortlisted
+resume_082_nlp_engineer_strong.txt,NLP Engineer,strong,7,6,87,100,85,75,90,62,Shortlisted
+resume_083_business_analyst_strong.txt,Business Analyst,strong,4,5,91,100,85,100,90,63,Shortlisted
+resume_084_python_developer_strong.txt,Python Developer,strong,5,5,87,100,85,75,90,63,Shortlisted
+resume_085_frontend_developer_weak.txt,Frontend Developer,weak,0,1,35,20,85,35,30,27,Not shortlisted
+resume_086_cybersecurity_analyst_strong.txt,Cybersecurity Analyst,strong,2,5,90,100,85,100,90,55,Shortlisted
+resume_087_data_analyst_strong.txt,Data Analyst,strong,2,6,90,100,85,100,90,57,Shortlisted
+resume_088_qa_automation_engineer_strong.txt,QA Automation Engineer,strong,1,5,90,100,85,100,90,59,Shortlisted
+resume_089_frontend_developer_average.txt,Frontend Developer,average,0,3,62,60,85,35,90,40,Review
+resume_090_python_developer_average.txt,Python Developer,average,1,4,81,80,85,100,90,51,Shortlisted
+resume_091_data_analyst_strong.txt,Data Analyst,strong,2,6,90,100,85,100,90,58,Shortlisted
+resume_092_business_analyst_average.txt,Business Analyst,average,2,3,74,60,85,100,90,55,Review
+resume_093_cloud_engineer_strong.txt,Cloud Engineer,strong,6,5,86,100,85,75,90,57,Shortlisted
+resume_094_node_js_backend_developer_average.txt,Node.js Backend Developer,average,0,3,81,100,85,35,90,61,Shortlisted
+resume_095_qa_automation_engineer_strong.txt,QA Automation Engineer,strong,4,5,90,100,85,100,90,59,Shortlisted
+resume_096_business_analyst_weak.txt,Business Analyst,weak,0,1,36,20,85,35,30,35,Not shortlisted
+resume_097_bi_developer_strong.txt,BI Developer,strong,3,5,90,100,85,100,90,55,Shortlisted
+resume_098_data_analyst_career_switcher.txt,Data Analyst,career_switcher,0,2,68,50,85,100,90,43,Review
+resume_099_qa_automation_engineer_weak.txt,QA Automation Engineer,weak,0,1,27,20,35,35,30,26,Not shortlisted
+resume_100_qa_automation_engineer_weak.txt,QA Automation Engineer,weak,1,2,54,40,85,100,30,35,Review
+resume_101_cloud_engineer_strong.txt,Cloud Engineer,strong,3,5,90,100,85,100,90,55,Shortlisted
+resume_102_node_js_backend_developer_average.txt,Node.js Backend Developer,average,4,4,92,100,85,100,90,69,Shortlisted
+resume_103_qa_automation_engineer_average.txt,QA Automation Engineer,average,1,3,72,60,85,100,90,46,Review
+resume_104_nlp_engineer_strong.txt,NLP Engineer,strong,3,6,90,100,85,100,90,59,Shortlisted
+resume_105_business_analyst_average.txt,Business Analyst,average,3,3,71,60,85,100,90,40,Review
+resume_106_bi_developer_strong.txt,BI Developer,strong,1,5,91,100,85,100,90,65,Shortlisted
+resume_107_data_analyst_average.txt,Data Analyst,average,1,4,76,67,85,100,90,52,Shortlisted
+resume_108_business_analyst_weak.txt,Business Analyst,weak,0,2,36,40,35,35,30,35,Not shortlisted
+resume_109_devops_engineer_average.txt,DevOps Engineer,average,2,4,75,67,85,100,90,44,Shortlisted
+resume_110_full_stack_developer_strong.txt,Full Stack Developer,strong,5,7,89,100,85,75,90,77,Shortlisted
+resume_111_bi_developer_weak.txt,BI Developer,weak,0,2,35,40,35,35,30,28,Not shortlisted
+resume_112_cloud_engineer_career_switcher.txt,Cloud Engineer,career_switcher,0,1,43,20,85,35,90,25,Not shortlisted
+resume_113_business_analyst_weak.txt,Business Analyst,weak,1,1,37,20,35,100,30,28,Not shortlisted
+resume_114_machine_learning_engineer_career_switcher.txt,Machine Learning Engineer,career_switcher,0,2,57,50,85,35,90,36,Review
+resume_115_python_developer_average.txt,Python Developer,average,2,3,70,60,85,100,90,34,Review
+resume_116_bi_developer_strong.txt,BI Developer,strong,4,5,90,100,85,100,90,58,Shortlisted
+resume_117_business_analyst_average.txt,Business Analyst,average,0,4,71,80,85,35,90,53,Review
+resume_118_android_developer_average.txt,Android Developer,average,0,3,70,80,85,35,90,43,Review
+resume_119_machine_learning_engineer_strong.txt,Machine Learning Engineer,strong,2,6,92,100,85,100,90,72,Shortlisted
+resume_120_devops_engineer_strong.txt,DevOps Engineer,strong,2,6,90,100,85,100,90,57,Shortlisted
+resume_121_devops_engineer_strong.txt,DevOps Engineer,strong,4,6,90,100,85,100,90,56,Shortlisted
+resume_122_cloud_engineer_career_switcher.txt,Cloud Engineer,career_switcher,0,1,44,20,85,35,90,31,Not shortlisted
+resume_123_mlops_engineer_weak.txt,MLOps Engineer,weak,1,1,36,20,85,35,30,35,Not shortlisted
+resume_124_node_js_backend_developer_weak.txt,Node.js Backend Developer,weak,0,2,62,80,85,35,30,52,Review
+resume_125_data_analyst_average.txt,Data Analyst,average,1,5,82,83,85,100,90,51,Shortlisted
+resume_126_business_analyst_weak.txt,Business Analyst,weak,1,1,37,20,35,100,30,28,Not shortlisted
+resume_127_machine_learning_engineer_average.txt,Machine Learning Engineer,average,4,4,75,67,85,100,90,47,Shortlisted
+resume_128_nlp_engineer_average.txt,NLP Engineer,average,3,5,82,83,85,100,90,53,Shortlisted
+resume_129_frontend_developer_average.txt,Frontend Developer,average,3,4,80,80,85,100,90,47,Shortlisted
+resume_130_bi_developer_strong.txt,BI Developer,strong,4,5,91,100,85,100,90,65,Shortlisted
+resume_131_cloud_engineer_average.txt,Cloud Engineer,average,4,3,71,60,85,100,90,40,Review
+resume_132_business_analyst_weak.txt,Business Analyst,weak,0,2,45,40,85,35,30,42,Not shortlisted
+resume_133_cloud_engineer_strong.txt,Cloud Engineer,strong,7,5,86,100,85,75,90,57,Shortlisted
+resume_134_node_js_backend_developer_strong.txt,Node.js Backend Developer,strong,2,5,91,100,85,100,90,62,Shortlisted
+resume_135_node_js_backend_developer_weak.txt,Node.js Backend Developer,weak,1,1,62,60,85,100,30,38,Review
+resume_136_mlops_engineer_average.txt,MLOps Engineer,average,4,4,81,80,85,100,90,49,Shortlisted
+resume_137_cloud_engineer_weak.txt,Cloud Engineer,weak,0,1,35,20,85,35,30,27,Not shortlisted
+resume_138_business_analyst_strong.txt,Business Analyst,strong,4,5,90,100,85,100,90,58,Shortlisted
+resume_139_nlp_engineer_weak.txt,NLP Engineer,weak,1,1,32,33,35,35,30,27,Not shortlisted
+resume_140_full_stack_developer_average.txt,Full Stack Developer,average,1,4,78,71,85,100,90,56,Shortlisted
+resume_141_frontend_developer_average.txt,Frontend Developer,average,3,4,80,80,85,100,90,48,Shortlisted
+resume_142_node_js_backend_developer_average.txt,Node.js Backend Developer,average,0,4,71,80,85,35,90,51,Review
+resume_143_full_stack_developer_average.txt,Full Stack Developer,average,1,5,79,71,85,100,90,61,Shortlisted
+resume_144_business_analyst_average.txt,Business Analyst,average,2,3,72,60,85,100,90,43,Review
+resume_145_mlops_engineer_weak.txt,MLOps Engineer,weak,1,2,44,40,85,35,30,37,Not shortlisted
+resume_146_devops_engineer_weak.txt,DevOps Engineer,weak,1,1,33,17,85,35,30,25,Not shortlisted
+resume_147_qa_automation_engineer_strong.txt,QA Automation Engineer,strong,4,5,91,100,85,100,90,67,Shortlisted
+resume_148_python_developer_career_switcher.txt,Python Developer,career_switcher,0,1,52,40,85,35,90,31,Review
+resume_149_mlops_engineer_strong.txt,MLOps Engineer,strong,5,5,89,100,85,100,90,53,Shortlisted
+resume_150_business_analyst_strong.txt,Business Analyst,strong,5,5,87,100,85,75,90,63,Shortlisted
+resume_151_cloud_engineer_weak.txt,Cloud Engineer,weak,0,2,36,40,35,35,30,36,Not shortlisted
+resume_152_full_stack_developer_average.txt,Full Stack Developer,average,0,5,68,71,85,35,90,56,Review
+resume_153_cybersecurity_analyst_average.txt,Cybersecurity Analyst,average,0,4,71,80,85,35,90,48,Review
+resume_154_business_analyst_weak.txt,Business Analyst,weak,1,2,55,40,85,100,30,45,Review
+resume_155_devops_engineer_average.txt,DevOps Engineer,average,4,5,83,83,85,100,90,54,Shortlisted
+resume_156_full_stack_developer_average.txt,Full Stack Developer,average,0,4,62,57,85,35,90,53,Review
+resume_157_nlp_engineer_average.txt,NLP Engineer,average,4,4,77,67,85,100,90,60,Shortlisted
+resume_158_cloud_engineer_average.txt,Cloud Engineer,average,1,4,71,80,85,35,90,49,Review
+resume_159_nlp_engineer_weak.txt,NLP Engineer,weak,1,1,32,17,85,35,30,17,Not shortlisted
+resume_160_python_developer_average.txt,Python Developer,average,2,3,82,80,85,100,90,58,Shortlisted
+resume_161_cloud_engineer_average.txt,Cloud Engineer,average,3,4,81,80,85,100,90,54,Shortlisted
+resume_162_python_developer_weak.txt,Python Developer,weak,1,2,52,40,85,100,30,28,Review
+resume_163_full_stack_developer_weak.txt,Full Stack Developer,weak,0,3,40,43,35,35,30,53,Not shortlisted
+resume_164_cloud_engineer_weak.txt,Cloud Engineer,weak,1,2,44,40,85,35,30,38,Not shortlisted
+resume_165_cybersecurity_analyst_strong.txt,Cybersecurity Analyst,strong,2,5,90,100,85,100,90,55,Shortlisted
+resume_166_android_developer_average.txt,Android Developer,average,1,4,82,80,85,100,90,58,Shortlisted
+resume_167_bi_developer_strong.txt,BI Developer,strong,6,5,86,100,85,75,90,55,Shortlisted
+resume_168_node_js_backend_developer_average.txt,Node.js Backend Developer,average,1,3,81,80,85,100,90,52,Shortlisted
+resume_169_python_developer_average.txt,Python Developer,average,2,3,82,80,85,100,90,57,Shortlisted
+resume_170_devops_engineer_weak.txt,DevOps Engineer,weak,1,2,41,33,85,35,30,34,Not shortlisted
+resume_171_frontend_developer_strong.txt,Frontend Developer,strong,4,5,86,100,85,75,90,56,Shortlisted
+resume_172_qa_automation_engineer_weak.txt,QA Automation Engineer,weak,1,1,44,20,85,100,30,26,Not shortlisted
+resume_173_frontend_developer_weak.txt,Frontend Developer,weak,1,1,46,40,35,100,30,36,Not shortlisted
+resume_174_node_js_backend_developer_weak.txt,Node.js Backend Developer,weak,1,1,54,60,35,100,30,37,Review
+resume_175_data_analyst_strong.txt,Data Analyst,strong,0,6,90,100,85,100,90,60,Shortlisted
+resume_176_full_stack_developer_average.txt,Full Stack Developer,average,1,4,72,57,85,100,90,50,Review
+resume_177_qa_automation_engineer_strong.txt,QA Automation Engineer,strong,3,5,90,100,85,100,90,56,Shortlisted
+resume_178_cybersecurity_analyst_average.txt,Cybersecurity Analyst,average,0,3,62,60,85,35,90,42,Review
+resume_179_nlp_engineer_average.txt,NLP Engineer,average,5,4,75,67,85,100,90,47,Shortlisted
+resume_180_machine_learning_engineer_average.txt,Machine Learning Engineer,average,3,4,75,67,85,100,90,48,Shortlisted
+resume_181_nlp_engineer_weak.txt,NLP Engineer,weak,1,2,32,33,35,35,30,26,Not shortlisted
+resume_182_cloud_engineer_average.txt,Cloud Engineer,average,4,3,71,60,85,100,90,40,Review
+resume_183_android_developer_average.txt,Android Developer,average,4,3,81,80,85,100,90,54,Shortlisted
+resume_184_frontend_developer_average.txt,Frontend Developer,average,3,4,91,100,85,100,90,63,Shortlisted
+resume_185_node_js_backend_developer_average.txt,Node.js Backend Developer,average,1,3,81,80,85,100,90,50,Shortlisted
+resume_186_data_analyst_average.txt,Data Analyst,average,2,5,83,83,85,100,90,54,Shortlisted
+resume_187_cloud_engineer_average.txt,Cloud Engineer,average,1,4,71,80,85,35,90,52,Review
+resume_188_data_analyst_weak.txt,Data Analyst,weak,0,2,52,33,85,100,30,41,Review
+resume_189_nlp_engineer_average.txt,NLP Engineer,average,3,5,82,83,85,100,90,47,Shortlisted
+resume_190_cybersecurity_analyst_average.txt,Cybersecurity Analyst,average,3,3,72,60,85,100,90,43,Review
+resume_191_full_stack_developer_strong.txt,Full Stack Developer,strong,5,7,88,100,85,75,90,71,Shortlisted
+resume_192_business_analyst_average.txt,Business Analyst,average,2,4,83,80,85,100,90,63,Shortlisted
+resume_193_bi_developer_average.txt,BI Developer,average,0,4,72,80,85,35,90,57,Review
+resume_194_qa_automation_engineer_average.txt,QA Automation Engineer,average,3,4,81,80,85,100,90,54,Shortlisted
+resume_195_android_developer_average.txt,Android Developer,average,4,4,80,80,85,100,90,46,Shortlisted
+resume_196_bi_developer_average.txt,BI Developer,average,4,4,82,80,85,100,90,58,Shortlisted
+resume_197_frontend_developer_weak.txt,Frontend Developer,weak,0,1,27,20,35,35,30,27,Not shortlisted
+resume_198_bi_developer_average.txt,BI Developer,average,3,3,72,60,85,100,90,42,Review
+resume_199_node_js_backend_developer_average.txt,Node.js Backend Developer,average,0,3,72,80,85,35,90,55,Review
+resume_200_python_developer_average.txt,Python Developer,average,1,3,73,60,85,100,90,50,Review
+resume_201_mlops_engineer_strong.txt,MLOps Engineer,strong,5,5,90,100,85,100,90,55,Shortlisted
+resume_202_bi_developer_strong.txt,BI Developer,strong,6,5,86,100,85,75,90,60,Shortlisted
+resume_203_bi_developer_weak.txt,BI Developer,weak,0,1,33,20,85,35,30,18,Not shortlisted
+resume_204_qa_automation_engineer_average.txt,QA Automation Engineer,average,0,4,71,80,85,35,90,53,Review
+resume_205_cloud_engineer_average.txt,Cloud Engineer,average,2,3,72,60,85,100,90,42,Review
+resume_206_bi_developer_weak.txt,BI Developer,weak,0,1,26,20,35,35,30,19,Not shortlisted
+resume_207_python_developer_average.txt,Python Developer,average,0,4,71,80,85,35,90,51,Review
+resume_208_business_analyst_weak.txt,Business Analyst,weak,1,1,37,20,35,100,30,27,Not shortlisted
+resume_209_cloud_engineer_strong.txt,Cloud Engineer,strong,7,5,86,100,85,75,90,60,Shortlisted
+resume_210_qa_automation_engineer_average.txt,QA Automation Engineer,average,2,3,72,60,85,100,90,42,Review
+resume_211_devops_engineer_strong.txt,DevOps Engineer,strong,6,6,86,100,85,75,90,58,Shortlisted
+resume_212_full_stack_developer_average.txt,Full Stack Developer,average,0,5,69,71,85,35,90,61,Review
+resume_213_nlp_engineer_average.txt,NLP Engineer,average,3,4,82,83,85,100,90,52,Shortlisted
+resume_214_python_developer_career_switcher.txt,Python Developer,career_switcher,0,1,51,40,85,35,90,24,Review
+resume_215_devops_engineer_weak.txt,DevOps Engineer,weak,0,1,26,17,35,35,30,25,Not shortlisted
+resume_216_python_developer_strong.txt,Python Developer,strong,4,5,86,100,85,75,90,55,Shortlisted
+resume_217_frontend_developer_weak.txt,Frontend Developer,weak,1,2,54,40,85,100,30,35,Review
+resume_218_mlops_engineer_career_switcher.txt,MLOps Engineer,career_switcher,0,1,44,20,85,35,90,32,Not shortlisted
+resume_219_frontend_developer_average.txt,Frontend Developer,average,1,3,71,60,85,100,90,41,Review
+resume_220_devops_engineer_average.txt,DevOps Engineer,average,4,3,67,50,85,100,90,37,Review
+resume_221_mlops_engineer_average.txt,MLOps Engineer,average,1,3,62,60,85,35,90,41,Review
+resume_222_qa_automation_engineer_strong.txt,QA Automation Engineer,strong,3,5,90,100,85,100,90,58,Shortlisted
+resume_223_cybersecurity_analyst_average.txt,Cybersecurity Analyst,average,0,3,62,60,85,35,90,40,Review
+resume_224_machine_learning_engineer_strong.txt,Machine Learning Engineer,strong,3,6,90,100,85,100,90,61,Shortlisted
+resume_225_full_stack_developer_strong.txt,Full Stack Developer,strong,1,7,92,100,85,100,90,70,Shortlisted
+resume_226_business_analyst_average.txt,Business Analyst,average,2,3,73,60,85,100,90,53,Review
+resume_227_qa_automation_engineer_strong.txt,QA Automation Engineer,strong,3,5,89,100,85,100,90,51,Shortlisted
+resume_228_machine_learning_engineer_weak.txt,Machine Learning Engineer,weak,1,2,49,50,85,35,30,43,Not shortlisted
+resume_229_devops_engineer_strong.txt,DevOps Engineer,strong,5,6,90,100,85,100,90,58,Shortlisted
+resume_230_full_stack_developer_weak.txt,Full Stack Developer,weak,1,1,36,14,35,100,30,40,Not shortlisted
+resume_231_frontend_developer_weak.txt,Frontend Developer,weak,0,1,36,40,35,35,30,36,Not shortlisted
+resume_232_nlp_engineer_average.txt,NLP Engineer,average,4,4,76,67,85,100,90,50,Shortlisted
+resume_233_nlp_engineer_strong.txt,NLP Engineer,strong,4,6,90,100,85,100,90,56,Shortlisted
+resume_234_machine_learning_engineer_average.txt,Machine Learning Engineer,average,3,5,84,83,85,100,90,63,Shortlisted
+resume_235_cloud_engineer_average.txt,Cloud Engineer,average,3,3,72,60,85,100,90,43,Review
+resume_236_qa_automation_engineer_average.txt,QA Automation Engineer,average,4,4,82,80,85,100,90,56,Shortlisted
+resume_237_devops_engineer_weak.txt,DevOps Engineer,weak,0,1,26,17,35,35,30,25,Not shortlisted
+resume_238_business_analyst_career_switcher.txt,Business Analyst,career_switcher,0,1,52,40,85,35,90,32,Review
+resume_239_full_stack_developer_strong.txt,Full Stack Developer,strong,4,7,88,100,85,75,90,67,Shortlisted
+resume_240_android_developer_weak.txt,Android Developer,weak,0,1,43,40,85,35,30,28,Not shortlisted
+resume_241_full_stack_developer_career_switcher.txt,Full Stack Developer,career_switcher,0,2,54,43,85,35,90,36,Review
+resume_242_devops_engineer_average.txt,DevOps Engineer,average,2,4,75,67,85,100,90,44,Shortlisted
+resume_243_machine_learning_engineer_average.txt,Machine Learning Engineer,average,4,4,76,67,85,100,90,50,Shortlisted
+resume_244_android_developer_average.txt,Android Developer,average,2,4,80,80,85,100,90,42,Shortlisted
+resume_245_business_analyst_strong.txt,Business Analyst,strong,6,5,88,100,85,75,90,71,Shortlisted
+resume_246_python_developer_weak.txt,Python Developer,weak,0,2,43,40,85,35,30,27,Not shortlisted
+resume_247_data_analyst_average.txt,Data Analyst,average,0,4,75,67,85,100,90,45,Shortlisted
+resume_248_machine_learning_engineer_weak.txt,Machine Learning Engineer,weak,1,1,34,33,35,35,30,36,Not shortlisted
+resume_249_cybersecurity_analyst_average.txt,Cybersecurity Analyst,average,2,3,72,60,85,100,90,43,Review
+resume_250_full_stack_developer_average.txt,Full Stack Developer,average,1,4,72,57,85,100,90,54,Review
+resume_251_devops_engineer_average.txt,DevOps Engineer,average,4,4,75,67,85,100,90,46,Shortlisted
+resume_252_qa_automation_engineer_average.txt,QA Automation Engineer,average,4,3,71,60,85,100,90,41,Review
+resume_253_machine_learning_engineer_average.txt,Machine Learning Engineer,average,2,4,75,67,85,100,90,48,Shortlisted
+resume_254_frontend_developer_average.txt,Frontend Developer,average,3,4,82,80,85,100,90,59,Shortlisted
+resume_255_cloud_engineer_weak.txt,Cloud Engineer,weak,0,2,44,40,85,35,30,36,Not shortlisted
+resume_256_qa_automation_engineer_weak.txt,QA Automation Engineer,weak,1,1,37,20,35,100,30,26,Not shortlisted
+resume_257_mlops_engineer_average.txt,MLOps Engineer,average,3,3,81,80,85,100,90,49,Shortlisted
+resume_258_bi_developer_average.txt,BI Developer,average,4,3,73,60,85,100,90,51,Review
+resume_259_android_developer_weak.txt,Android Developer,weak,1,1,53,40,85,100,30,29,Review
+resume_260_data_analyst_average.txt,Data Analyst,average,2,5,82,83,85,100,90,49,Shortlisted
+resume_261_devops_engineer_strong.txt,DevOps Engineer,strong,4,6,90,100,85,100,90,60,Shortlisted
+resume_262_qa_automation_engineer_average.txt,QA Automation Engineer,average,1,4,82,80,85,100,90,55,Shortlisted
+resume_263_devops_engineer_average.txt,DevOps Engineer,average,3,4,75,67,85,100,90,46,Shortlisted
+resume_264_mlops_engineer_average.txt,MLOps Engineer,average,5,4,81,80,85,100,90,51,Shortlisted
+resume_265_python_developer_average.txt,Python Developer,average,3,4,90,100,85,100,90,58,Shortlisted
+resume_266_cybersecurity_analyst_average.txt,Cybersecurity Analyst,average,4,4,81,80,85,100,90,50,Shortlisted
+resume_267_cybersecurity_analyst_strong.txt,Cybersecurity Analyst,strong,5,5,85,100,85,75,90,53,Shortlisted
+resume_268_python_developer_strong.txt,Python Developer,strong,3,5,91,100,85,100,90,63,Shortlisted
+resume_269_nlp_engineer_average.txt,NLP Engineer,average,5,5,84,83,85,100,90,61,Shortlisted
+resume_270_android_developer_strong.txt,Android Developer,strong,2,5,90,100,85,100,90,56,Shortlisted
+resume_271_frontend_developer_weak.txt,Frontend Developer,weak,1,2,46,40,35,100,30,36,Not shortlisted
+resume_272_android_developer_career_switcher.txt,Android Developer,career_switcher,0,1,42,20,85,35,90,17,Not shortlisted
+resume_273_cloud_engineer_strong.txt,Cloud Engineer,strong,5,5,90,100,85,100,90,58,Shortlisted
+resume_274_qa_automation_engineer_average.txt,QA Automation Engineer,average,3,4,82,80,85,100,90,55,Shortlisted
+resume_275_cybersecurity_analyst_weak.txt,Cybersecurity Analyst,weak,1,2,55,40,85,100,30,44,Review
+resume_276_python_developer_weak.txt,Python Developer,weak,1,1,48,40,35,100,30,45,Not shortlisted
+resume_277_cybersecurity_analyst_average.txt,Cybersecurity Analyst,average,1,4,90,100,85,100,90,55,Shortlisted
+resume_278_python_developer_average.txt,Python Developer,average,0,3,70,80,85,35,90,46,Review
+resume_279_qa_automation_engineer_weak.txt,QA Automation Engineer,weak,0,2,44,40,85,35,30,34,Not shortlisted
+resume_280_frontend_developer_average.txt,Frontend Developer,average,1,3,72,60,85,100,90,48,Review
+resume_281_mlops_engineer_strong.txt,MLOps Engineer,strong,3,5,89,100,85,100,90,52,Shortlisted
+resume_282_nlp_engineer_career_switcher.txt,NLP Engineer,career_switcher,0,2,49,33,85,35,90,29,Not shortlisted
+resume_283_android_developer_strong.txt,Android Developer,strong,1,5,90,100,85,100,90,55,Shortlisted
+resume_284_full_stack_developer_strong.txt,Full Stack Developer,strong,5,7,88,100,85,75,90,72,Shortlisted
+resume_285_node_js_backend_developer_strong.txt,Node.js Backend Developer,strong,2,5,92,100,85,100,90,72,Shortlisted
+resume_286_python_developer_average.txt,Python Developer,average,3,4,91,100,85,100,90,66,Shortlisted
+resume_287_nlp_engineer_average.txt,NLP Engineer,average,4,5,90,100,85,100,90,58,Shortlisted
+resume_288_node_js_backend_developer_average.txt,Node.js Backend Developer,average,4,3,73,60,85,100,90,50,Review
+resume_289_cloud_engineer_strong.txt,Cloud Engineer,strong,6,5,87,100,85,75,90,65,Shortlisted
+resume_290_node_js_backend_developer_weak.txt,Node.js Backend Developer,weak,1,1,54,60,35,100,30,38,Review
+resume_291_business_analyst_weak.txt,Business Analyst,weak,1,2,48,40,35,100,30,45,Not shortlisted
+resume_292_frontend_developer_strong.txt,Frontend Developer,strong,5,5,88,100,85,75,90,67,Shortlisted
+resume_293_business_analyst_weak.txt,Business Analyst,weak,0,2,36,40,35,35,30,35,Not shortlisted
+resume_294_nlp_engineer_average.txt,NLP Engineer,average,2,5,82,83,85,100,90,47,Shortlisted
+resume_295_qa_automation_engineer_strong.txt,QA Automation Engineer,strong,1,5,90,100,85,100,90,60,Shortlisted
+resume_296_mlops_engineer_strong.txt,MLOps Engineer,strong,4,5,89,100,85,100,90,54,Shortlisted
+resume_297_python_developer_weak.txt,Python Developer,weak,0,1,36,40,35,35,30,36,Not shortlisted
+resume_298_devops_engineer_weak.txt,DevOps Engineer,weak,1,1,26,17,35,35,30,26,Not shortlisted
+resume_299_nlp_engineer_average.txt,NLP Engineer,average,3,4,75,67,85,100,90,46,Shortlisted
+resume_300_android_developer_average.txt,Android Developer,average,3,4,80,80,85,100,90,46,Shortlisted
+resume_301_bi_developer_average.txt,BI Developer,average,1,3,72,60,85,100,90,42,Review
+resume_302_data_analyst_average.txt,Data Analyst,average,1,5,83,83,85,100,90,54,Shortlisted
+resume_303_data_analyst_weak.txt,Data Analyst,weak,1,2,52,33,85,100,30,41,Review
+resume_304_android_developer_average.txt,Android Developer,average,3,3,71,60,85,100,90,37,Review
+resume_305_data_analyst_average.txt,Data Analyst,average,0,4,76,67,85,100,90,50,Shortlisted
+resume_306_data_analyst_average.txt,Data Analyst,average,0,4,76,67,85,100,90,52,Shortlisted
+resume_307_business_analyst_strong.txt,Business Analyst,strong,4,5,91,100,85,100,90,63,Shortlisted
+resume_308_android_developer_average.txt,Android Developer,average,1,3,70,60,85,100,90,33,Review
+resume_309_full_stack_developer_weak.txt,Full Stack Developer,weak,0,2,40,43,35,35,30,55,Not shortlisted
+resume_310_business_analyst_average.txt,Business Analyst,average,4,3,74,60,85,100,90,57,Review
+resume_311_frontend_developer_weak.txt,Frontend Developer,weak,0,1,44,40,85,35,30,36,Not shortlisted
+resume_312_mlops_engineer_average.txt,MLOps Engineer,average,2,4,80,80,85,100,90,46,Shortlisted
+resume_313_data_analyst_weak.txt,Data Analyst,weak,1,2,43,33,35,100,30,34,Not shortlisted
+resume_314_python_developer_average.txt,Python Developer,average,3,4,79,80,85,100,90,39,Shortlisted
+resume_315_full_stack_developer_weak.txt,Full Stack Developer,weak,1,2,55,43,85,100,30,38,Review
+resume_316_mlops_engineer_strong.txt,MLOps Engineer,strong,2,5,90,100,85,100,90,57,Shortlisted
+resume_317_frontend_developer_average.txt,Frontend Developer,average,3,4,82,80,85,100,90,58,Shortlisted
+resume_318_node_js_backend_developer_average.txt,Node.js Backend Developer,average,3,3,91,100,85,100,90,64,Shortlisted
+resume_319_cloud_engineer_weak.txt,Cloud Engineer,weak,1,2,37,40,35,35,30,38,Not shortlisted
+resume_320_cloud_engineer_weak.txt,Cloud Engineer,weak,0,1,35,20,85,35,30,28,Not shortlisted
+resume_321_business_analyst_average.txt,Business Analyst,average,1,4,82,80,85,100,90,55,Shortlisted
+resume_322_data_analyst_average.txt,Data Analyst,average,0,4,75,67,85,100,90,49,Shortlisted
+resume_323_devops_engineer_average.txt,DevOps Engineer,average,2,5,83,83,85,100,90,56,Shortlisted
+resume_324_data_analyst_weak.txt,Data Analyst,weak,1,2,51,33,85,100,30,34,Review
+resume_325_machine_learning_engineer_weak.txt,Machine Learning Engineer,weak,0,2,49,50,85,35,30,42,Not shortlisted
+resume_326_machine_learning_engineer_average.txt,Machine Learning Engineer,average,4,4,83,83,85,100,90,55,Shortlisted
+resume_327_bi_developer_average.txt,BI Developer,average,1,3,72,60,85,100,90,44,Review
+resume_328_mlops_engineer_average.txt,MLOps Engineer,average,3,3,80,80,85,100,90,48,Shortlisted
+resume_329_qa_automation_engineer_average.txt,QA Automation Engineer,average,1,3,73,60,85,100,90,50,Review
+resume_330_python_developer_weak.txt,Python Developer,weak,1,1,54,40,85,100,30,36,Review
+resume_331_full_stack_developer_average.txt,Full Stack Developer,average,0,5,68,71,85,35,90,55,Review
+resume_332_cybersecurity_analyst_weak.txt,Cybersecurity Analyst,weak,0,1,36,20,85,35,30,34,Not shortlisted
+resume_333_python_developer_career_switcher.txt,Python Developer,career_switcher,0,1,52,40,85,35,90,31,Review
+resume_334_mlops_engineer_weak.txt,MLOps Engineer,weak,1,1,35,20,85,35,30,27,Not shortlisted
+resume_335_android_developer_weak.txt,Android Developer,weak,1,1,53,40,85,100,30,29,Review
+resume_336_qa_automation_engineer_strong.txt,QA Automation Engineer,strong,1,5,90,100,85,100,90,55,Shortlisted
+resume_337_cybersecurity_analyst_average.txt,Cybersecurity Analyst,average,0,4,71,80,85,35,90,50,Review
+resume_338_cybersecurity_analyst_strong.txt,Cybersecurity Analyst,strong,2,5,89,100,85,100,90,54,Shortlisted
+resume_339_business_analyst_average.txt,Business Analyst,average,4,4,82,80,85,100,90,55,Shortlisted
+resume_340_mlops_engineer_weak.txt,MLOps Engineer,weak,0,2,45,40,85,35,30,43,Not shortlisted
+resume_341_nlp_engineer_weak.txt,NLP Engineer,weak,0,1,39,33,85,35,30,25,Not shortlisted
+resume_342_cybersecurity_analyst_strong.txt,Cybersecurity Analyst,strong,5,5,86,100,85,75,90,54,Shortlisted
+resume_343_python_developer_average.txt,Python Developer,average,1,4,83,80,85,100,90,62,Shortlisted
+resume_344_data_analyst_weak.txt,Data Analyst,weak,0,2,43,33,35,100,30,33,Not shortlisted
+resume_345_machine_learning_engineer_weak.txt,Machine Learning Engineer,weak,0,1,41,33,85,35,30,35,Not shortlisted
+resume_346_android_developer_strong.txt,Android Developer,strong,4,5,90,100,85,100,90,59,Shortlisted
+resume_347_cloud_engineer_average.txt,Cloud Engineer,average,2,4,81,80,85,100,90,49,Shortlisted
+resume_348_mlops_engineer_strong.txt,MLOps Engineer,strong,2,5,90,100,85,100,90,55,Shortlisted
+resume_349_full_stack_developer_average.txt,Full Stack Developer,average,1,4,72,57,85,100,90,54,Review
+resume_350_machine_learning_engineer_weak.txt,Machine Learning Engineer,weak,1,1,34,33,35,35,30,36,Not shortlisted
+resume_351_nlp_engineer_weak.txt,NLP Engineer,weak,1,2,41,50,35,35,30,43,Not shortlisted
+resume_352_nlp_engineer_strong.txt,NLP Engineer,strong,2,6,90,100,85,100,90,61,Shortlisted
+resume_353_node_js_backend_developer_average.txt,Node.js Backend Developer,average,1,4,90,100,85,100,90,59,Shortlisted
+resume_354_business_analyst_weak.txt,Business Analyst,weak,1,1,44,20,85,100,30,27,Not shortlisted
+resume_355_mlops_engineer_weak.txt,MLOps Engineer,weak,1,1,29,20,35,35,30,37,Not shortlisted
+resume_356_nlp_engineer_average.txt,NLP Engineer,average,5,5,82,83,85,100,90,53,Shortlisted
+resume_357_full_stack_developer_average.txt,Full Stack Developer,average,0,6,77,86,85,35,90,71,Shortlisted
+resume_358_qa_automation_engineer_average.txt,QA Automation Engineer,average,3,4,81,80,85,100,90,54,Shortlisted
+resume_359_mlops_engineer_weak.txt,MLOps Engineer,weak,0,1,28,20,35,35,30,36,Not shortlisted
+resume_360_cybersecurity_analyst_average.txt,Cybersecurity Analyst,average,1,4,81,80,85,100,90,50,Shortlisted
+resume_361_node_js_backend_developer_strong.txt,Node.js Backend Developer,strong,1,5,92,100,85,100,90,70,Shortlisted
+resume_362_frontend_developer_average.txt,Frontend Developer,average,0,3,61,60,85,35,90,38,Review
+resume_363_python_developer_average.txt,Python Developer,average,1,3,82,80,85,100,90,58,Shortlisted
+resume_364_data_analyst_strong.txt,Data Analyst,strong,4,6,86,100,85,75,90,56,Shortlisted
+resume_365_mlops_engineer_strong.txt,MLOps Engineer,strong,3,5,89,100,85,100,90,54,Shortlisted
+resume_366_cybersecurity_analyst_weak.txt,Cybersecurity Analyst,weak,1,1,46,20,85,100,30,36,Not shortlisted
+resume_367_machine_learning_engineer_strong.txt,Machine Learning Engineer,strong,4,6,90,100,85,100,90,61,Shortlisted
+resume_368_cybersecurity_analyst_average.txt,Cybersecurity Analyst,average,2,3,71,60,85,100,90,39,Review
+resume_369_full_stack_developer_strong.txt,Full Stack Developer,strong,2,7,93,100,85,100,90,78,Shortlisted
+resume_370_devops_engineer_weak.txt,DevOps Engineer,weak,0,1,33,17,85,35,30,25,Not shortlisted
+resume_371_bi_developer_average.txt,BI Developer,average,3,3,72,60,85,100,90,42,Review
+resume_372_data_analyst_average.txt,Data Analyst,average,0,4,74,67,85,100,90,42,Review
+resume_373_cloud_engineer_average.txt,Cloud Engineer,average,5,3,72,60,85,100,90,43,Review
+resume_374_machine_learning_engineer_strong.txt,Machine Learning Engineer,strong,4,6,90,100,85,100,90,59,Shortlisted
+resume_375_android_developer_average.txt,Android Developer,average,3,4,80,80,85,100,90,46,Shortlisted
+resume_376_nlp_engineer_average.txt,NLP Engineer,average,4,5,82,83,85,100,90,49,Shortlisted
+resume_377_cybersecurity_analyst_strong.txt,Cybersecurity Analyst,strong,2,5,89,100,85,100,90,54,Shortlisted
+resume_378_cloud_engineer_strong.txt,Cloud Engineer,strong,4,5,90,100,85,100,90,58,Shortlisted
+resume_379_qa_automation_engineer_weak.txt,QA Automation Engineer,weak,1,2,46,40,35,100,30,34,Not shortlisted
+resume_380_mlops_engineer_strong.txt,MLOps Engineer,strong,5,5,90,100,85,100,90,57,Shortlisted
+resume_381_machine_learning_engineer_average.txt,Machine Learning Engineer,average,2,5,83,83,85,100,90,55,Shortlisted
+resume_382_full_stack_developer_average.txt,Full Stack Developer,average,1,4,79,71,85,100,90,64,Shortlisted
+resume_383_python_developer_strong.txt,Python Developer,strong,3,5,89,100,85,100,90,53,Shortlisted
+resume_384_machine_learning_engineer_weak.txt,Machine Learning Engineer,weak,1,1,41,33,85,35,30,35,Not shortlisted
+resume_385_android_developer_strong.txt,Android Developer,strong,6,5,87,100,85,75,90,63,Shortlisted
+resume_386_devops_engineer_average.txt,DevOps Engineer,average,4,3,67,50,85,100,90,38,Review
+resume_387_node_js_backend_developer_strong.txt,Node.js Backend Developer,strong,3,5,91,100,85,100,90,62,Shortlisted
+resume_388_node_js_backend_developer_strong.txt,Node.js Backend Developer,strong,2,5,91,100,85,100,90,68,Shortlisted
+resume_389_nlp_engineer_strong.txt,NLP Engineer,strong,4,6,90,100,85,100,90,57,Shortlisted
+resume_390_machine_learning_engineer_average.txt,Machine Learning Engineer,average,4,4,75,67,85,100,90,48,Shortlisted
+resume_391_data_analyst_average.txt,Data Analyst,average,0,4,76,67,85,100,90,52,Shortlisted
+resume_392_cybersecurity_analyst_average.txt,Cybersecurity Analyst,average,0,4,72,80,85,35,90,54,Review
+resume_393_android_developer_weak.txt,Android Developer,weak,0,1,43,40,85,35,30,29,Not shortlisted
+resume_394_android_developer_average.txt,Android Developer,average,4,3,81,80,85,100,90,54,Shortlisted
+resume_395_cloud_engineer_weak.txt,Cloud Engineer,weak,0,2,44,40,85,35,30,36,Not shortlisted
+resume_396_frontend_developer_average.txt,Frontend Developer,average,0,3,61,60,85,35,90,39,Review
+resume_397_cybersecurity_analyst_weak.txt,Cybersecurity Analyst,weak,1,2,55,40,85,100,30,44,Review
+resume_398_frontend_developer_average.txt,Frontend Developer,average,2,4,80,80,85,100,90,48,Shortlisted
+resume_399_machine_learning_engineer_strong.txt,Machine Learning Engineer,strong,3,6,91,100,85,100,90,66,Shortlisted
+resume_400_android_developer_weak.txt,Android Developer,weak,0,1,45,60,35,35,30,39,Not shortlisted
+resume_401_bi_developer_strong.txt,BI Developer,strong,1,5,90,100,85,100,90,59,Shortlisted
+resume_402_business_analyst_average.txt,Business Analyst,average,0,3,63,60,85,35,90,49,Review
+resume_403_machine_learning_engineer_average.txt,Machine Learning Engineer,average,1,5,73,83,85,35,90,57,Review
+resume_404_data_analyst_strong.txt,Data Analyst,strong,4,6,87,100,85,75,90,64,Shortlisted
+resume_405_business_analyst_average.txt,Business Analyst,average,4,3,71,60,85,100,90,38,Review
+resume_406_business_analyst_average.txt,Business Analyst,average,0,3,63,60,85,35,90,49,Review
+resume_407_bi_developer_average.txt,BI Developer,average,2,4,82,80,85,100,90,60,Shortlisted
+resume_408_bi_developer_strong.txt,BI Developer,strong,1,5,90,100,85,100,90,61,Shortlisted
+resume_409_nlp_engineer_average.txt,NLP Engineer,average,1,3,66,67,85,35,90,52,Review
+resume_410_data_analyst_strong.txt,Data Analyst,strong,2,6,90,100,85,100,90,61,Shortlisted
+resume_411_python_developer_average.txt,Python Developer,average,2,4,90,100,85,100,90,56,Shortlisted
+resume_412_frontend_developer_weak.txt,Frontend Developer,weak,1,1,44,20,85,100,30,27,Not shortlisted
+resume_413_node_js_backend_developer_average.txt,Node.js Backend Developer,average,3,3,81,80,85,100,90,52,Shortlisted
+resume_414_android_developer_strong.txt,Android Developer,strong,6,5,87,100,85,75,90,62,Shortlisted
+resume_415_cloud_engineer_average.txt,Cloud Engineer,average,3,4,81,80,85,100,90,52,Shortlisted
+resume_416_python_developer_strong.txt,Python Developer,strong,2,5,91,100,85,100,90,65,Shortlisted
+resume_417_mlops_engineer_weak.txt,MLOps Engineer,weak,1,2,44,40,85,35,30,36,Not shortlisted
+resume_418_machine_learning_engineer_average.txt,Machine Learning Engineer,average,3,4,83,83,85,100,90,59,Shortlisted
+resume_419_cybersecurity_analyst_weak.txt,Cybersecurity Analyst,weak,0,1,36,20,85,35,30,36,Not shortlisted
+resume_420_machine_learning_engineer_average.txt,Machine Learning Engineer,average,2,4,75,67,85,100,90,47,Shortlisted
+resume_421_node_js_backend_developer_strong.txt,Node.js Backend Developer,strong,6,5,88,100,85,75,90,70,Shortlisted
+resume_422_full_stack_developer_strong.txt,Full Stack Developer,strong,2,7,94,100,85,100,90,84,Shortlisted
+resume_423_frontend_developer_strong.txt,Frontend Developer,strong,4,5,86,100,85,75,90,59,Shortlisted
+resume_424_qa_automation_engineer_strong.txt,QA Automation Engineer,strong,2,5,89,100,85,100,90,51,Shortlisted
+resume_425_cybersecurity_analyst_weak.txt,Cybersecurity Analyst,weak,0,2,38,40,35,35,30,44,Not shortlisted
+resume_426_mlops_engineer_average.txt,MLOps Engineer,average,1,4,70,80,85,35,90,46,Review
+resume_427_mlops_engineer_average.txt,MLOps Engineer,average,3,4,81,80,85,100,90,50,Shortlisted
+resume_428_android_developer_weak.txt,Android Developer,weak,1,1,45,40,35,100,30,30,Not shortlisted
+resume_429_python_developer_strong.txt,Python Developer,strong,4,5,86,100,85,75,90,54,Shortlisted
+resume_430_devops_engineer_strong.txt,DevOps Engineer,strong,2,6,90,100,85,100,90,57,Shortlisted
+resume_431_machine_learning_engineer_weak.txt,Machine Learning Engineer,weak,1,1,34,33,35,35,30,36,Not shortlisted
+resume_432_machine_learning_engineer_weak.txt,Machine Learning Engineer,weak,1,2,42,50,35,35,30,44,Not shortlisted
+resume_433_devops_engineer_weak.txt,DevOps Engineer,weak,0,2,33,33,35,35,30,33,Not shortlisted
+resume_434_bi_developer_weak.txt,BI Developer,weak,1,1,36,20,35,100,30,19,Not shortlisted
+resume_435_bi_developer_average.txt,BI Developer,average,4,3,72,60,85,100,90,44,Review
+resume_436_android_developer_weak.txt,Android Developer,weak,0,2,53,60,85,35,30,46,Review
+resume_437_python_developer_strong.txt,Python Developer,strong,2,5,91,100,85,100,90,68,Shortlisted
+resume_438_qa_automation_engineer_average.txt,QA Automation Engineer,average,1,3,72,60,85,100,90,47,Review
+resume_439_full_stack_developer_weak.txt,Full Stack Developer,weak,0,3,46,43,85,35,30,44,Not shortlisted
+resume_440_data_analyst_average.txt,Data Analyst,average,2,5,82,83,85,100,90,51,Shortlisted
+resume_441_machine_learning_engineer_average.txt,Machine Learning Engineer,average,4,5,83,83,85,100,90,57,Shortlisted
+resume_442_data_analyst_strong.txt,Data Analyst,strong,2,6,90,100,85,100,90,57,Shortlisted
+resume_443_python_developer_strong.txt,Python Developer,strong,1,5,92,100,85,100,90,70,Shortlisted
+resume_444_python_developer_weak.txt,Python Developer,weak,0,2,44,40,85,35,30,35,Not shortlisted
+resume_445_devops_engineer_average.txt,DevOps Engineer,average,1,4,72,83,85,35,90,51,Review
+resume_446_frontend_developer_average.txt,Frontend Developer,average,2,4,81,80,85,100,90,49,Shortlisted
+resume_447_bi_developer_average.txt,BI Developer,average,1,4,82,80,85,100,90,60,Shortlisted
+resume_448_business_analyst_weak.txt,Business Analyst,weak,1,1,54,40,85,100,30,35,Review
+resume_449_full_stack_developer_average.txt,Full Stack Developer,average,3,5,86,86,85,100,90,69,Shortlisted
+resume_450_full_stack_developer_weak.txt,Full Stack Developer,weak,1,3,56,43,85,100,30,47,Review
+resume_451_devops_engineer_strong.txt,DevOps Engineer,strong,6,6,86,100,85,75,90,57,Shortlisted
+resume_452_mlops_engineer_average.txt,MLOps Engineer,average,1,3,62,60,85,35,90,42,Review
+resume_453_frontend_developer_weak.txt,Frontend Developer,weak,0,2,36,40,35,35,30,35,Not shortlisted
+resume_454_frontend_developer_weak.txt,Frontend Developer,weak,0,2,44,40,85,35,30,35,Not shortlisted
+resume_455_nlp_engineer_weak.txt,NLP Engineer,weak,0,2,41,50,35,35,30,41,Not shortlisted
+resume_456_data_analyst_strong.txt,Data Analyst,strong,2,6,90,100,85,100,90,60,Shortlisted
+resume_457_cybersecurity_analyst_average.txt,Cybersecurity Analyst,average,2,4,81,80,85,100,90,50,Shortlisted
+resume_458_cybersecurity_analyst_average.txt,Cybersecurity Analyst,average,4,4,81,80,85,100,90,49,Shortlisted
+resume_459_data_analyst_weak.txt,Data Analyst,weak,1,2,43,33,35,100,30,34,Not shortlisted
+resume_460_bi_developer_strong.txt,BI Developer,strong,6,5,86,100,85,75,90,58,Shortlisted
+resume_461_data_analyst_average.txt,Data Analyst,average,0,4,75,67,85,100,90,45,Shortlisted
+resume_462_full_stack_developer_average.txt,Full Stack Developer,average,2,5,79,71,85,100,90,63,Shortlisted
+resume_463_nlp_engineer_strong.txt,NLP Engineer,strong,6,6,87,100,85,75,90,61,Shortlisted
+resume_464_devops_engineer_weak.txt,DevOps Engineer,weak,0,2,41,33,85,35,30,33,Not shortlisted
+resume_465_devops_engineer_average.txt,DevOps Engineer,average,4,5,83,83,85,100,90,54,Shortlisted
+resume_466_mlops_engineer_average.txt,MLOps Engineer,average,5,4,80,80,85,100,90,47,Shortlisted
+resume_467_nlp_engineer_strong.txt,NLP Engineer,strong,2,6,90,100,85,100,90,59,Shortlisted
+resume_468_android_developer_strong.txt,Android Developer,strong,2,5,91,100,85,100,90,64,Shortlisted
+resume_469_python_developer_weak.txt,Python Developer,weak,1,1,43,20,85,100,30,18,Not shortlisted
+resume_470_machine_learning_engineer_average.txt,Machine Learning Engineer,average,4,4,83,83,85,100,90,55,Shortlisted
+resume_471_frontend_developer_strong.txt,Frontend Developer,strong,2,5,90,100,85,100,90,57,Shortlisted
+resume_472_android_developer_average.txt,Android Developer,average,0,3,71,80,85,35,90,48,Review
+resume_473_devops_engineer_strong.txt,DevOps Engineer,strong,2,6,90,100,85,100,90,61,Shortlisted
+resume_474_cloud_engineer_strong.txt,Cloud Engineer,strong,3,5,90,100,85,100,90,59,Shortlisted
+resume_475_node_js_backend_developer_strong.txt,Node.js Backend Developer,strong,5,5,87,100,85,75,90,65,Shortlisted
+resume_476_cybersecurity_analyst_weak.txt,Cybersecurity Analyst,weak,0,1,36,20,85,35,30,36,Not shortlisted
+resume_477_devops_engineer_average.txt,DevOps Engineer,average,2,4,74,67,85,100,90,42,Review
+resume_478_nlp_engineer_weak.txt,NLP Engineer,weak,0,2,48,50,85,35,30,34,Not shortlisted
+resume_479_machine_learning_engineer_strong.txt,Machine Learning Engineer,strong,3,6,91,100,85,100,90,67,Shortlisted
+resume_480_business_analyst_strong.txt,Business Analyst,strong,1,5,91,100,85,100,90,62,Shortlisted
+resume_481_frontend_developer_strong.txt,Frontend Developer,strong,3,5,91,100,85,100,90,66,Shortlisted
+resume_482_cloud_engineer_average.txt,Cloud Engineer,average,2,4,81,80,85,100,90,51,Shortlisted
+resume_483_nlp_engineer_average.txt,NLP Engineer,average,2,4,83,83,85,100,90,57,Shortlisted
+resume_484_mlops_engineer_weak.txt,MLOps Engineer,weak,0,2,44,40,85,35,30,35,Not shortlisted
+resume_485_machine_learning_engineer_weak.txt,Machine Learning Engineer,weak,0,1,26,17,35,35,30,27,Not shortlisted
+resume_486_data_analyst_average.txt,Data Analyst,average,2,4,75,67,85,100,90,46,Shortlisted
+resume_487_python_developer_career_switcher.txt,Python Developer,career_switcher,0,1,52,40,85,35,90,33,Review
+resume_488_python_developer_weak.txt,Python Developer,weak,1,1,52,40,85,100,30,28,Review
+resume_489_devops_engineer_average.txt,DevOps Engineer,average,5,4,74,67,85,100,90,43,Review
+resume_490_cloud_engineer_average.txt,Cloud Engineer,average,2,3,71,60,85,100,90,41,Review
+resume_491_qa_automation_engineer_weak.txt,QA Automation Engineer,weak,1,1,37,20,35,100,30,26,Not shortlisted
+resume_492_nlp_engineer_weak.txt,NLP Engineer,weak,0,1,24,17,35,35,30,17,Not shortlisted
+resume_493_frontend_developer_strong.txt,Frontend Developer,strong,2,5,89,100,85,100,90,54,Shortlisted
+resume_494_bi_developer_average.txt,BI Developer,average,0,3,62,60,85,35,90,40,Review
+resume_495_business_analyst_strong.txt,Business Analyst,strong,6,5,88,100,85,75,90,72,Shortlisted
+resume_496_data_analyst_weak.txt,Data Analyst,weak,1,2,43,33,35,100,30,34,Not shortlisted
+resume_497_full_stack_developer_average.txt,Full Stack Developer,average,2,4,79,71,85,100,90,60,Shortlisted
+resume_498_node_js_backend_developer_weak.txt,Node.js Backend Developer,weak,1,1,45,40,35,100,30,28,Not shortlisted
+resume_499_business_analyst_career_switcher.txt,Business Analyst,career_switcher,0,1,52,40,85,35,90,33,Review
+resume_500_qa_automation_engineer_average.txt,QA Automation Engineer,average,3,4,81,80,85,100,90,54,Shortlisted

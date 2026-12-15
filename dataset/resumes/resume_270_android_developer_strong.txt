@@ -1,0 +1,27 @@
+Name: Rakesh Agarwal
+Email: rakesh.agarwal270@example.com
+Phone: +91 8997564931
+Location: Chandigarh
+
+PROFESSIONAL SUMMARY
+Android Developer with 2 years of experience in Kotlin and related tools.
+
+SKILLS
+Kotlin, Java, Android, REST API, Git, Retrofit, Jetpack Compose, MVVM
+
+EXPERIENCE
+Android Developer, Aurora Infotech (2 years)
+- Built features using Java. Cut processing time by 24%.
+- Designed features using Git. Cut processing time by 37%.
+- Developed features using Android. Served 28+ users.
+
+PROJECTS
+- Designed an end-to-end prototype using Git and presented it to the team.
+- Created an end-to-end mobile app using Java and presented it to the team.
+- Implemented an end-to-end data pipeline using REST API and presented it to the team.
+
+EDUCATION
+M.Tech in Computer Science, Greenfield University, 2025
+
+CERTIFICATIONS
+Certified Kubernetes Administrator (CKA)

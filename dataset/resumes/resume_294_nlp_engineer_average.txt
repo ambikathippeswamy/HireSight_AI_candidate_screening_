@@ -1,0 +1,22 @@
+Name: Amrita Raman
+Email: amrita.raman294@example.com
+Phone: +91 7818595098
+Location: Indore
+
+PROFESSIONAL SUMMARY
+NLP Engineer with 2 years of experience in Python and related tools.
+
+SKILLS
+Python, NLP, Docker, Pandas, PyTorch, SQL
+
+EXPERIENCE
+NLP Engineer, Nimbus Labs (2 years)
+- Designed features using PyTorch. Improved performance by 26%.
+- Built features using Docker. Reduced manual work by 52%.
+
+PROJECTS
+- Designed a prototype with Docker and documented the results.
+- Implemented an end-to-end automation tool using NLP and presented it to the team.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Sample University, 2018

@@ -1,0 +1,21 @@
+Name: Tanvi Patel
+Email: tanvi.patel468@example.com
+Phone: +91 9403925421
+Location: Mumbai
+
+PROFESSIONAL SUMMARY
+Android Developer with 2 years of experience in Kotlin and related tools.
+
+SKILLS
+Kotlin, Java, Android, REST API, Git, Jetpack Compose, Retrofit, Firebase
+
+EXPERIENCE
+Android Developer, Aurora Infotech (2 years)
+- Created features using Git. Improved performance by 35%.
+- Created features using Git. Improved performance by 16%.
+
+PROJECTS
+- Created a Android based mobile app used by 177+ people.
+
+EDUCATION
+Bachelor of Engineering in Electronics and Communication, Hilltop College of Science, 2022

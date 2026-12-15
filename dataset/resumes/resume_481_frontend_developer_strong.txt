@@ -1,0 +1,26 @@
+Name: Kavya Verma
+Email: kavya.verma481@example.com
+Phone: +91 9306872046
+Location: Pune
+
+PROFESSIONAL SUMMARY
+Frontend Developer with 3 years of experience in JavaScript and related tools.
+
+SKILLS
+JavaScript, React, HTML, CSS, TypeScript, Jest, Redux, Git
+
+EXPERIENCE
+Frontend Developer, Nimbus Labs (3 years)
+- Created features using TypeScript. Improved performance by 37%.
+- Designed features using HTML. Reduced manual work by 27%.
+- Implemented features using CSS. Cut processing time by 41%.
+
+PROJECTS
+- Developed a internal tool with React and documented the results.
+- Created a React based dashboard used by 86+ people.
+
+EDUCATION
+B.Tech in Information Technology, Greenfield University, 2020
+
+CERTIFICATIONS
+freeCodeCamp Responsive Web Design

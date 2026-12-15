@@ -1,0 +1,25 @@
+Name: Aishwarya Kulkarni
+Email: aishwarya.kulkarni257@example.com
+Phone: +91 7476271824
+Location: Hyderabad
+
+PROFESSIONAL SUMMARY
+MLOps Engineer with 3 years of experience in Docker and related tools.
+
+SKILLS
+Docker, MLflow, Python, Git, Airflow
+
+EXPERIENCE
+MLOps Engineer, Orbit Cloud (3 years)
+- Implemented features using Python. Improved performance by 15%.
+- Implemented features using Python. Cut processing time by 17%.
+- Developed features using MLflow. Improved performance by 51%.
+
+PROJECTS
+- Built an end-to-end prototype using Python and presented it to the team.
+
+EDUCATION
+B.E. in Computer Science, Lakeview College of Engineering, 2025
+
+CERTIFICATIONS
+AWS Certified Cloud Practitioner

@@ -1,0 +1,23 @@
+Name: Sanjay Prasad
+Email: sanjay.prasad192@example.com
+Phone: +91 9036935264
+Location: Chennai
+
+PROFESSIONAL SUMMARY
+Business Analyst with 2 years of experience in SQL and related tools.
+
+SKILLS
+SQL, Excel, Requirements Gathering, Power BI, Agile, Jira
+
+EXPERIENCE
+Business Analyst, Quantix Digital (2 years)
+- Implemented features using Power BI. Served 10+ users.
+- Built features using Requirements Gathering. Reduced manual work by 44%.
+- Designed features using Power BI. Improved performance by 42%.
+
+PROJECTS
+- Created an end-to-end web application using Requirements Gathering and presented it to the team.
+- Developed an end-to-end dashboard using SQL and presented it to the team.
+
+EDUCATION
+Bachelor of Commerce, Hilltop College of Science, 2017

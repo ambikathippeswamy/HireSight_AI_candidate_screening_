@@ -1,0 +1,24 @@
+Name: Bhavana Srinivas
+Email: bhavana.srinivas48@example.com
+Phone: +91 7822312105
+Location: Noida
+
+PROFESSIONAL SUMMARY
+BI Developer with 3 years of experience in DAX and related tools.
+
+SKILLS
+DAX, Data Modeling, Power BI, Azure, SSIS, Python
+
+EXPERIENCE
+BI Developer, Quantix Digital (3 years)
+- Implemented features using Power BI. Cut processing time by 19%.
+- Created features using DAX. Cut processing time by 23%.
+
+PROJECTS
+- Built a DAX based report used by 497+ people.
+
+EDUCATION
+B.E. in Computer Science, Northstar University, 2019
+
+CERTIFICATIONS
+AWS Certified Cloud Practitioner

@@ -1,0 +1,23 @@
+Name: Yash Dutta
+Email: yash.dutta286@example.com
+Phone: +91 8875589394
+Location: Kolkata
+
+PROFESSIONAL SUMMARY
+Python Developer with 3 years of experience in Git and related tools.
+
+SKILLS
+Git, Flask, SQL, REST API, Pytest
+
+EXPERIENCE
+Python Developer, Nimbus Labs (3 years)
+- Designed features using SQL. Improved performance by 39%.
+- Created features using REST API. Improved performance by 46%.
+- Implemented features using SQL. Served 26+ users.
+
+PROJECTS
+- Designed an end-to-end data pipeline using Flask and presented it to the team.
+- Designed an end-to-end web application using REST API and presented it to the team.
+
+EDUCATION
+Bachelor of Engineering in Electronics and Communication, Sample University, 2019

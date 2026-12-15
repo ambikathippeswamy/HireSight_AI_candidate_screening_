@@ -1,0 +1,24 @@
+Name: Pranav Mishra
+Email: pranav.mishra4@example.com
+Phone: +91 8179452532
+Location: Kochi
+
+PROFESSIONAL SUMMARY
+NLP Engineer with 2 years of experience in Python and related tools.
+
+SKILLS
+Python, NLP, PyTorch, Deep Learning, Pandas, Docker, NLTK, SQL, spaCy
+
+EXPERIENCE
+NLP Engineer, Cobalt Networks (2 years)
+- Built features using PyTorch. Reduced manual work by 24%.
+- Created features using Docker. Cut processing time by 16%.
+- Built features using Deep Learning. Served 43+ users.
+
+PROJECTS
+- Designed a mobile app with PyTorch and documented the results.
+- Designed a Python based data pipeline used by 204+ people.
+- Implemented a Pandas based data pipeline used by 218+ people.
+
+EDUCATION
+Master of Computer Applications (MCA), Riverside College, 2017

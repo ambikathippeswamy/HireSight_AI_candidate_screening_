@@ -1,0 +1,22 @@
+Name: Karthik Kaur
+Email: karthik.kaur61@example.com
+Phone: +91 7090419028
+Location: Chandigarh
+
+PROFESSIONAL SUMMARY
+Cybersecurity Analyst with 4 years of experience in Networking and related tools.
+
+SKILLS
+Networking, Linux, Security, SIEM, Python, Wireshark, Nmap, AWS
+
+EXPERIENCE
+Cybersecurity Analyst, Helix Data (4 years)
+- Designed features using Python. Automated 11+ weekly tasks.
+- Implemented features using Networking. Automated 19+ weekly tasks.
+
+PROJECTS
+- Implemented a dashboard with SIEM and documented the results.
+- Built a mobile app with Python and documented the results.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Riverside College, 2019

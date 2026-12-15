@@ -1,0 +1,22 @@
+Name: Rahul Kaur
+Email: rahul.kaur398@example.com
+Phone: +91 7519627849
+Location: Noida
+
+PROFESSIONAL SUMMARY
+Frontend Developer with 2 years of experience in HTML and related tools.
+
+SKILLS
+HTML, JavaScript, CSS, React, Git, Jest, Figma
+
+EXPERIENCE
+Frontend Developer, Vertex Analytics (2 years)
+- Created features using React. Automated 23+ weekly tasks.
+- Developed features using React. Reduced manual work by 39%.
+
+PROJECTS
+- Designed a mobile app with JavaScript and documented the results.
+- Implemented an end-to-end report using JavaScript and presented it to the team.
+
+EDUCATION
+B.Tech in Information Technology, Lakeview College of Engineering, 2019

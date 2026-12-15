@@ -1,0 +1,21 @@
+Name: Dinesh Srinivas
+Email: dinesh.srinivas187@example.com
+Phone: +91 7590230944
+Location: Gurugram
+
+PROFESSIONAL SUMMARY
+Cloud Engineer with 1 years of experience in AWS and related tools.
+
+SKILLS
+AWS, Linux, Docker, Terraform, Networking, Bash
+
+EXPERIENCE
+Cloud Engineer, Brightwave Systems (1 years)
+- Designed features using Docker. Served 53+ users.
+- Developed features using Linux. Automated 32+ weekly tasks.
+
+PROJECTS
+- Designed a report with Linux and documented the results.
+
+EDUCATION
+Bachelor of Engineering in Electronics and Communication, Bright Valley Institute of Technology, 2018

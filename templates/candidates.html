@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+{% from "_macros.html" import avatar, badge, score_cell, skill_chips %}
+{% block title %}{{ job['title'] }} | HireSight{% endblock %}
+{% block content %}
+<div class="crumbs"><a href="{{ url_for('dashboard') }}">Overview</a> / {{ job['title'] }}</div>
+<div class="page-head">
+  <div><h1>{{ job['title'] }}</h1><p class="sub">{{ candidates|length }} candidate{{ '' if candidates|length == 1 else 's' }} screened &middot; {{ job['experience'] or 'Any experience' }} &middot; <b>{{ job['vacancies'] }}</b> vacanc{{ 'y' if job['vacancies'] == 1 else 'ies' }}</p>
+    {% set ns = namespace(n=0) %}{% for c in candidates %}{% if c['status'] == 'Shortlisted' %}{% set ns.n = ns.n + 1 %}{% endif %}{% endfor %}
+    <p class="muted" style="margin-top:4px">{{ ns.n }} shortlisted for {{ job['vacancies'] }} vacanc{{ 'y' if job['vacancies'] == 1 else 'ies' }}</p>
+    <form method="post" action="{{ url_for('update_vacancies', job_id=job['id']) }}" style="display:flex;gap:8px;align-items:center;margin-top:10px">
+      <label for="vac" class="lbl" style="margin:0">Vacancies</label>
+      <input id="vac" name="vacancies" type="number" min="1" max="9999" value="{{ job['vacancies'] }}" style="width:90px">
+      <button class="btn ghost" type="submit">Update</button>
+    </form>
+    <div style="margin-top:10px">{{ skill_chips(job['skills'], 10) }}</div></div>
+  <div class="actions"><a class="btn ghost" href="{{ url_for('dashboard') }}">Back</a><a class="btn" href="{{ url_for('upload_resumes', job_id=job['id']) }}">Upload resumes</a></div>
+</div>
+<div class="card">
+  <div class="actions" style="justify-content:space-between">
+    <div class="pills" id="pills">
+      <button type="button" class="pill on" data-s="">All ({{ candidates|length }})</button>
+      <button type="button" class="pill" data-s="Shortlisted">Shortlisted ({{ candidates|selectattr('status', 'equalto', 'Shortlisted')|list|length }})</button>
+      <button type="button" class="pill" data-s="Review">Review ({{ candidates|selectattr('status', 'equalto', 'Review')|list|length }})</button>
+      <button type="button" class="pill" data-s="Not shortlisted">Not shortlisted ({{ candidates|selectattr('status', 'equalto', 'Not shortlisted')|list|length }})</button>
+    </div>
+    <div style="min-width:240px"><input id="find" placeholder="Search this list" autocomplete="off"></div>
+  </div>
+</div>
+<div class="card flush">
+  {% if candidates %}
+  <div class="table-wrap"><table id="tbl">
+    <thead><tr><th>Candidate</th><th>Match</th><th>Status</th><th>Matched skills</th><th>Missing skills</th><th></th></tr></thead>
+    <tbody>
+    {% for c in candidates %}
+      <tr data-status="{{ c['status'] }}">
+        <td><div class="who">{{ avatar(c) }}<div><a class="who-name" href="{{ url_for('candidate_detail', candidate_id=c['id']) }}">{{ c['name'] }}</a><span class="who-sub">{{ c['email'] or 'No email found' }}</span></div></div></td>
+        <td>{{ score_cell(c['score']) }}</td>
+        <td>{{ badge(c['status']) }}</td>
+        <td>{{ skill_chips(c['matched_skills'], 3) }}</td>
+        <td>{% set miss = (c['missing_skills'] or '').split(',') | map('trim') | select | list %}{% for s in miss[:2] %}<span class="chip miss">{{ s }}</span>{% endfor %}{% if miss|length > 2 %}<span class="chip more">+{{ miss|length - 2 }}</span>{% endif %}</td>
+        <td><a class="row-link" href="{{ url_for('candidate_detail', candidate_id=c['id']) }}">View &rarr;</a></td>
+      </tr>
+    {% endfor %}
+    </tbody></table></div>
+  <div class="pager"><span id="shown"></span></div>
+  {% else %}
+  <div class="empty"><h2>No candidates yet</h2><p class="muted">Upload resumes to screen candidates for this job.</p><a class="btn" href="{{ url_for('upload_resumes', job_id=job['id']) }}">Upload resumes</a></div>
+  {% endif %}
+</div>
+{% endblock %}
+{% block scripts %}
+<script>
+(function(){
+  var rows=[].slice.call(document.querySelectorAll("#tbl tbody tr")),status="",find=document.getElementById("find"),shown=document.getElementById("shown");
+  if(!rows.length)return;
+  function run(){var q=(find.value||"").toLowerCase().trim(),n=0;
+    rows.forEach(function(r){var ok=(!status||r.getAttribute("data-status")===status)&&(!q||r.textContent.toLowerCase().indexOf(q)>-1);r.style.display=ok?"":"none";if(ok)n++});
+    shown.textContent="Showing "+n+" of "+rows.length}
+  document.getElementById("pills").addEventListener("click",function(e){var b=e.target.closest(".pill");if(!b)return;
+    [].forEach.call(document.querySelectorAll("#pills .pill"),function(x){x.classList.remove("on")});b.classList.add("on");status=b.getAttribute("data-s");run()});
+  find.addEventListener("input",run);run();
+})();
+</script>
+{% endblock %}

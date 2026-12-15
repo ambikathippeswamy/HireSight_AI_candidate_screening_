@@ -1,0 +1,25 @@
+Name: Aarav Mehta
+Email: aarav.mehta6@example.com
+Phone: +91 9267429409
+Location: Kochi
+
+PROFESSIONAL SUMMARY
+Full Stack Developer with 3 years of experience in JavaScript and related tools.
+
+SKILLS
+JavaScript, React, Node.js, MongoDB, HTML, CSS, Git, TypeScript, Redux
+
+EXPERIENCE
+Full Stack Developer, Zenith Solutions (3 years)
+- Developed features using Git. Served 56+ users.
+- Created features using React. Reduced manual work by 11%.
+- Created features using CSS. Reduced manual work by 28%.
+
+PROJECTS
+- Created a JavaScript based internal tool used by 44+ people.
+
+EDUCATION
+Master of Computer Applications (MCA), Bright Valley Institute of Technology, 2012
+
+CERTIFICATIONS
+Certified Kubernetes Administrator (CKA)

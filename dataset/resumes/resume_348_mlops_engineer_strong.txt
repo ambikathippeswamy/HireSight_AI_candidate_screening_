@@ -1,0 +1,24 @@
+Name: Neha Prasad
+Email: neha.prasad348@example.com
+Phone: +91 8993055379
+Location: Noida
+
+PROFESSIONAL SUMMARY
+MLOps Engineer with 2 years of experience in Python and related tools.
+
+SKILLS
+Python, Docker, Kubernetes, MLflow, AWS, Linux, Airflow
+
+EXPERIENCE
+MLOps Engineer, Helix Data (2 years)
+- Built features using MLflow. Reduced manual work by 15%.
+- Built features using Kubernetes. Cut processing time by 29%.
+
+PROJECTS
+- Implemented an end-to-end automation tool using Docker and presented it to the team.
+
+EDUCATION
+Bachelor of Engineering in Electronics and Communication, Bright Valley Institute of Technology, 2013
+
+CERTIFICATIONS
+AWS Certified Cloud Practitioner

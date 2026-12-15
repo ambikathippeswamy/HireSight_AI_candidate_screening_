@@ -1,0 +1,23 @@
+Name: Mohan Dutta
+Email: mohan.dutta364@example.com
+Phone: +91 8951018138
+Location: Ahmedabad
+
+PROFESSIONAL SUMMARY
+Data Analyst with 4 years of experience in Python and related tools.
+
+SKILLS
+Python, SQL, Excel, Power BI, Data Analysis, Pandas, Tableau, Matplotlib, Google Sheets
+
+EXPERIENCE
+Data Analyst, Zenith Solutions (4 years)
+- Designed features using Data Analysis. Automated 21+ weekly tasks.
+- Created features using Excel. Improved performance by 19%.
+- Implemented features using SQL. Cut processing time by 53%.
+
+PROJECTS
+- Implemented a Power BI based internal tool used by 335+ people.
+- Designed a report with SQL and documented the results.
+
+EDUCATION
+B.E. in Computer Science, Lakeview College of Engineering, 2021

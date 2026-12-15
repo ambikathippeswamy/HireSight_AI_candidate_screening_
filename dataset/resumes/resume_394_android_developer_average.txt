@@ -1,0 +1,22 @@
+Name: Vikram Naidu
+Email: vikram.naidu394@example.com
+Phone: +91 9834547233
+Location: Pune
+
+PROFESSIONAL SUMMARY
+Android Developer with 4 years of experience in Kotlin and related tools.
+
+SKILLS
+Kotlin, Java, REST API, MVVM, Jetpack Compose
+
+EXPERIENCE
+Android Developer, Pinnacle Technologies (4 years)
+- Built features using Kotlin. Served 58+ users.
+- Designed features using Java. Reduced manual work by 11%.
+
+PROJECTS
+- Implemented a internal tool with Kotlin and documented the results.
+- Developed a internal tool with Java and documented the results.
+
+EDUCATION
+M.Tech in Computer Science, Hilltop College of Science, 2022

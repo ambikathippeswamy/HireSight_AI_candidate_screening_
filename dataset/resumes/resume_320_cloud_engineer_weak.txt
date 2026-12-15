@@ -1,0 +1,20 @@
+Name: Pallavi Bhat
+Email: pallavi.bhat320@example.com
+Phone: +91 8931572191
+Location: Mysuru
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Cloud Engineer opportunity. Keen to learn.
+
+SKILLS
+Docker, C, HTML
+
+INTERNSHIP
+Short training programme at a local centre.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+B.E. in Computer Science, Sample University, 2022

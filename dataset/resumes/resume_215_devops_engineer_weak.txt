@@ -1,0 +1,20 @@
+Name: Swati Patel
+Email: swati.patel215@example.com
+Phone: +91 8132391830
+Location: Mumbai
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level DevOps Engineer opportunity. Keen to learn.
+
+SKILLS
+Linux, Teamwork
+
+INTERNSHIP
+Short training programme at a local centre.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Diploma in Computer Applications, City Training Centre, 2022

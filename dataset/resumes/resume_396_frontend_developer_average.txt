@@ -1,0 +1,25 @@
+Name: Shruti Acharya
+Email: shruti.acharya396@example.com
+Phone: +91 9479894557
+Location: Pune
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Frontend Developer opportunity. Keen to learn.
+
+SKILLS
+TypeScript, CSS, JavaScript, Figma, Jest
+
+INTERNSHIP
+Intern, Nimbus Labs (6 months)
+- Designed features using JavaScript. Cut processing time by 60%.
+- Built features using JavaScript. Improved performance by 34%.
+
+PROJECTS
+- Implemented an end-to-end internal tool using JavaScript and presented it to the team.
+- Developed a internal tool with CSS and documented the results.
+
+EDUCATION
+M.Tech in Computer Science, Greenfield University, 2025
+
+CERTIFICATIONS
+Microsoft PL-300

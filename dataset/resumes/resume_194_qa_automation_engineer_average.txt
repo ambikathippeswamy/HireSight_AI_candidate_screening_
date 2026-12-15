@@ -1,0 +1,23 @@
+Name: Kiran Acharya
+Email: kiran.acharya194@example.com
+Phone: +91 8830893776
+Location: Pune
+
+PROFESSIONAL SUMMARY
+QA Automation Engineer with 3 years of experience in Python and related tools.
+
+SKILLS
+Python, Git, Testing, Selenium, Agile, Postman
+
+EXPERIENCE
+QA Automation Engineer, Helix Data (3 years)
+- Built features using Selenium. Automated 38+ weekly tasks.
+- Developed features using Git. Cut processing time by 37%.
+- Created features using Python. Automated 26+ weekly tasks.
+
+PROJECTS
+- Implemented a report with Git and documented the results.
+- Built an end-to-end internal tool using Python and presented it to the team.
+
+EDUCATION
+B.Sc in Computer Science, Sample University, 2024

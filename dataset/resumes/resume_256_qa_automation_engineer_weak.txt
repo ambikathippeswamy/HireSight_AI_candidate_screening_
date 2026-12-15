@@ -1,0 +1,20 @@
+Name: Isha Jain
+Email: isha.jain256@example.com
+Phone: +91 7346229873
+Location: Jaipur
+
+PROFESSIONAL SUMMARY
+QA Automation Engineer with 1 years of experience in Python and related tools.
+
+SKILLS
+Python, HTML, C
+
+INTERNSHIP
+Short training programme at a local centre.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Diploma in Computer Applications, Sample Polytechnic, 2021

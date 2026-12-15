@@ -1,0 +1,22 @@
+Name: Priya Pillai
+Email: priya.pillai67@example.com
+Phone: +91 9289624654
+Location: Pune
+
+PROFESSIONAL SUMMARY
+DevOps Engineer with 5 years of experience in Terraform and related tools.
+
+SKILLS
+Terraform, AWS, Git, Kubernetes, Linux, Prometheus, Jenkins, Bash
+
+EXPERIENCE
+DevOps Engineer, Orbit Cloud (5 years)
+- Designed features using Terraform. Improved performance by 37%.
+- Designed features using Git. Served 29+ users.
+
+PROJECTS
+- Developed an end-to-end report using Git and presented it to the team.
+- Implemented a Linux based data pipeline used by 268+ people.
+
+EDUCATION
+B.Tech in Information Technology, Lakeview College of Engineering, 2023

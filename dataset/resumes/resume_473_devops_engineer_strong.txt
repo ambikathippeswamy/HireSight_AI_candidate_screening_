@@ -1,0 +1,21 @@
+Name: Amrita Menon
+Email: amrita.menon473@example.com
+Phone: +91 9347631100
+Location: Chandigarh
+
+PROFESSIONAL SUMMARY
+DevOps Engineer with 2 years of experience in Docker and related tools.
+
+SKILLS
+Docker, Kubernetes, Linux, Git, AWS, Terraform, Prometheus, Bash, Ansible
+
+EXPERIENCE
+DevOps Engineer, Nimbus Labs (2 years)
+- Designed features using AWS. Cut processing time by 47%.
+- Developed features using Terraform. Automated 53+ weekly tasks.
+
+PROJECTS
+- Built a automation tool with Terraform and documented the results.
+
+EDUCATION
+B.E. in Computer Science, Northstar University, 2012

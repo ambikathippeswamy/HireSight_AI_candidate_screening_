@@ -1,0 +1,20 @@
+Name: Kavya Shenoy
+Email: kavya.shenoy431@example.com
+Phone: +91 8802993654
+Location: Mysuru
+
+PROFESSIONAL SUMMARY
+Machine Learning Engineer with 1 years of experience in NumPy and related tools.
+
+SKILLS
+NumPy, MS Office
+
+INTERNSHIP
+Two-week workshop on computer basics.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Diploma in Computer Applications, City Training Centre, 2024

@@ -1,0 +1,24 @@
+Name: Vidya Jain
+Email: vidya.jain216@example.com
+Phone: +91 7206720817
+Location: Ahmedabad
+
+PROFESSIONAL SUMMARY
+Python Developer with 4 years of experience in Python and related tools.
+
+SKILLS
+Python, Flask, SQL, Git, REST API, Linux, Django, MySQL, Pytest
+
+EXPERIENCE
+Python Developer, Quantix Digital (4 years)
+- Created features using Python. Cut processing time by 12%.
+- Built features using SQL. Cut processing time by 19%.
+
+PROJECTS
+- Designed a SQL based automation tool used by 181+ people.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Hilltop College of Science, 2023
+
+CERTIFICATIONS
+Certified Kubernetes Administrator (CKA)

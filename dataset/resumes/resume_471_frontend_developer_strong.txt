@@ -1,0 +1,25 @@
+Name: Rohit Pandey
+Email: rohit.pandey471@example.com
+Phone: +91 9268549144
+Location: Mysuru
+
+PROFESSIONAL SUMMARY
+Frontend Developer with 2 years of experience in JavaScript and related tools.
+
+SKILLS
+JavaScript, React, HTML, CSS, TypeScript, Git, Redux
+
+EXPERIENCE
+Frontend Developer, Nimbus Labs (2 years)
+- Developed features using CSS. Served 36+ users.
+- Developed features using CSS. Served 15+ users.
+- Implemented features using CSS. Automated 54+ weekly tasks.
+
+PROJECTS
+- Designed a prototype with HTML and documented the results.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Greenfield University, 2024
+
+CERTIFICATIONS
+Certified Kubernetes Administrator (CKA)

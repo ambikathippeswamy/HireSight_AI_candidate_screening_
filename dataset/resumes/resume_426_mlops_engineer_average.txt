@@ -1,0 +1,26 @@
+Name: Kavya Dutta
+Email: kavya.dutta426@example.com
+Phone: +91 7653170853
+Location: Chennai
+
+PROFESSIONAL SUMMARY
+MLOps Engineer with 1 years of experience in Python and related tools.
+
+SKILLS
+Python, AWS, Kubernetes, MLflow, Airflow
+
+EXPERIENCE
+MLOps Engineer, Brightwave Systems (1 years)
+- Developed features using Kubernetes. Served 39+ users.
+- Built features using Kubernetes. Reduced manual work by 56%.
+- Implemented features using AWS. Cut processing time by 49%.
+
+PROJECTS
+- Designed a prototype with AWS and documented the results.
+- Built a Python based internal tool used by 133+ people.
+
+EDUCATION
+B.Tech in Information Technology, Hilltop College of Science, 2023
+
+CERTIFICATIONS
+AWS Certified Cloud Practitioner

@@ -1,0 +1,20 @@
+Name: Gaurav Mehta
+Email: gaurav.mehta64@example.com
+Phone: +91 9193599382
+Location: Pune
+
+PROFESSIONAL SUMMARY
+Frontend Developer with 1 years of experience in JavaScript and related tools.
+
+SKILLS
+JavaScript, React, Java, Communication
+
+INTERNSHIP
+Two-week workshop on computer basics.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+B.Sc in Computer Science, Northstar University, 2025

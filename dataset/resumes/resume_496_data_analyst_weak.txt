@@ -1,0 +1,20 @@
+Name: Arjun Kamath
+Email: arjun.kamath496@example.com
+Phone: +91 7844216304
+Location: Delhi
+
+PROFESSIONAL SUMMARY
+Data Analyst with 1 years of experience in Pandas and related tools.
+
+SKILLS
+Pandas, SQL, HTML, MS Office
+
+INTERNSHIP
+Two-week workshop on computer basics.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Diploma in Computer Applications, Sample Polytechnic, 2024

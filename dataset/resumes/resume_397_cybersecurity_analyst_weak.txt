@@ -1,0 +1,20 @@
+Name: Manoj Desai
+Email: manoj.desai397@example.com
+Phone: +91 8541661437
+Location: Jaipur
+
+PROFESSIONAL SUMMARY
+Cybersecurity Analyst with 1 years of experience in Security and related tools.
+
+SKILLS
+Security, Python, MS Office
+
+INTERNSHIP
+Short training programme at a local centre.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Master of Computer Applications (MCA), Northstar University, 2014

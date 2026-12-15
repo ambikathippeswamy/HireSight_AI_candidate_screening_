@@ -1,0 +1,25 @@
+Name: Nikhil Shenoy
+Email: nikhil.shenoy244@example.com
+Phone: +91 8163256210
+Location: Noida
+
+PROFESSIONAL SUMMARY
+Android Developer with 2 years of experience in Java and related tools.
+
+SKILLS
+Java, Kotlin, Git, Android, Jetpack Compose
+
+EXPERIENCE
+Android Developer, Orbit Cloud (2 years)
+- Designed features using Git. Cut processing time by 51%.
+- Implemented features using Android. Automated 14+ weekly tasks.
+- Built features using Java. Automated 38+ weekly tasks.
+
+PROJECTS
+- Built a Java based data pipeline used by 153+ people.
+
+EDUCATION
+Master of Computer Applications (MCA), Bright Valley Institute of Technology, 2015
+
+CERTIFICATIONS
+Microsoft PL-300

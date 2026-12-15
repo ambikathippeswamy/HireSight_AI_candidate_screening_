@@ -1,0 +1,23 @@
+Name: Madhuri Shetty
+Email: madhuri.shetty180@example.com
+Phone: +91 7073686927
+Location: Chennai
+
+PROFESSIONAL SUMMARY
+Machine Learning Engineer with 3 years of experience in Python and related tools.
+
+SKILLS
+Python, Machine Learning, TensorFlow, Deep Learning, Docker, SQL
+
+EXPERIENCE
+Machine Learning Engineer, Pinnacle Technologies (3 years)
+- Implemented features using Deep Learning. Served 30+ users.
+- Created features using Machine Learning. Improved performance by 55%.
+- Developed features using Machine Learning. Cut processing time by 27%.
+
+PROJECTS
+- Designed an end-to-end internal tool using Python and presented it to the team.
+- Built an end-to-end data pipeline using TensorFlow and presented it to the team.
+
+EDUCATION
+Master of Computer Applications (MCA), Greenfield University, 2025

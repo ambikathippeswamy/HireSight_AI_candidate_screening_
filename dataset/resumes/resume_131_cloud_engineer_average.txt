@@ -1,0 +1,23 @@
+Name: Swati Gupta
+Email: swati.gupta131@example.com
+Phone: +91 9173892897
+Location: Hyderabad
+
+PROFESSIONAL SUMMARY
+Cloud Engineer with 4 years of experience in Linux and related tools.
+
+SKILLS
+Linux, Python, AWS, Networking, Git, Bash
+
+EXPERIENCE
+Cloud Engineer, Brightwave Systems (4 years)
+- Developed features using Linux. Cut processing time by 56%.
+- Created features using Linux. Automated 29+ weekly tasks.
+- Created features using Linux. Reduced manual work by 60%.
+
+PROJECTS
+- Designed a Linux based mobile app used by 457+ people.
+- Built an end-to-end report using Linux and presented it to the team.
+
+EDUCATION
+B.Tech in Information Technology, Lakeview College of Engineering, 2022

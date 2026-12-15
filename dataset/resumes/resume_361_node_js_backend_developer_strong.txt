@@ -1,0 +1,23 @@
+Name: Kiran Shenoy
+Email: kiran.shenoy361@example.com
+Phone: +91 7901256119
+Location: Hyderabad
+
+PROFESSIONAL SUMMARY
+Node.js Backend Developer with 1 years of experience in Node.js and related tools.
+
+SKILLS
+Node.js, Express, MongoDB, REST API, JavaScript, Redis, TypeScript, Docker, SQL
+
+EXPERIENCE
+Node.js Backend Developer, Pinnacle Technologies (1 years)
+- Created features using Node.js. Reduced manual work by 30%.
+- Built features using MongoDB. Automated 40+ weekly tasks.
+- Created features using JavaScript. Improved performance by 18%.
+
+PROJECTS
+- Designed a mobile app with JavaScript and documented the results.
+- Built a JavaScript based dashboard used by 463+ people.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Riverside College, 2019

@@ -1,0 +1,20 @@
+Name: Arjun Mehta
+Email: arjun.mehta303@example.com
+Phone: +91 8590236652
+Location: Indore
+
+PROFESSIONAL SUMMARY
+Data Analyst with 1 years of experience in Excel and related tools.
+
+SKILLS
+Excel, Data Analysis, Java, Teamwork
+
+INTERNSHIP
+Short training programme at a local centre.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Bachelor of Business Administration, Northstar University, 2017

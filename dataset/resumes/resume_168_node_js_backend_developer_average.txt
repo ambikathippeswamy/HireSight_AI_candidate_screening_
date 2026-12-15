@@ -1,0 +1,22 @@
+Name: Lokesh Pillai
+Email: lokesh.pillai168@example.com
+Phone: +91 9416394506
+Location: Kolkata
+
+PROFESSIONAL SUMMARY
+Node.js Backend Developer with 1 years of experience in REST API and related tools.
+
+SKILLS
+REST API, Express, Node.js, SQL, Docker, TypeScript
+
+EXPERIENCE
+Node.js Backend Developer, Helix Data (1 years)
+- Built features using Express. Cut processing time by 13%.
+- Developed features using Express. Cut processing time by 39%.
+- Built features using Express. Reduced manual work by 38%.
+
+PROJECTS
+- Designed a Express based internal tool used by 20+ people.
+
+EDUCATION
+B.E. in Computer Science, Northstar University, 2013

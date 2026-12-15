@@ -1,0 +1,23 @@
+Name: Ritu Chopra
+Email: ritu.chopra205@example.com
+Phone: +91 8481875021
+Location: Chandigarh
+
+PROFESSIONAL SUMMARY
+Cloud Engineer with 2 years of experience in Python and related tools.
+
+SKILLS
+Python, Terraform, Linux, Networking, Ansible, Kubernetes
+
+EXPERIENCE
+Cloud Engineer, Pinnacle Technologies (2 years)
+- Built features using Python. Cut processing time by 55%.
+- Created features using Linux. Automated 11+ weekly tasks.
+- Created features using Python. Cut processing time by 19%.
+
+PROJECTS
+- Developed a dashboard with Python and documented the results.
+- Implemented a Linux based dashboard used by 380+ people.
+
+EDUCATION
+Bachelor of Engineering in Electronics and Communication, Greenfield University, 2020

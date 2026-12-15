@@ -1,0 +1,23 @@
+Name: Nandini Gowda
+Email: nandini.gowda342@example.com
+Phone: +91 9651353637
+Location: Chandigarh
+
+PROFESSIONAL SUMMARY
+Cybersecurity Analyst with 5 years of experience in Networking and related tools.
+
+SKILLS
+Networking, Linux, Security, SIEM, Python, Splunk, Wireshark, Bash
+
+EXPERIENCE
+Cybersecurity Analyst, Pinnacle Technologies (5 years)
+- Implemented features using Python. Automated 40+ weekly tasks.
+- Built features using SIEM. Cut processing time by 21%.
+
+PROJECTS
+- Built an end-to-end automation tool using Security and presented it to the team.
+- Designed an end-to-end internal tool using SIEM and presented it to the team.
+- Developed a Networking based internal tool used by 471+ people.
+
+EDUCATION
+Master of Computer Applications (MCA), Lakeview College of Engineering, 2025

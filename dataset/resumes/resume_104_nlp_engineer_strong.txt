@@ -1,0 +1,24 @@
+Name: Yash Srinivas
+Email: yash.srinivas104@example.com
+Phone: +91 9422830260
+Location: Jaipur
+
+PROFESSIONAL SUMMARY
+NLP Engineer with 3 years of experience in Python and related tools.
+
+SKILLS
+Python, NLP, PyTorch, Deep Learning, Pandas, Docker, spaCy, Git, Scikit-learn, SQL
+
+EXPERIENCE
+NLP Engineer, Pinnacle Technologies (3 years)
+- Built features using Deep Learning. Reduced manual work by 17%.
+- Designed features using PyTorch. Reduced manual work by 32%.
+- Built features using PyTorch. Served 16+ users.
+
+PROJECTS
+- Created an end-to-end mobile app using PyTorch and presented it to the team.
+- Designed an end-to-end automation tool using PyTorch and presented it to the team.
+- Developed an end-to-end prototype using Python and presented it to the team.
+
+EDUCATION
+B.E. in Computer Science, Bright Valley Institute of Technology, 2019

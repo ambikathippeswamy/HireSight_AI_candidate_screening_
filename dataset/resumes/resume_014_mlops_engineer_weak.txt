@@ -1,0 +1,20 @@
+Name: Mohan Sharma
+Email: mohan.sharma14@example.com
+Phone: +91 9805751315
+Location: Mysuru
+
+PROFESSIONAL SUMMARY
+MLOps Engineer with 1 years of experience in Docker and related tools.
+
+SKILLS
+Docker, Communication, Teamwork
+
+INTERNSHIP
+Two-week workshop on computer basics.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Diploma in Computer Applications, Sample Polytechnic, 2024

@@ -1,0 +1,21 @@
+Name: Aditya Prasad
+Email: aditya.prasad191@example.com
+Phone: +91 9252446967
+Location: Pune
+
+PROFESSIONAL SUMMARY
+Full Stack Developer with 5 years of experience in JavaScript and related tools.
+
+SKILLS
+JavaScript, React, Node.js, MongoDB, HTML, CSS, Git, Redux, SQL, Docker, Express
+
+EXPERIENCE
+Full Stack Developer, Aurora Infotech (5 years)
+- Built features using Git. Automated 56+ weekly tasks.
+- Designed features using React. Reduced manual work by 48%.
+
+PROJECTS
+- Designed a report with CSS and documented the results.
+
+EDUCATION
+B.Sc in Computer Science, Northstar University, 2018

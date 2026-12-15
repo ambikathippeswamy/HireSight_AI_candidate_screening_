@@ -1,0 +1,22 @@
+Name: Rahul Tiwari
+Email: rahul.tiwari52@example.com
+Phone: +91 9661629649
+Location: Coimbatore
+
+PROFESSIONAL SUMMARY
+Node.js Backend Developer with 4 years of experience in Node.js and related tools.
+
+SKILLS
+Node.js, Express, MongoDB, REST API, JavaScript, SQL, Redis, TypeScript
+
+EXPERIENCE
+Node.js Backend Developer, Skyline Apps (4 years)
+- Implemented features using REST API. Served 23+ users.
+- Developed features using REST API. Automated 37+ weekly tasks.
+- Built features using REST API. Automated 18+ weekly tasks.
+
+PROJECTS
+- Designed a web application with Express and documented the results.
+
+EDUCATION
+B.Tech in Information Technology, Northstar University, 2018

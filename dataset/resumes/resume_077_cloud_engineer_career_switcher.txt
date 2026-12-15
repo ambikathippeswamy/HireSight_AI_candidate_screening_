@@ -1,0 +1,22 @@
+Name: Manoj Saxena
+Email: manoj.saxena77@example.com
+Phone: +91 7897414801
+Location: Noida
+
+PROFESSIONAL SUMMARY
+Professional moving into Cloud Engineer roles after a career in operations. Learning Linux.
+
+SKILLS
+Linux, Communication, Excel, Project management
+
+INTERNSHIP
+Intern, Lumina Software (6 months)
+- Implemented features using Linux. Automated 47+ weekly tasks.
+- Designed features using Linux. Automated 49+ weekly tasks.
+
+PROJECTS
+- Built a Linux based automation tool used by 366+ people.
+- Developed a Linux based prototype used by 376+ people.
+
+EDUCATION
+B.Sc in Computer Science, Hilltop College of Science, 2016

@@ -1,0 +1,24 @@
+Name: Aishwarya Verma
+Email: aishwarya.verma360@example.com
+Phone: +91 8904474437
+Location: Kochi
+
+PROFESSIONAL SUMMARY
+Cybersecurity Analyst with 1 years of experience in Networking and related tools.
+
+SKILLS
+Networking, Security, Linux, SIEM, Wireshark
+
+EXPERIENCE
+Cybersecurity Analyst, Quantix Digital (1 years)
+- Developed features using Security. Cut processing time by 30%.
+- Built features using SIEM. Cut processing time by 12%.
+
+PROJECTS
+- Created a SIEM based mobile app used by 299+ people.
+
+EDUCATION
+B.Sc in Computer Science, Riverside College, 2016
+
+CERTIFICATIONS
+Microsoft PL-300

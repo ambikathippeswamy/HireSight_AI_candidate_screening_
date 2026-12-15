@@ -1,0 +1,22 @@
+Name: Mohan Gupta
+Email: mohan.gupta22@example.com
+Phone: +91 8764091958
+Location: Ahmedabad
+
+PROFESSIONAL SUMMARY
+Professional moving into Data Analyst roles after a career in operations. Learning SQL.
+
+SKILLS
+SQL, Pandas, Communication, Excel, Project management
+
+INTERNSHIP
+Intern, Nimbus Labs (6 months)
+- Designed features using SQL. Served 29+ users.
+- Built features using SQL. Reduced manual work by 10%.
+- Designed features using Pandas. Served 50+ users.
+
+PROJECTS
+- Implemented a dashboard with Pandas and documented the results.
+
+EDUCATION
+B.E. in Computer Science, Riverside College, 2024

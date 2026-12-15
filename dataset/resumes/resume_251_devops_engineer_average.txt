@@ -1,0 +1,22 @@
+Name: Riya Jain
+Email: riya.jain251@example.com
+Phone: +91 8999455181
+Location: Bengaluru
+
+PROFESSIONAL SUMMARY
+DevOps Engineer with 4 years of experience in Docker and related tools.
+
+SKILLS
+Docker, Git, Kubernetes, Linux, Bash, Prometheus, Grafana
+
+EXPERIENCE
+DevOps Engineer, Cobalt Networks (4 years)
+- Built features using Linux. Improved performance by 57%.
+- Developed features using Kubernetes. Improved performance by 60%.
+- Developed features using Linux. Automated 21+ weekly tasks.
+
+PROJECTS
+- Built an end-to-end data pipeline using Kubernetes and presented it to the team.
+
+EDUCATION
+Bachelor of Engineering in Electronics and Communication, Hilltop College of Science, 2015

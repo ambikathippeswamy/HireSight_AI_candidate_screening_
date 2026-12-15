@@ -1,0 +1,26 @@
+Name: Divya Pereira
+Email: divya.pereira156@example.com
+Phone: +91 8798456759
+Location: Chennai
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Full Stack Developer opportunity. Keen to learn.
+
+SKILLS
+HTML, React, CSS, MongoDB, Docker, Express
+
+INTERNSHIP
+Intern, Helix Data (6 months)
+- Developed features using HTML. Automated 15+ weekly tasks.
+- Developed features using CSS. Cut processing time by 46%.
+- Created features using HTML. Automated 52+ weekly tasks.
+
+PROJECTS
+- Developed a automation tool with MongoDB and documented the results.
+- Designed a data pipeline with MongoDB and documented the results.
+
+EDUCATION
+Bachelor of Engineering in Electronics and Communication, Greenfield University, 2017
+
+CERTIFICATIONS
+freeCodeCamp Responsive Web Design

@@ -1,0 +1,25 @@
+Name: Ritu Acharya
+Email: ritu.acharya34@example.com
+Phone: +91 9904279999
+Location: Mumbai
+
+PROFESSIONAL SUMMARY
+Android Developer with 3 years of experience in Kotlin and related tools.
+
+SKILLS
+Kotlin, Java, Android, REST API, Git, Jetpack Compose, SQLite
+
+EXPERIENCE
+Android Developer, Helix Data (3 years)
+- Built features using Android. Automated 46+ weekly tasks.
+- Built features using Android. Automated 44+ weekly tasks.
+- Built features using REST API. Reduced manual work by 45%.
+
+PROJECTS
+- Designed a dashboard with Java and documented the results.
+
+EDUCATION
+Master of Computer Applications (MCA), Greenfield University, 2016
+
+CERTIFICATIONS
+Python for Everybody (Coursera)

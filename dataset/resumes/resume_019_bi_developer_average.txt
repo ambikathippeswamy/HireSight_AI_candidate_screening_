@@ -1,0 +1,22 @@
+Name: Naveen Das
+Email: naveen.das19@example.com
+Phone: +91 7096295000
+Location: Mumbai
+
+PROFESSIONAL SUMMARY
+BI Developer with 4 years of experience in Power BI and related tools.
+
+SKILLS
+Power BI, DAX, SQL, Data Modeling, Azure, Python, SSIS
+
+EXPERIENCE
+BI Developer, Skyline Apps (4 years)
+- Built features using DAX. Served 30+ users.
+- Implemented features using Data Modeling. Improved performance by 30%.
+
+PROJECTS
+- Implemented a SQL based automation tool used by 185+ people.
+- Developed a DAX based dashboard used by 78+ people.
+
+EDUCATION
+Bachelor of Business Administration, Lakeview College of Engineering, 2024

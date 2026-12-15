@@ -1,0 +1,23 @@
+Name: Jyoti Banerjee
+Email: jyoti.banerjee262@example.com
+Phone: +91 8633175947
+Location: Kolkata
+
+PROFESSIONAL SUMMARY
+QA Automation Engineer with 1 years of experience in Python and related tools.
+
+SKILLS
+Python, SQL, Testing, Git, Postman, Docker
+
+EXPERIENCE
+QA Automation Engineer, Lumina Software (1 years)
+- Created features using Testing. Reduced manual work by 32%.
+- Implemented features using Testing. Automated 50+ weekly tasks.
+- Built features using Testing. Cut processing time by 40%.
+
+PROJECTS
+- Created a prototype with Python and documented the results.
+- Created a automation tool with SQL and documented the results.
+
+EDUCATION
+Bachelor of Engineering in Electronics and Communication, Northstar University, 2016

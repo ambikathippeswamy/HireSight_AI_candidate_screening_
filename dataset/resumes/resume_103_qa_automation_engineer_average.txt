@@ -1,0 +1,25 @@
+Name: Varun Pillai
+Email: varun.pillai103@example.com
+Phone: +91 9171255022
+Location: Bengaluru
+
+PROFESSIONAL SUMMARY
+QA Automation Engineer with 1 years of experience in Git and related tools.
+
+SKILLS
+Git, Testing, Selenium, Java, Agile
+
+EXPERIENCE
+QA Automation Engineer, Orbit Cloud (1 years)
+- Developed features using Selenium. Reduced manual work by 32%.
+- Created features using Git. Automated 21+ weekly tasks.
+
+PROJECTS
+- Created a Selenium based dashboard used by 355+ people.
+- Implemented a prototype with Git and documented the results.
+
+EDUCATION
+M.Tech in Computer Science, Hilltop College of Science, 2023
+
+CERTIFICATIONS
+CompTIA Security+

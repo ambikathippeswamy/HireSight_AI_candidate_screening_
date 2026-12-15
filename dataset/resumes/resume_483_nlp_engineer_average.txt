@@ -1,0 +1,22 @@
+Name: Pooja Yadav
+Email: pooja.yadav483@example.com
+Phone: +91 7815426450
+Location: Mumbai
+
+PROFESSIONAL SUMMARY
+NLP Engineer with 2 years of experience in Docker and related tools.
+
+SKILLS
+Docker, PyTorch, Python, Deep Learning, SQL, Transformers
+
+EXPERIENCE
+NLP Engineer, Orbit Cloud (2 years)
+- Created features using Docker. Improved performance by 44%.
+- Created features using Docker. Automated 39+ weekly tasks.
+
+PROJECTS
+- Implemented a report with Python and documented the results.
+- Implemented a mobile app with Deep Learning and documented the results.
+
+EDUCATION
+M.Tech in Computer Science, Sample University, 2022

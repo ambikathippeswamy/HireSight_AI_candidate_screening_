@@ -1,0 +1,25 @@
+Name: Vidya Gupta
+Email: vidya.gupta278@example.com
+Phone: +91 8757518007
+Location: Kolkata
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Python Developer opportunity. Keen to learn.
+
+SKILLS
+SQL, REST API, Git, Docker, Django
+
+INTERNSHIP
+Intern, Lumina Software (6 months)
+- Created features using Git. Improved performance by 40%.
+- Created features using SQL. Reduced manual work by 14%.
+- Developed features using REST API. Automated 14+ weekly tasks.
+
+PROJECTS
+- Created a prototype with SQL and documented the results.
+
+EDUCATION
+B.Tech in Information Technology, Sample University, 2024
+
+CERTIFICATIONS
+AWS Certified Cloud Practitioner

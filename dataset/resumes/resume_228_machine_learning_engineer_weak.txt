@@ -1,0 +1,20 @@
+Name: Vivek Fernandes
+Email: vivek.fernandes228@example.com
+Phone: +91 9523630866
+Location: Bengaluru
+
+PROFESSIONAL SUMMARY
+Machine Learning Engineer with 1 years of experience in TensorFlow and related tools.
+
+SKILLS
+TensorFlow, Python, Teamwork
+
+INTERNSHIP
+Short training programme at a local centre.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Master of Computer Applications (MCA), Hilltop College of Science, 2012

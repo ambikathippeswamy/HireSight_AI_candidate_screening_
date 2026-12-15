@@ -1,0 +1,20 @@
+Name: Sindhu Pillai
+Email: sindhu.pillai237@example.com
+Phone: +91 7642575662
+Location: Kochi
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level DevOps Engineer opportunity. Keen to learn.
+
+SKILLS
+Linux, Communication
+
+INTERNSHIP
+Two-week workshop on computer basics.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Diploma in Computer Applications, City Training Centre, 2024

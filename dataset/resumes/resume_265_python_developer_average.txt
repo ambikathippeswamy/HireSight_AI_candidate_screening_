@@ -1,0 +1,22 @@
+Name: Manoj Iyer
+Email: manoj.iyer265@example.com
+Phone: +91 7034089987
+Location: Kolkata
+
+PROFESSIONAL SUMMARY
+Python Developer with 3 years of experience in REST API and related tools.
+
+SKILLS
+REST API, Git, Python, Flask, MySQL, Docker, Linux
+
+EXPERIENCE
+Python Developer, Helix Data (3 years)
+- Implemented features using Flask. Reduced manual work by 10%.
+- Implemented features using Git. Reduced manual work by 31%.
+- Built features using Git. Automated 56+ weekly tasks.
+
+PROJECTS
+- Created a REST API based data pipeline used by 426+ people.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Hilltop College of Science, 2015

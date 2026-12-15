@@ -1,0 +1,25 @@
+Name: Vidya Rangan
+Email: vidya.rangan27@example.com
+Phone: +91 7075775300
+Location: Noida
+
+PROFESSIONAL SUMMARY
+Frontend Developer with 1 years of experience in TypeScript and related tools.
+
+SKILLS
+TypeScript, JavaScript, React, HTML, Redux, Tailwind CSS, Figma
+
+EXPERIENCE
+Frontend Developer, Vertex Analytics (1 years)
+- Implemented features using HTML. Served 41+ users.
+- Created features using JavaScript. Served 27+ users.
+
+PROJECTS
+- Designed a prototype with HTML and documented the results.
+- Implemented a React based web application used by 33+ people.
+
+EDUCATION
+B.Sc in Computer Science, Hilltop College of Science, 2021
+
+CERTIFICATIONS
+AWS Certified Cloud Practitioner

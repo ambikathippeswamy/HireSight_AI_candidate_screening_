@@ -1,0 +1,21 @@
+Name: Chaitra Tiwari
+Email: chaitra.tiwari264@example.com
+Phone: +91 8330445670
+Location: Pune
+
+PROFESSIONAL SUMMARY
+MLOps Engineer with 5 years of experience in Kubernetes and related tools.
+
+SKILLS
+Kubernetes, MLflow, Python, AWS, Prometheus
+
+EXPERIENCE
+MLOps Engineer, Nimbus Labs (5 years)
+- Developed features using Kubernetes. Improved performance by 29%.
+- Created features using AWS. Automated 53+ weekly tasks.
+
+PROJECTS
+- Developed a MLflow based automation tool used by 92+ people.
+
+EDUCATION
+B.Tech in Information Technology, Riverside College, 2025

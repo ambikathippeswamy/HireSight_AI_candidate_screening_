@@ -1,0 +1,21 @@
+Name: Swati Sharma
+Email: swati.sharma418@example.com
+Phone: +91 9877514615
+Location: Mysuru
+
+PROFESSIONAL SUMMARY
+Machine Learning Engineer with 3 years of experience in Scikit-learn and related tools.
+
+SKILLS
+Scikit-learn, Python, Deep Learning, NumPy, Docker, SQL
+
+EXPERIENCE
+Machine Learning Engineer, Vertex Analytics (3 years)
+- Designed features using NumPy. Reduced manual work by 40%.
+- Implemented features using Deep Learning. Reduced manual work by 60%.
+
+PROJECTS
+- Developed an end-to-end mobile app using Python and presented it to the team.
+
+EDUCATION
+B.Tech in Information Technology, Sample University, 2013

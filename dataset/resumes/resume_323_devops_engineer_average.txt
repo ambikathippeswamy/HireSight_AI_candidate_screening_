@@ -1,0 +1,21 @@
+Name: Varun Srinivas
+Email: varun.srinivas323@example.com
+Phone: +91 7205358305
+Location: Delhi
+
+PROFESSIONAL SUMMARY
+DevOps Engineer with 2 years of experience in Kubernetes and related tools.
+
+SKILLS
+Kubernetes, Git, Docker, AWS, Linux, Ansible
+
+EXPERIENCE
+DevOps Engineer, Vertex Analytics (2 years)
+- Developed features using Linux. Reduced manual work by 54%.
+- Designed features using Git. Cut processing time by 22%.
+
+PROJECTS
+- Designed a data pipeline with Linux and documented the results.
+
+EDUCATION
+B.E. in Computer Science, Greenfield University, 2016

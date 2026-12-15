@@ -1,0 +1,22 @@
+Name: Riya Pereira
+Email: riya.pereira118@example.com
+Phone: +91 7396448010
+Location: Kolkata
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Android Developer opportunity. Keen to learn.
+
+SKILLS
+Java, Kotlin, Git, SQLite, Retrofit
+
+INTERNSHIP
+Intern, Vertex Analytics (6 months)
+- Built features using Java. Served 21+ users.
+- Designed features using Kotlin. Reduced manual work by 43%.
+- Built features using Kotlin. Cut processing time by 38%.
+
+PROJECTS
+- Built a mobile app with Kotlin and documented the results.
+
+EDUCATION
+B.Tech in Information Technology, Northstar University, 2023

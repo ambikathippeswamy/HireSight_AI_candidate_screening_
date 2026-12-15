@@ -1,0 +1,20 @@
+Name: Madhuri Kumar
+Email: madhuri.kumar111@example.com
+Phone: +91 8493689961
+Location: Bengaluru
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level BI Developer opportunity. Keen to learn.
+
+SKILLS
+Power BI, DAX, MS Office
+
+INTERNSHIP
+Short training programme at a local centre.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Diploma in Computer Applications, City Training Centre, 2023

@@ -1,0 +1,22 @@
+Name: Priya Verma
+Email: priya.verma460@example.com
+Phone: +91 7712654972
+Location: Delhi
+
+PROFESSIONAL SUMMARY
+BI Developer with 6 years of experience in Power BI and related tools.
+
+SKILLS
+Power BI, SQL, DAX, Data Modeling, Excel, Azure, SSIS
+
+EXPERIENCE
+BI Developer, Aurora Infotech (6 years)
+- Implemented features using Data Modeling. Automated 48+ weekly tasks.
+- Created features using DAX. Cut processing time by 17%.
+- Built features using Power BI. Improved performance by 21%.
+
+PROJECTS
+- Implemented a mobile app with Power BI and documented the results.
+
+EDUCATION
+B.Tech in Information Technology, Bright Valley Institute of Technology, 2020

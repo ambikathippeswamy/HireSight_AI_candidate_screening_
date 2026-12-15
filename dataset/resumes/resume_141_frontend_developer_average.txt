@@ -1,0 +1,22 @@
+Name: Tanvi Ghosh
+Email: tanvi.ghosh141@example.com
+Phone: +91 9034057182
+Location: Indore
+
+PROFESSIONAL SUMMARY
+Frontend Developer with 3 years of experience in CSS and related tools.
+
+SKILLS
+CSS, React, JavaScript, TypeScript, Redux, Tailwind CSS
+
+EXPERIENCE
+Frontend Developer, Cobalt Networks (3 years)
+- Built features using CSS. Served 49+ users.
+- Built features using React. Cut processing time by 21%.
+- Implemented features using CSS. Reduced manual work by 12%.
+
+PROJECTS
+- Built a CSS based internal tool used by 56+ people.
+
+EDUCATION
+Bachelor of Engineering in Electronics and Communication, Hilltop College of Science, 2021

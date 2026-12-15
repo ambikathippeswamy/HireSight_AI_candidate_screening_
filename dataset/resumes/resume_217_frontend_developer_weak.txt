@@ -1,0 +1,20 @@
+Name: Lokesh Verma
+Email: lokesh.verma217@example.com
+Phone: +91 8756817265
+Location: Noida
+
+PROFESSIONAL SUMMARY
+Frontend Developer with 1 years of experience in JavaScript and related tools.
+
+SKILLS
+JavaScript, React, MS Office
+
+INTERNSHIP
+Short training programme at a local centre.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Bright Valley Institute of Technology, 2014

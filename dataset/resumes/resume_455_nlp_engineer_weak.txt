@@ -1,0 +1,20 @@
+Name: Harsha Das
+Email: harsha.das455@example.com
+Phone: +91 7180655513
+Location: Ahmedabad
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level NLP Engineer opportunity. Keen to learn.
+
+SKILLS
+Deep Learning, Docker, HTML, Communication
+
+INTERNSHIP
+Short training programme at a local centre.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Diploma in Computer Applications, Sample Polytechnic, 2025

@@ -1,0 +1,20 @@
+Name: Aishwarya Banerjee
+Email: aishwarya.banerjee469@example.com
+Phone: +91 7951847766
+Location: Chennai
+
+PROFESSIONAL SUMMARY
+Python Developer with 1 years of experience in Python and related tools.
+
+SKILLS
+Python, HTML, Java
+
+INTERNSHIP
+Short training programme at a local centre.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Bachelor of Engineering in Electronics and Communication, Northstar University, 2025

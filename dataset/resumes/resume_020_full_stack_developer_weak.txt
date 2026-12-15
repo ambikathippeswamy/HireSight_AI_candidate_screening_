@@ -1,0 +1,20 @@
+Name: Isha Sharma
+Email: isha.sharma20@example.com
+Phone: +91 7696831013
+Location: Chennai
+
+PROFESSIONAL SUMMARY
+Full Stack Developer with 1 years of experience in CSS and related tools.
+
+SKILLS
+CSS, JavaScript, C
+
+INTERNSHIP
+Two-week workshop on computer basics.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Sample University, 2024

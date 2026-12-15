@@ -1,0 +1,26 @@
+Name: Lokesh Reddy
+Email: lokesh.reddy167@example.com
+Phone: +91 9048861215
+Location: Pune
+
+PROFESSIONAL SUMMARY
+BI Developer with 6 years of experience in Power BI and related tools.
+
+SKILLS
+Power BI, SQL, DAX, Data Modeling, Excel, Communication, Python, Tableau
+
+EXPERIENCE
+BI Developer, Orbit Cloud (6 years)
+- Created features using Excel. Improved performance by 26%.
+- Implemented features using Power BI. Reduced manual work by 11%.
+
+PROJECTS
+- Developed a data pipeline with Excel and documented the results.
+- Created an end-to-end prototype using Excel and presented it to the team.
+- Designed an end-to-end report using Data Modeling and presented it to the team.
+
+EDUCATION
+B.E. in Computer Science, Lakeview College of Engineering, 2014
+
+CERTIFICATIONS
+freeCodeCamp Responsive Web Design

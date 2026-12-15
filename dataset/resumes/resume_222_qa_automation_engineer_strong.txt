@@ -1,0 +1,26 @@
+Name: Ajay Kumar
+Email: ajay.kumar222@example.com
+Phone: +91 7229044271
+Location: Hyderabad
+
+PROFESSIONAL SUMMARY
+QA Automation Engineer with 3 years of experience in Selenium and related tools.
+
+SKILLS
+Selenium, Python, Testing, Git, SQL, Jenkins, Agile, Postman, Docker
+
+EXPERIENCE
+QA Automation Engineer, Aurora Infotech (3 years)
+- Built features using Testing. Cut processing time by 13%.
+- Implemented features using Git. Reduced manual work by 60%.
+- Designed features using Selenium. Improved performance by 21%.
+
+PROJECTS
+- Developed a automation tool with Selenium and documented the results.
+- Developed a internal tool with Selenium and documented the results.
+
+EDUCATION
+B.Sc in Computer Science, Northstar University, 2018
+
+CERTIFICATIONS
+freeCodeCamp Responsive Web Design

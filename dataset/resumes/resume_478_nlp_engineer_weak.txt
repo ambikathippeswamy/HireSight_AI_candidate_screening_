@@ -1,0 +1,20 @@
+Name: Sanjay Chandra
+Email: sanjay.chandra478@example.com
+Phone: +91 8790575365
+Location: Jaipur
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level NLP Engineer opportunity. Keen to learn.
+
+SKILLS
+Python, PyTorch, C, Communication
+
+INTERNSHIP
+Two-week workshop on computer basics.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+M.Tech in Computer Science, Bright Valley Institute of Technology, 2024

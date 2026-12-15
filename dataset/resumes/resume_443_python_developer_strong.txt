@@ -1,0 +1,22 @@
+Name: Isha Pandey
+Email: isha.pandey443@example.com
+Phone: +91 7384441836
+Location: Noida
+
+PROFESSIONAL SUMMARY
+Python Developer with 1 years of experience in Python and related tools.
+
+SKILLS
+Python, Flask, SQL, Git, REST API, MySQL, Linux, HTML, Pytest
+
+EXPERIENCE
+Python Developer, Lumina Software (1 years)
+- Built features using Flask. Served 30+ users.
+- Implemented features using Git. Cut processing time by 37%.
+- Implemented features using Git. Reduced manual work by 44%.
+
+PROJECTS
+- Created an end-to-end data pipeline using Flask and presented it to the team.
+
+EDUCATION
+Master of Computer Applications (MCA), Hilltop College of Science, 2025

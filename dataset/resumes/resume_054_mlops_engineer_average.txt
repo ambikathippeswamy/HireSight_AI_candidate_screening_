@@ -1,0 +1,25 @@
+Name: Dinesh Bose
+Email: dinesh.bose54@example.com
+Phone: +91 8270775766
+Location: Ahmedabad
+
+PROFESSIONAL SUMMARY
+MLOps Engineer with 3 years of experience in MLflow and related tools.
+
+SKILLS
+MLflow, Python, Docker, Terraform
+
+EXPERIENCE
+MLOps Engineer, Nimbus Labs (3 years)
+- Developed features using MLflow. Reduced manual work by 33%.
+- Developed features using MLflow. Cut processing time by 57%.
+
+PROJECTS
+- Developed a Docker based automation tool used by 293+ people.
+- Created a Docker based report used by 171+ people.
+
+EDUCATION
+Master of Computer Applications (MCA), Hilltop College of Science, 2014
+
+CERTIFICATIONS
+Google Data Analytics Certificate

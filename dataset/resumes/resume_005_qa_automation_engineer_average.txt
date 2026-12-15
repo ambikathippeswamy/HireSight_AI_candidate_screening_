@@ -1,0 +1,22 @@
+Name: Shruti Verma
+Email: shruti.verma5@example.com
+Phone: +91 7386470908
+Location: Ahmedabad
+
+PROFESSIONAL SUMMARY
+QA Automation Engineer with 2 years of experience in Git and related tools.
+
+SKILLS
+Git, SQL, Testing, Jenkins, Docker, Postman
+
+EXPERIENCE
+QA Automation Engineer, Pinnacle Technologies (2 years)
+- Implemented features using Testing. Reduced manual work by 34%.
+- Created features using Testing. Improved performance by 53%.
+- Created features using Testing. Improved performance by 18%.
+
+PROJECTS
+- Implemented a prototype with Git and documented the results.
+
+EDUCATION
+B.Sc in Computer Science, Sample University, 2021

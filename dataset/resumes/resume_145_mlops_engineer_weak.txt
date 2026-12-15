@@ -1,0 +1,20 @@
+Name: Ajay Kamath
+Email: ajay.kamath145@example.com
+Phone: +91 8615219435
+Location: Mumbai
+
+PROFESSIONAL SUMMARY
+MLOps Engineer with 1 years of experience in Kubernetes and related tools.
+
+SKILLS
+Kubernetes, Docker, Teamwork
+
+INTERNSHIP
+Two-week workshop on computer basics.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+B.E. in Computer Science, Greenfield University, 2022

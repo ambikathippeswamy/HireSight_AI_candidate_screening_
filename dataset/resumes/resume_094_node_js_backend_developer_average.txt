@@ -1,0 +1,26 @@
+Name: Isha Kaur
+Email: isha.kaur94@example.com
+Phone: +91 7416125800
+Location: Indore
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Node.js Backend Developer opportunity. Keen to learn.
+
+SKILLS
+Express, MongoDB, REST API, SQL
+
+INTERNSHIP
+Intern, Aurora Infotech (6 months)
+- Created features using REST API. Served 40+ users.
+- Designed features using MongoDB. Served 49+ users.
+- Designed features using Express. Automated 17+ weekly tasks.
+
+PROJECTS
+- Implemented an end-to-end data pipeline using MongoDB and presented it to the team.
+- Implemented a Express based web application used by 356+ people.
+
+EDUCATION
+M.Tech in Computer Science, Lakeview College of Engineering, 2012
+
+CERTIFICATIONS
+Microsoft PL-300

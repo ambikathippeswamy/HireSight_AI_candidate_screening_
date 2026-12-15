@@ -1,0 +1,25 @@
+Name: Varun Kumar
+Email: varun.kumar47@example.com
+Phone: +91 8227571251
+Location: Pune
+
+PROFESSIONAL SUMMARY
+Machine Learning Engineer with 1 years of experience in Deep Learning and related tools.
+
+SKILLS
+Deep Learning, Machine Learning, Python, Docker
+
+EXPERIENCE
+Machine Learning Engineer, Orbit Cloud (1 years)
+- Developed features using Deep Learning. Improved performance by 34%.
+- Built features using Machine Learning. Reduced manual work by 25%.
+- Implemented features using Machine Learning. Served 15+ users.
+
+PROJECTS
+- Designed an end-to-end dashboard using Deep Learning and presented it to the team.
+
+EDUCATION
+M.Tech in Computer Science, Riverside College, 2018
+
+CERTIFICATIONS
+AWS Certified Cloud Practitioner

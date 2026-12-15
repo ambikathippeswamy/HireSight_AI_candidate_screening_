@@ -1,0 +1,25 @@
+Name: Sindhu Mehta
+Email: sindhu.mehta299@example.com
+Phone: +91 8555396935
+Location: Coimbatore
+
+PROFESSIONAL SUMMARY
+NLP Engineer with 3 years of experience in PyTorch and related tools.
+
+SKILLS
+PyTorch, Docker, NLP, Deep Learning, Transformers, NLTK
+
+EXPERIENCE
+NLP Engineer, Zenith Solutions (3 years)
+- Created features using Docker. Reduced manual work by 45%.
+- Built features using NLP. Reduced manual work by 58%.
+- Developed features using Docker. Automated 27+ weekly tasks.
+
+PROJECTS
+- Developed an end-to-end web application using Deep Learning and presented it to the team.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Northstar University, 2016
+
+CERTIFICATIONS
+freeCodeCamp Responsive Web Design

@@ -1,0 +1,22 @@
+Name: Mohan Mehta
+Email: mohan.mehta441@example.com
+Phone: +91 7997682708
+Location: Delhi
+
+PROFESSIONAL SUMMARY
+Machine Learning Engineer with 4 years of experience in Scikit-learn and related tools.
+
+SKILLS
+Scikit-learn, TensorFlow, Deep Learning, Machine Learning, NumPy, Docker, SQL
+
+EXPERIENCE
+Machine Learning Engineer, Quantix Digital (4 years)
+- Created features using Deep Learning. Served 12+ users.
+- Developed features using Machine Learning. Reduced manual work by 18%.
+
+PROJECTS
+- Implemented a Deep Learning based dashboard used by 276+ people.
+- Created a automation tool with Machine Learning and documented the results.
+
+EDUCATION
+B.Tech in Information Technology, Northstar University, 2014

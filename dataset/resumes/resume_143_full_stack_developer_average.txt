@@ -1,0 +1,26 @@
+Name: Keerthi Reddy
+Email: keerthi.reddy143@example.com
+Phone: +91 9476185665
+Location: Bengaluru
+
+PROFESSIONAL SUMMARY
+Full Stack Developer with 1 years of experience in Node.js and related tools.
+
+SKILLS
+Node.js, Git, HTML, JavaScript, MongoDB, Redux, SQL
+
+EXPERIENCE
+Full Stack Developer, Cobalt Networks (1 years)
+- Implemented features using Node.js. Improved performance by 47%.
+- Designed features using Git. Served 50+ users.
+- Developed features using Node.js. Improved performance by 34%.
+
+PROJECTS
+- Created a prototype with JavaScript and documented the results.
+- Implemented an end-to-end dashboard using Git and presented it to the team.
+
+EDUCATION
+Bachelor of Engineering in Electronics and Communication, Riverside College, 2016
+
+CERTIFICATIONS
+Python for Everybody (Coursera)

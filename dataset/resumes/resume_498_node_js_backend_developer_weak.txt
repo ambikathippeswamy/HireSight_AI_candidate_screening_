@@ -1,0 +1,20 @@
+Name: Sahana Bose
+Email: sahana.bose498@example.com
+Phone: +91 7920821599
+Location: Mumbai
+
+PROFESSIONAL SUMMARY
+Node.js Backend Developer with 1 years of experience in Node.js and related tools.
+
+SKILLS
+Node.js, Teamwork, HTML
+
+INTERNSHIP
+Two-week workshop on computer basics.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Diploma in Computer Applications, City Training Centre, 2021

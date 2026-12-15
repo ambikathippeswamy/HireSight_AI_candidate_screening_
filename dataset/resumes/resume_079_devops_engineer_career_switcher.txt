@@ -1,0 +1,22 @@
+Name: Dinesh Verma
+Email: dinesh.verma79@example.com
+Phone: +91 7239482838
+Location: Indore
+
+PROFESSIONAL SUMMARY
+Professional moving into DevOps Engineer roles after a career in operations. Learning Docker.
+
+SKILLS
+Docker, Git, Communication, Excel, Project management
+
+INTERNSHIP
+Intern, Skyline Apps (6 months)
+- Developed features using Docker. Served 48+ users.
+- Implemented features using Git. Served 47+ users.
+- Developed features using Git. Cut processing time by 14%.
+
+PROJECTS
+- Developed an end-to-end prototype using Docker and presented it to the team.
+
+EDUCATION
+B.Sc in Computer Science, Hilltop College of Science, 2013

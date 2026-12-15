@@ -1,0 +1,24 @@
+Name: Rahul Prasad
+Email: rahul.prasad21@example.com
+Phone: +91 7469737069
+Location: Delhi
+
+PROFESSIONAL SUMMARY
+Data Analyst with 4 years of experience in Python and related tools.
+
+SKILLS
+Python, SQL, Excel, Power BI, Data Analysis, Pandas, Statistics, Google Sheets, Matplotlib
+
+EXPERIENCE
+Data Analyst, Zenith Solutions (4 years)
+- Implemented features using Data Analysis. Improved performance by 15%.
+- Built features using SQL. Automated 19+ weekly tasks.
+- Built features using SQL. Automated 28+ weekly tasks.
+
+PROJECTS
+- Developed an end-to-end data pipeline using Power BI and presented it to the team.
+- Designed a mobile app with Pandas and documented the results.
+- Created a Python based data pipeline used by 195+ people.
+
+EDUCATION
+B.E. in Computer Science, Lakeview College of Engineering, 2019

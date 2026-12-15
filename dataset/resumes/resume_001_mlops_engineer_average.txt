@@ -1,0 +1,25 @@
+Name: Divya Rao
+Email: divya.rao1@example.com
+Phone: +91 7521637737
+Location: Gurugram
+
+PROFESSIONAL SUMMARY
+MLOps Engineer with 1 years of experience in Kubernetes and related tools.
+
+SKILLS
+Kubernetes, AWS, Docker, Python, Git, Terraform, Jenkins
+
+EXPERIENCE
+MLOps Engineer, Aurora Infotech (1 years)
+- Built features using Kubernetes. Improved performance by 40%.
+- Designed features using Docker. Improved performance by 12%.
+- Built features using Docker. Served 49+ users.
+
+PROJECTS
+- Created an end-to-end prototype using Docker and presented it to the team.
+
+EDUCATION
+B.Tech in Information Technology, Northstar University, 2023
+
+CERTIFICATIONS
+freeCodeCamp Responsive Web Design

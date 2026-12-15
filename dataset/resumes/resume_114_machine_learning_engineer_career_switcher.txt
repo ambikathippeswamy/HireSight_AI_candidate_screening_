@@ -1,0 +1,26 @@
+Name: Sahana Hegde
+Email: sahana.hegde114@example.com
+Phone: +91 8797391777
+Location: Jaipur
+
+PROFESSIONAL SUMMARY
+Professional moving into Machine Learning Engineer roles after a career in operations. Learning TensorFlow.
+
+SKILLS
+TensorFlow, Deep Learning, Communication, Excel, Project management
+
+INTERNSHIP
+Intern, Cobalt Networks (6 months)
+- Implemented features using Deep Learning. Served 40+ users.
+- Designed features using TensorFlow. Reduced manual work by 58%.
+- Designed features using Deep Learning. Automated 23+ weekly tasks.
+
+PROJECTS
+- Designed a Deep Learning based mobile app used by 75+ people.
+- Developed an end-to-end report using Deep Learning and presented it to the team.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Northstar University, 2020
+
+CERTIFICATIONS
+Certified Kubernetes Administrator (CKA)

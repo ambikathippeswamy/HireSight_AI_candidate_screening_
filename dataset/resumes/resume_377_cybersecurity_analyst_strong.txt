@@ -1,0 +1,27 @@
+Name: Yash Iyer
+Email: yash.iyer377@example.com
+Phone: +91 8078173018
+Location: Chennai
+
+PROFESSIONAL SUMMARY
+Cybersecurity Analyst with 2 years of experience in Networking and related tools.
+
+SKILLS
+Networking, Linux, Security, SIEM, Python, Nmap, Bash
+
+EXPERIENCE
+Cybersecurity Analyst, Quantix Digital (2 years)
+- Implemented features using Security. Served 52+ users.
+- Designed features using Security. Improved performance by 30%.
+- Designed features using Python. Served 26+ users.
+
+PROJECTS
+- Implemented a Linux based prototype used by 194+ people.
+- Built an end-to-end mobile app using Python and presented it to the team.
+- Developed a Networking based mobile app used by 108+ people.
+
+EDUCATION
+M.Tech in Computer Science, Bright Valley Institute of Technology, 2020
+
+CERTIFICATIONS
+CompTIA Security+

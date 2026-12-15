@@ -1,0 +1,20 @@
+Name: Sagar Rao
+Email: sagar.rao57@example.com
+Phone: +91 7736080924
+Location: Gurugram
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Node.js Backend Developer opportunity. Keen to learn.
+
+SKILLS
+REST API, Express, HTML, Teamwork
+
+INTERNSHIP
+Short training programme at a local centre.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Master of Computer Applications (MCA), Sample University, 2014

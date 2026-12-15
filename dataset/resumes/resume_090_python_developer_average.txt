@@ -1,0 +1,21 @@
+Name: Sanjay Shenoy
+Email: sanjay.shenoy90@example.com
+Phone: +91 9432893922
+Location: Ahmedabad
+
+PROFESSIONAL SUMMARY
+Python Developer with 1 years of experience in Flask and related tools.
+
+SKILLS
+Flask, SQL, Python, REST API, MySQL
+
+EXPERIENCE
+Python Developer, Quantix Digital (1 years)
+- Developed features using Python. Reduced manual work by 18%.
+- Developed features using REST API. Automated 39+ weekly tasks.
+
+PROJECTS
+- Developed a mobile app with SQL and documented the results.
+
+EDUCATION
+Bachelor of Engineering in Electronics and Communication, Lakeview College of Engineering, 2025

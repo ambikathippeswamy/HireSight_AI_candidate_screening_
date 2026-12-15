@@ -1,0 +1,22 @@
+Name: Ananya Acharya
+Email: ananya.acharya225@example.com
+Phone: +91 7370162729
+Location: Chandigarh
+
+PROFESSIONAL SUMMARY
+Full Stack Developer with 1 years of experience in JavaScript and related tools.
+
+SKILLS
+JavaScript, React, Node.js, MongoDB, HTML, CSS, Git, REST API, TypeScript, Docker, Express
+
+EXPERIENCE
+Full Stack Developer, Brightwave Systems (1 years)
+- Created features using CSS. Cut processing time by 33%.
+- Designed features using Git. Cut processing time by 31%.
+
+PROJECTS
+- Designed a JavaScript based automation tool used by 43+ people.
+- Created a MongoDB based dashboard used by 443+ people.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Riverside College, 2020

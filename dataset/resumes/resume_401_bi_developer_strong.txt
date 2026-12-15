@@ -1,0 +1,21 @@
+Name: Abhishek Pandey
+Email: abhishek.pandey401@example.com
+Phone: +91 8967963733
+Location: Bengaluru
+
+PROFESSIONAL SUMMARY
+BI Developer with 1 years of experience in Power BI and related tools.
+
+SKILLS
+Power BI, SQL, DAX, Data Modeling, Excel, Azure, Python, SSIS, Communication
+
+EXPERIENCE
+BI Developer, Brightwave Systems (1 years)
+- Developed features using DAX. Improved performance by 14%.
+- Designed features using Power BI. Cut processing time by 25%.
+
+PROJECTS
+- Built an end-to-end web application using Power BI and presented it to the team.
+
+EDUCATION
+B.Tech in Information Technology, Riverside College, 2023

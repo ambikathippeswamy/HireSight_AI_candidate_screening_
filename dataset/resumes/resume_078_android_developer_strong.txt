@@ -1,0 +1,23 @@
+Name: Vikram Rao
+Email: vikram.rao78@example.com
+Phone: +91 8256357021
+Location: Noida
+
+PROFESSIONAL SUMMARY
+Android Developer with 2 years of experience in Kotlin and related tools.
+
+SKILLS
+Kotlin, Java, Android, REST API, Git, Retrofit, Firebase, SQLite, Jetpack Compose
+
+EXPERIENCE
+Android Developer, Vertex Analytics (2 years)
+- Developed features using Kotlin. Cut processing time by 18%.
+- Developed features using Android. Improved performance by 58%.
+- Developed features using Kotlin. Improved performance by 57%.
+
+PROJECTS
+- Developed a Git based prototype used by 136+ people.
+- Developed a Java based internal tool used by 155+ people.
+
+EDUCATION
+B.E. in Computer Science, Bright Valley Institute of Technology, 2015

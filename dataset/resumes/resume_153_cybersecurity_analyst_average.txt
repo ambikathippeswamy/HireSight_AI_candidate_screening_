@@ -1,0 +1,21 @@
+Name: Amrita Prasad
+Email: amrita.prasad153@example.com
+Phone: +91 9219524737
+Location: Delhi
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Cybersecurity Analyst opportunity. Keen to learn.
+
+SKILLS
+Python, SIEM, Networking, Linux, Bash, Wireshark
+
+INTERNSHIP
+Intern, Quantix Digital (6 months)
+- Designed features using Python. Reduced manual work by 11%.
+- Designed features using Networking. Cut processing time by 42%.
+
+PROJECTS
+- Built an end-to-end dashboard using Networking and presented it to the team.
+
+EDUCATION
+B.E. in Computer Science, Lakeview College of Engineering, 2012

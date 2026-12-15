@@ -1,0 +1,21 @@
+Name: Pooja Pandey
+Email: pooja.pandey452@example.com
+Phone: +91 8673333520
+Location: Hyderabad
+
+PROFESSIONAL SUMMARY
+MLOps Engineer with 1 years of experience in MLflow and related tools.
+
+SKILLS
+MLflow, Kubernetes, Python, Git
+
+EXPERIENCE
+MLOps Engineer, Brightwave Systems (1 years)
+- Built features using MLflow. Cut processing time by 38%.
+- Designed features using Python. Reduced manual work by 56%.
+
+PROJECTS
+- Created a prototype with MLflow and documented the results.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Bright Valley Institute of Technology, 2018

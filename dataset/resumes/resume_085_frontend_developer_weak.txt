@@ -1,0 +1,20 @@
+Name: Sindhu Shetty
+Email: sindhu.shetty85@example.com
+Phone: +91 7053324252
+Location: Indore
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Frontend Developer opportunity. Keen to learn.
+
+SKILLS
+CSS, Communication, C
+
+INTERNSHIP
+Short training programme at a local centre.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+B.Sc in Computer Science, Northstar University, 2025

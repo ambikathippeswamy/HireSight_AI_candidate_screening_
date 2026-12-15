@@ -1,0 +1,22 @@
+Name: Sindhu Pandey
+Email: sindhu.pandey185@example.com
+Phone: +91 7524898246
+Location: Kochi
+
+PROFESSIONAL SUMMARY
+Node.js Backend Developer with 1 years of experience in REST API and related tools.
+
+SKILLS
+REST API, Node.js, MongoDB, AWS, Redis, Docker
+
+EXPERIENCE
+Node.js Backend Developer, Nimbus Labs (1 years)
+- Implemented features using Node.js. Reduced manual work by 49%.
+- Developed features using Node.js. Improved performance by 57%.
+- Developed features using REST API. Automated 26+ weekly tasks.
+
+PROJECTS
+- Built an end-to-end internal tool using REST API and presented it to the team.
+
+EDUCATION
+M.Tech in Computer Science, Northstar University, 2019

@@ -1,0 +1,24 @@
+Name: Divya Rangan
+Email: divya.rangan91@example.com
+Phone: +91 8395330877
+Location: Jaipur
+
+PROFESSIONAL SUMMARY
+Data Analyst with 2 years of experience in Python and related tools.
+
+SKILLS
+Python, SQL, Excel, Power BI, Data Analysis, Pandas, Google Sheets, Tableau, Statistics, Communication
+
+EXPERIENCE
+Data Analyst, Helix Data (2 years)
+- Built features using Pandas. Cut processing time by 13%.
+- Implemented features using Python. Automated 12+ weekly tasks.
+
+PROJECTS
+- Developed an end-to-end data pipeline using Python and presented it to the team.
+
+EDUCATION
+Bachelor of Commerce, Bright Valley Institute of Technology, 2022
+
+CERTIFICATIONS
+Microsoft PL-300

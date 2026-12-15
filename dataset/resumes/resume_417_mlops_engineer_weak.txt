@@ -1,0 +1,20 @@
+Name: Nikhil Chopra
+Email: nikhil.chopra417@example.com
+Phone: +91 7736179258
+Location: Bengaluru
+
+PROFESSIONAL SUMMARY
+MLOps Engineer with 1 years of experience in Python and related tools.
+
+SKILLS
+Python, Docker, Teamwork
+
+INTERNSHIP
+Two-week workshop on computer basics.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Master of Computer Applications (MCA), Lakeview College of Engineering, 2020

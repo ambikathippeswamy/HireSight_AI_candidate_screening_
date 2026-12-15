@@ -1,0 +1,20 @@
+Name: Bhavana Shetty
+Email: bhavana.shetty324@example.com
+Phone: +91 7670698941
+Location: Hyderabad
+
+PROFESSIONAL SUMMARY
+Data Analyst with 1 years of experience in Power BI and related tools.
+
+SKILLS
+Power BI, Pandas, C, MS Office
+
+INTERNSHIP
+Two-week workshop on computer basics.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Bachelor of Commerce, Hilltop College of Science, 2015

@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+{% from "_macros.html" import avatar, badge, score_cell %}
+{% block title %}{{ candidate['name'] }} | HireSight{% endblock %}
+{% block content %}
+{% set c = candidate %}
+<div class="crumbs"><a href="{{ url_for('dashboard') }}">Overview</a> / <a href="{{ url_for('job_candidates', job_id=c['job_id']) }}">{{ c['job_title'] }}</a> / Candidate</div>
+<div class="page-head">
+  <div class="who">{{ avatar(c, 'lg') }}<div><h1>{{ c['name'] }}</h1><p class="sub">{{ c['email'] or 'No email found' }} &middot; applied for {{ c['job_title'] }}</p></div></div>
+  <div class="actions">
+    <a class="btn ghost" href="{{ url_for('job_candidates', job_id=c['job_id']) }}">Back to results</a>
+    <a class="btn ghost" href="{{ url_for('uploaded_file', filename=c['filename']) }}">Download resume</a>
+    <a class="btn" href="{{ url_for('recruiter.interview', candidate_id=c['id']) }}">Interview questions</a>
+  </div>
+</div>
+
+<div class="split">
+  <div>
+    <div class="card">
+      <div class="card-head"><div><h2>Match summary</h2><p class="muted">{{ c['summary'] }}</p></div>{{ badge(c['status']) }}</div>
+      <div class="actions" style="gap:22px;margin-bottom:18px">
+        <div class="ring" style="--p:{{ c['score'] }};--c:{{ '#059669' if c['score'] >= 75 else '#d97706' if c['score'] >= 50 else '#dc2626' }}"><span>{{ c['score'] }}%</span></div>
+        <div><div class="lbl" style="margin:0">Overall match</div><div class="muted" style="max-width:420px">Weighted from skills, education, experience, projects and text similarity.</div></div>
+      </div>
+      <div class="grid g3" style="margin-bottom:6px">
+        <div><div class="lbl">Skills (40%)</div>{{ score_cell(c['skill_score']) }}</div>
+        <div><div class="lbl">Education (15%)</div>{{ score_cell(c['education_score']) }}</div>
+        <div><div class="lbl">Experience (15%)</div>{{ score_cell(c['experience_score']) }}</div>
+        <div><div class="lbl">Projects (15%)</div>{{ score_cell(c['project_score']) }}</div>
+        <div><div class="lbl">Text match (15%)</div>{{ score_cell(c['semantic_score']) }}</div>
+      </div>
+    </div>
+    <div class="card">
+      <h2 style="margin-bottom:12px">Skills</h2>
+      <div class="lbl">Matched</div>
+      {% for s in (c['matched_skills'] or '').split(',') | map('trim') | select %}<span class="chip">{{ s }}</span>{% else %}<span class="muted">None found</span>{% endfor %}
+      <div class="lbl" style="margin-top:12px">Missing</div>
+      {% for s in (c['missing_skills'] or '').split(',') | map('trim') | select %}<span class="chip miss">{{ s }}</span>{% else %}<span class="muted">All required skills found</span>{% endfor %}
+      <div class="divider"></div>
+      <div class="lbl">Strengths</div>
+      <ul style="margin:4px 0 0 18px;padding:0">{% for s in (c['strengths'] or '').split(' | ') if s %}<li>{{ s }}</li>{% endfor %}</ul>
+    </div>
+  </div>
+  <div>
+    <div class="card">
+      <h2 style="margin-bottom:12px">Recruiter decision</h2>
+      <form method="post" action="{{ url_for('update_status', candidate_id=c['id']) }}">
+        <div class="field"><label for="status">Status</label>
+          <select id="status" name="status">{% for s in ['Shortlisted','Review','Not shortlisted'] %}<option {{ 'selected' if c['status'] == s }}>{{ s }}</option>{% endfor %}</select></div>
+        <button class="btn block" type="submit">Update status</button>
+      </form>
+      <p class="hint">Scores are a screening aid. Always review the resume before deciding.</p>
+    </div>
+    <div class="card">
+      <h2 style="margin-bottom:8px">Details</h2>
+      <div class="kv"><span>Job</span><span>{{ c['job_title'] }}</span></div>
+      <div class="kv"><span>Required skills</span><span>{{ c['job_skills'] }}</span></div>
+      <div class="kv"><span>Screened on</span><span>{{ c['created_at'].replace('T', ' ') }}</span></div>
+      <div class="kv"><span>Resume file</span><span>{{ c['filename'] }}</span></div>
+    </div>
+  </div>
+</div>
+{% endblock %}

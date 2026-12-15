@@ -1,0 +1,26 @@
+Name: Swati Bhat
+Email: swati.bhat437@example.com
+Phone: +91 8414245440
+Location: Coimbatore
+
+PROFESSIONAL SUMMARY
+Python Developer with 2 years of experience in Python and related tools.
+
+SKILLS
+Python, Flask, SQL, Git, REST API, Django, Docker, Pytest
+
+EXPERIENCE
+Python Developer, Pinnacle Technologies (2 years)
+- Developed features using Flask. Improved performance by 59%.
+- Developed features using Flask. Automated 33+ weekly tasks.
+
+PROJECTS
+- Built a data pipeline with REST API and documented the results.
+- Developed an end-to-end report using REST API and presented it to the team.
+- Designed a REST API based dashboard used by 107+ people.
+
+EDUCATION
+Master of Computer Applications (MCA), Sample University, 2024
+
+CERTIFICATIONS
+Microsoft PL-300

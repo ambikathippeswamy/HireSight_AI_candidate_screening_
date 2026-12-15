@@ -1,0 +1,22 @@
+Name: Aditya Rao
+Email: aditya.rao144@example.com
+Phone: +91 9284010078
+Location: Kolkata
+
+PROFESSIONAL SUMMARY
+Business Analyst with 2 years of experience in SQL and related tools.
+
+SKILLS
+SQL, Excel, Power BI, Jira
+
+EXPERIENCE
+Business Analyst, Orbit Cloud (2 years)
+- Built features using Excel. Improved performance by 47%.
+- Designed features using Power BI. Cut processing time by 32%.
+- Implemented features using Excel. Cut processing time by 36%.
+
+PROJECTS
+- Implemented a SQL based dashboard used by 130+ people.
+
+EDUCATION
+Bachelor of Business Administration, Lakeview College of Engineering, 2016

@@ -1,0 +1,21 @@
+Name: Shruti Bose
+Email: shruti.bose406@example.com
+Phone: +91 7487728161
+Location: Chennai
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Business Analyst opportunity. Keen to learn.
+
+SKILLS
+Requirements Gathering, Communication, Excel, Process mapping, Jira, Tableau
+
+INTERNSHIP
+Intern, Nimbus Labs (6 months)
+- Designed features using Requirements Gathering. Automated 41+ weekly tasks.
+- Created features using Requirements Gathering. Automated 22+ weekly tasks.
+
+PROJECTS
+- Developed an end-to-end mobile app using Excel and presented it to the team.
+
+EDUCATION
+Bachelor of Commerce, Riverside College, 2021

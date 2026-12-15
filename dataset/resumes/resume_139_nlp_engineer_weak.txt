@@ -1,0 +1,20 @@
+Name: Bhavana Iyer
+Email: bhavana.iyer139@example.com
+Phone: +91 8448933413
+Location: Bengaluru
+
+PROFESSIONAL SUMMARY
+NLP Engineer with 1 years of experience in Pandas and related tools.
+
+SKILLS
+Pandas, Teamwork, Java
+
+INTERNSHIP
+Two-week workshop on computer basics.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Diploma in Computer Applications, Sample Polytechnic, 2025

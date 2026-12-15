@@ -1,0 +1,26 @@
+Name: Sanjay Hosur
+Email: sanjay.hosur175@example.com
+Phone: +91 8926257322
+Location: Mysuru
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Data Analyst opportunity. Keen to learn.
+
+SKILLS
+Python, SQL, Excel, Power BI, Data Analysis, Pandas, Tableau, Statistics
+
+INTERNSHIP
+Intern, Orbit Cloud (6 months)
+- Implemented features using SQL. Automated 53+ weekly tasks.
+- Designed features using Excel. Cut processing time by 38%.
+
+PROJECTS
+- Built a data pipeline with Data Analysis and documented the results.
+- Built a Python based internal tool used by 165+ people.
+- Developed a automation tool with Data Analysis and documented the results.
+
+EDUCATION
+Bachelor of Business Administration, Greenfield University, 2022
+
+CERTIFICATIONS
+Certified Kubernetes Administrator (CKA)

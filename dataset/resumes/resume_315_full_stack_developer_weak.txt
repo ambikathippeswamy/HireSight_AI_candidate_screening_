@@ -1,0 +1,20 @@
+Name: Sahana Das
+Email: sahana.das315@example.com
+Phone: +91 7652340581
+Location: Bengaluru
+
+PROFESSIONAL SUMMARY
+Full Stack Developer with 1 years of experience in React and related tools.
+
+SKILLS
+React, Node.js, MS Office, Communication
+
+INTERNSHIP
+Two-week workshop on computer basics.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Bachelor of Engineering in Electronics and Communication, Bright Valley Institute of Technology, 2022

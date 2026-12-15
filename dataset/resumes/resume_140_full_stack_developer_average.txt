@@ -1,0 +1,24 @@
+Name: Kiran Pillai
+Email: kiran.pillai140@example.com
+Phone: +91 8773343319
+Location: Bengaluru
+
+PROFESSIONAL SUMMARY
+Full Stack Developer with 1 years of experience in Node.js and related tools.
+
+SKILLS
+Node.js, MongoDB, CSS, Git, TypeScript, SQL, Docker
+
+EXPERIENCE
+Full Stack Developer, Nimbus Labs (1 years)
+- Created features using Node.js. Automated 59+ weekly tasks.
+- Designed features using MongoDB. Served 38+ users.
+
+PROJECTS
+- Built a CSS based web application used by 440+ people.
+
+EDUCATION
+B.Tech in Information Technology, Sample University, 2021
+
+CERTIFICATIONS
+CompTIA Security+

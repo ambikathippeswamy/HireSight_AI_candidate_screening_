@@ -1,0 +1,24 @@
+Name: Anjali Prasad
+Email: anjali.prasad60@example.com
+Phone: +91 9516159661
+Location: Gurugram
+
+PROFESSIONAL SUMMARY
+Full Stack Developer with 5 years of experience in JavaScript and related tools.
+
+SKILLS
+JavaScript, React, Node.js, MongoDB, HTML, CSS, Git, Express, TypeScript
+
+EXPERIENCE
+Full Stack Developer, Vertex Analytics (5 years)
+- Developed features using Git. Improved performance by 44%.
+- Created features using MongoDB. Served 47+ users.
+- Developed features using MongoDB. Reduced manual work by 54%.
+
+PROJECTS
+- Implemented an end-to-end dashboard using JavaScript and presented it to the team.
+- Implemented an end-to-end automation tool using Git and presented it to the team.
+- Created a CSS based prototype used by 412+ people.
+
+EDUCATION
+B.E. in Computer Science, Greenfield University, 2022

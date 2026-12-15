@@ -1,0 +1,20 @@
+Name: Pranav Kamath
+Email: pranav.kamath208@example.com
+Phone: +91 8313674971
+Location: Ahmedabad
+
+PROFESSIONAL SUMMARY
+Business Analyst with 1 years of experience in Communication and related tools.
+
+SKILLS
+Communication, Java, HTML
+
+INTERNSHIP
+Short training programme at a local centre.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Diploma in Computer Applications, Sample Polytechnic, 2025

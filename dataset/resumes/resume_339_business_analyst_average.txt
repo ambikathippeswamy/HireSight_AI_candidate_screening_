@@ -1,0 +1,25 @@
+Name: Arjun Malhotra
+Email: arjun.malhotra339@example.com
+Phone: +91 7108963150
+Location: Ahmedabad
+
+PROFESSIONAL SUMMARY
+Business Analyst with 4 years of experience in Requirements Gathering and related tools.
+
+SKILLS
+Requirements Gathering, Power BI, SQL, Excel, Agile, Tableau, Process mapping
+
+EXPERIENCE
+Business Analyst, Zenith Solutions (4 years)
+- Implemented features using Excel. Automated 32+ weekly tasks.
+- Implemented features using Power BI. Automated 12+ weekly tasks.
+
+PROJECTS
+- Developed a web application with Requirements Gathering and documented the results.
+- Developed an end-to-end prototype using Power BI and presented it to the team.
+
+EDUCATION
+Master of Business Administration (MBA), Lakeview College of Engineering, 2021
+
+CERTIFICATIONS
+Python for Everybody (Coursera)

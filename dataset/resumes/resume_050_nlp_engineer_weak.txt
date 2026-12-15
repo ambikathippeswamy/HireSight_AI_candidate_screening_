@@ -1,0 +1,20 @@
+Name: Bhavana Pereira
+Email: bhavana.pereira50@example.com
+Phone: +91 7366379818
+Location: Hyderabad
+
+PROFESSIONAL SUMMARY
+NLP Engineer with 1 years of experience in Pandas and related tools.
+
+SKILLS
+Pandas, Python, HTML, Java
+
+INTERNSHIP
+Two-week workshop on computer basics.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+B.Tech in Information Technology, Sample University, 2021

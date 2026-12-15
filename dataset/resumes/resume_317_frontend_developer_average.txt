@@ -1,0 +1,22 @@
+Name: Madhuri Verma
+Email: madhuri.verma317@example.com
+Phone: +91 8511643946
+Location: Noida
+
+PROFESSIONAL SUMMARY
+Frontend Developer with 3 years of experience in CSS and related tools.
+
+SKILLS
+CSS, TypeScript, HTML, React, Figma, Git, Redux
+
+EXPERIENCE
+Frontend Developer, Aurora Infotech (3 years)
+- Built features using TypeScript. Improved performance by 47%.
+- Implemented features using CSS. Improved performance by 24%.
+- Developed features using React. Reduced manual work by 38%.
+
+PROJECTS
+- Built a report with CSS and documented the results.
+
+EDUCATION
+Master of Computer Applications (MCA), Lakeview College of Engineering, 2016

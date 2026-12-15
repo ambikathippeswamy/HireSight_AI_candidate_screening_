@@ -1,0 +1,20 @@
+Name: Ishaan Prasad
+Email: ishaan.prasad100@example.com
+Phone: +91 7475054829
+Location: Kochi
+
+PROFESSIONAL SUMMARY
+QA Automation Engineer with 1 years of experience in Testing and related tools.
+
+SKILLS
+Testing, Selenium, C
+
+INTERNSHIP
+Short training programme at a local centre.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Sample University, 2014

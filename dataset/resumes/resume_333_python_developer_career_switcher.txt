@@ -1,0 +1,25 @@
+Name: Yash Reddy
+Email: yash.reddy333@example.com
+Phone: +91 7030731921
+Location: Indore
+
+PROFESSIONAL SUMMARY
+Professional moving into Python Developer roles after a career in operations. Learning Flask.
+
+SKILLS
+Flask, Communication, Excel, Project management
+
+INTERNSHIP
+Intern, Cobalt Networks (6 months)
+- Developed features using Flask. Automated 10+ weekly tasks.
+- Developed features using Flask. Automated 34+ weekly tasks.
+
+PROJECTS
+- Implemented a Flask based internal tool used by 280+ people.
+- Designed a Flask based report used by 181+ people.
+
+EDUCATION
+M.Tech in Computer Science, Greenfield University, 2022
+
+CERTIFICATIONS
+Google Data Analytics Certificate

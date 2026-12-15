@@ -1,0 +1,23 @@
+Name: Pallavi Mehta
+Email: pallavi.mehta362@example.com
+Phone: +91 7561078733
+Location: Bengaluru
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Frontend Developer opportunity. Keen to learn.
+
+SKILLS
+JavaScript, HTML, CSS, Jest
+
+INTERNSHIP
+Intern, Helix Data (6 months)
+- Implemented features using CSS. Improved performance by 13%.
+- Developed features using JavaScript. Cut processing time by 52%.
+- Designed features using HTML. Automated 10+ weekly tasks.
+
+PROJECTS
+- Developed a CSS based dashboard used by 61+ people.
+- Created an end-to-end dashboard using HTML and presented it to the team.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Riverside College, 2024

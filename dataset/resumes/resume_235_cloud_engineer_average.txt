@@ -1,0 +1,22 @@
+Name: Deepa Mehta
+Email: deepa.mehta235@example.com
+Phone: +91 7703557234
+Location: Hyderabad
+
+PROFESSIONAL SUMMARY
+Cloud Engineer with 3 years of experience in Terraform and related tools.
+
+SKILLS
+Terraform, AWS, Docker, Kubernetes
+
+EXPERIENCE
+Cloud Engineer, Lumina Software (3 years)
+- Built features using Terraform. Improved performance by 36%.
+- Designed features using Terraform. Reduced manual work by 47%.
+- Created features using Docker. Served 40+ users.
+
+PROJECTS
+- Created a report with Docker and documented the results.
+
+EDUCATION
+Master of Computer Applications (MCA), Bright Valley Institute of Technology, 2018

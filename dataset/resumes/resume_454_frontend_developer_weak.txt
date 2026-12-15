@@ -1,0 +1,20 @@
+Name: Anjali Chopra
+Email: anjali.chopra454@example.com
+Phone: +91 8671976881
+Location: Delhi
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Frontend Developer opportunity. Keen to learn.
+
+SKILLS
+TypeScript, HTML, Teamwork
+
+INTERNSHIP
+Two-week workshop on computer basics.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+B.Sc in Computer Science, Bright Valley Institute of Technology, 2020

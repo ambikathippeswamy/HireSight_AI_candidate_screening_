@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% from "_macros.html" import avatar, badge, score_cell, skill_chips %}
+{% block title %}Candidates | HireSight{% endblock %}
+{% block content %}
+<div class="page-head">
+  <div><h1>All candidates</h1><p class="sub">{{ '{:,}'.format(total) }} screening result{{ '' if total == 1 else 's' }}{{ ' match your filters' if (job_id or status or q) else '' }}.</p></div>
+  <div class="actions"><a class="btn" href="{{ url_for('new_job') }}">+ Create job</a></div>
+</div>
+
+<div class="card">
+  <form method="get" action="{{ url_for('all_candidates') }}" class="filters">
+    <div><label for="job">Job</label>
+      <select id="job" name="job"><option value="">All jobs</option>
+      {% for j in jobs %}<option value="{{ j['id'] }}" {{ 'selected' if job_id == j['id'] }}>{{ j['title'] }}</option>{% endfor %}</select></div>
+    <div><label for="status">Status</label>
+      <select id="status" name="status"><option value="">All statuses</option>
+      {% for s in ['Shortlisted','Review','Not shortlisted'] %}<option {{ 'selected' if status == s }}>{{ s }}</option>{% endfor %}</select></div>
+    <div><label for="q">Search</label><input id="q" name="q" value="{{ q }}" placeholder="Name, email or skill"></div>
+    <div><button class="btn" type="submit">Filter</button></div>
+  </form>
+</div>
+
+<div class="card flush">
+  {% if candidates %}
+  <div class="table-wrap"><table>
+    <thead><tr><th>Candidate</th><th>Job</th><th>Match</th><th>Status</th><th>Matched skills</th><th></th></tr></thead>
+    <tbody>
+    {% for c in candidates %}
+      <tr>
+        <td><div class="who">{{ avatar(c) }}<div><a class="who-name" href="{{ url_for('candidate_detail', candidate_id=c['id']) }}">{{ c['name'] }}</a><span class="who-sub">{{ c['email'] or 'No email found' }}</span></div></div></td>
+        <td>{{ c['job_title'] }}</td>
+        <td>{{ score_cell(c['score']) }}</td>
+        <td>{{ badge(c['status']) }}</td>
+        <td>{{ skill_chips(c['matched_skills'], 3) }}</td>
+        <td><a class="row-link" href="{{ url_for('candidate_detail', candidate_id=c['id']) }}">View &rarr;</a></td>
+      </tr>
+    {% endfor %}
+    </tbody></table></div>
+  <div class="pager">
+    <span>Showing {{ (page - 1) * per_page + 1 }}-{{ [page * per_page, total] | min }} of {{ '{:,}'.format(total) }}</span>
+    <span class="actions">
+      {% if page > 1 %}<a class="btn ghost" href="{{ url_for('all_candidates', page=1, job=job_id, status=status, q=q) }}">First</a>
+      <a class="btn ghost" href="{{ url_for('all_candidates', page=page-1, job=job_id, status=status, q=q) }}">&larr; Previous</a>{% endif %}
+      {% for n in range([page - 2, 1] | max, [page + 2, pages] | min + 1) %}
+        {% if n == page %}<span class="btn">{{ n }}</span>{% else %}<a class="btn ghost" href="{{ url_for('all_candidates', page=n, job=job_id, status=status, q=q) }}">{{ n }}</a>{% endif %}
+      {% endfor %}
+      {% if page < pages %}<a class="btn ghost" href="{{ url_for('all_candidates', page=page+1, job=job_id, status=status, q=q) }}">Next &rarr;</a>
+      <a class="btn ghost" href="{{ url_for('all_candidates', page=pages, job=job_id, status=status, q=q) }}">Last ({{ pages }})</a>{% endif %}
+    </span>
+  </div>
+  {% else %}
+  <div class="empty"><h2>No candidates found</h2><p class="muted">Try different filters, or upload resumes for a job.</p><a class="btn" href="{{ url_for('dashboard') }}">Go to overview</a></div>
+  {% endif %}
+</div>
+{% endblock %}

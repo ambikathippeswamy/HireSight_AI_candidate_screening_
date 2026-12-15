@@ -1,0 +1,22 @@
+Name: Karthik Mehta
+Email: karthik.mehta329@example.com
+Phone: +91 8601714460
+Location: Mumbai
+
+PROFESSIONAL SUMMARY
+QA Automation Engineer with 1 years of experience in Git and related tools.
+
+SKILLS
+Git, Selenium, Python, Java, Agile
+
+EXPERIENCE
+QA Automation Engineer, Cobalt Networks (1 years)
+- Implemented features using Selenium. Improved performance by 34%.
+- Built features using Selenium. Automated 35+ weekly tasks.
+
+PROJECTS
+- Built a Git based automation tool used by 310+ people.
+- Implemented a Python based dashboard used by 228+ people.
+
+EDUCATION
+B.E. in Computer Science, Lakeview College of Engineering, 2014

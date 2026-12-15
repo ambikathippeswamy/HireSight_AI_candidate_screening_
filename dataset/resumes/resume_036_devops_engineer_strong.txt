@@ -1,0 +1,26 @@
+Name: Abhishek Agarwal
+Email: abhishek.agarwal36@example.com
+Phone: +91 9706111794
+Location: Kolkata
+
+PROFESSIONAL SUMMARY
+DevOps Engineer with 2 years of experience in Docker and related tools.
+
+SKILLS
+Docker, Kubernetes, Linux, Git, AWS, Terraform, Ansible, Python, Bash, Grafana
+
+EXPERIENCE
+DevOps Engineer, Orbit Cloud (2 years)
+- Created features using Kubernetes. Reduced manual work by 57%.
+- Developed features using Git. Improved performance by 60%.
+- Developed features using Docker. Cut processing time by 17%.
+
+PROJECTS
+- Implemented an end-to-end report using Terraform and presented it to the team.
+- Built an end-to-end dashboard using Linux and presented it to the team.
+
+EDUCATION
+M.Tech in Computer Science, Greenfield University, 2020
+
+CERTIFICATIONS
+CompTIA Security+

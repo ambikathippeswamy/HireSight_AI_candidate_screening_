@@ -1,0 +1,20 @@
+Name: Suresh Prasad
+Email: suresh.prasad275@example.com
+Phone: +91 7669063308
+Location: Gurugram
+
+PROFESSIONAL SUMMARY
+Cybersecurity Analyst with 1 years of experience in Python and related tools.
+
+SKILLS
+Python, Networking, Teamwork
+
+INTERNSHIP
+Short training programme at a local centre.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+B.E. in Computer Science, Bright Valley Institute of Technology, 2023

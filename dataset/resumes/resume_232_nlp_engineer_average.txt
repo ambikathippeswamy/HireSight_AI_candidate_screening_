@@ -1,0 +1,21 @@
+Name: Isha Desai
+Email: isha.desai232@example.com
+Phone: +91 9701251245
+Location: Delhi
+
+PROFESSIONAL SUMMARY
+NLP Engineer with 4 years of experience in NLP and related tools.
+
+SKILLS
+NLP, Pandas, Deep Learning, Docker, spaCy, SQL
+
+EXPERIENCE
+NLP Engineer, Pinnacle Technologies (4 years)
+- Built features using NLP. Automated 60+ weekly tasks.
+- Built features using NLP. Reduced manual work by 13%.
+
+PROJECTS
+- Built an end-to-end mobile app using Docker and presented it to the team.
+
+EDUCATION
+M.Tech in Computer Science, Greenfield University, 2022

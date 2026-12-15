@@ -1,0 +1,24 @@
+Name: Priya Mehta
+Email: priya.mehta165@example.com
+Phone: +91 8444636858
+Location: Jaipur
+
+PROFESSIONAL SUMMARY
+Cybersecurity Analyst with 2 years of experience in Networking and related tools.
+
+SKILLS
+Networking, Linux, Security, SIEM, Python, Bash, Nmap, Splunk, Wireshark
+
+EXPERIENCE
+Cybersecurity Analyst, Orbit Cloud (2 years)
+- Built features using SIEM. Cut processing time by 27%.
+- Designed features using Security. Improved performance by 58%.
+
+PROJECTS
+- Developed a Python based automation tool used by 457+ people.
+
+EDUCATION
+Master of Computer Applications (MCA), Lakeview College of Engineering, 2019
+
+CERTIFICATIONS
+Microsoft PL-300

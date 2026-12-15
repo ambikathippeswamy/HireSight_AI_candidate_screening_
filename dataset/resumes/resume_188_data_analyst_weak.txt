@@ -1,0 +1,20 @@
+Name: Gaurav Ghosh
+Email: gaurav.ghosh188@example.com
+Phone: +91 8515718519
+Location: Hyderabad
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Data Analyst opportunity. Keen to learn.
+
+SKILLS
+Python, Pandas, Communication, C
+
+INTERNSHIP
+Short training programme at a local centre.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Bachelor of Business Administration, Riverside College, 2012

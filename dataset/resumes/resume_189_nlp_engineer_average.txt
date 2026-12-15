@@ -1,0 +1,22 @@
+Name: Akash Singh
+Email: akash.singh189@example.com
+Phone: +91 7768892654
+Location: Mysuru
+
+PROFESSIONAL SUMMARY
+NLP Engineer with 3 years of experience in Pandas and related tools.
+
+SKILLS
+Pandas, Python, Docker, NLP, PyTorch, Git
+
+EXPERIENCE
+NLP Engineer, Vertex Analytics (3 years)
+- Built features using NLP. Reduced manual work by 21%.
+- Implemented features using Python. Served 11+ users.
+
+PROJECTS
+- Designed an end-to-end data pipeline using PyTorch and presented it to the team.
+- Built a Docker based automation tool used by 326+ people.
+
+EDUCATION
+M.Tech in Computer Science, Greenfield University, 2019

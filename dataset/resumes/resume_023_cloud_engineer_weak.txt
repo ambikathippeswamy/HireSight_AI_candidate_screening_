@@ -1,0 +1,20 @@
+Name: Kiran Rao
+Email: kiran.rao23@example.com
+Phone: +91 7125144833
+Location: Chennai
+
+PROFESSIONAL SUMMARY
+Cloud Engineer with 1 years of experience in Docker and related tools.
+
+SKILLS
+Docker, HTML
+
+INTERNSHIP
+Two-week workshop on computer basics.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Greenfield University, 2012

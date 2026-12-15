@@ -1,0 +1,25 @@
+Name: Tarun Menon
+Email: tarun.menon198@example.com
+Phone: +91 7198189956
+Location: Kochi
+
+PROFESSIONAL SUMMARY
+BI Developer with 3 years of experience in DAX and related tools.
+
+SKILLS
+DAX, Excel, Power BI, Azure, Python
+
+EXPERIENCE
+BI Developer, Helix Data (3 years)
+- Built features using Power BI. Improved performance by 55%.
+- Designed features using Power BI. Automated 24+ weekly tasks.
+
+PROJECTS
+- Created a Excel based dashboard used by 192+ people.
+- Developed a automation tool with Power BI and documented the results.
+
+EDUCATION
+Bachelor of Science in Statistics, Riverside College, 2022
+
+CERTIFICATIONS
+Microsoft PL-300

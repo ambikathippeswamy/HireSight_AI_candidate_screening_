@@ -1,0 +1,24 @@
+Name: Neha Joshi
+Email: neha.joshi196@example.com
+Phone: +91 8621038100
+Location: Kolkata
+
+PROFESSIONAL SUMMARY
+BI Developer with 4 years of experience in Data Modeling and related tools.
+
+SKILLS
+Data Modeling, Power BI, Excel, SQL, Python
+
+EXPERIENCE
+BI Developer, Aurora Infotech (4 years)
+- Implemented features using Excel. Improved performance by 11%.
+- Designed features using SQL. Reduced manual work by 14%.
+
+PROJECTS
+- Developed an end-to-end data pipeline using Excel and presented it to the team.
+
+EDUCATION
+Master of Business Administration (MBA), Hilltop College of Science, 2018
+
+CERTIFICATIONS
+Certified Kubernetes Administrator (CKA)

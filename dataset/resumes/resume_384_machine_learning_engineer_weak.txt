@@ -1,0 +1,20 @@
+Name: Gaurav Iyer
+Email: gaurav.iyer384@example.com
+Phone: +91 7232687394
+Location: Kolkata
+
+PROFESSIONAL SUMMARY
+Machine Learning Engineer with 1 years of experience in TensorFlow and related tools.
+
+SKILLS
+TensorFlow, Communication, Java
+
+INTERNSHIP
+Short training programme at a local centre.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Northstar University, 2020

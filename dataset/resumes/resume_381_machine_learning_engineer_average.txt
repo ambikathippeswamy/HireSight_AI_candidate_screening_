@@ -1,0 +1,25 @@
+Name: Arjun Das
+Email: arjun.das381@example.com
+Phone: +91 9070146587
+Location: Delhi
+
+PROFESSIONAL SUMMARY
+Machine Learning Engineer with 2 years of experience in Machine Learning and related tools.
+
+SKILLS
+Machine Learning, TensorFlow, NumPy, Python, Scikit-learn, SQL, Git
+
+EXPERIENCE
+Machine Learning Engineer, Brightwave Systems (2 years)
+- Developed features using Python. Cut processing time by 40%.
+- Created features using Scikit-learn. Cut processing time by 39%.
+- Built features using TensorFlow. Automated 21+ weekly tasks.
+
+PROJECTS
+- Built a web application with Machine Learning and documented the results.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Sample University, 2017
+
+CERTIFICATIONS
+Certified Kubernetes Administrator (CKA)

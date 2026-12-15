@@ -1,0 +1,22 @@
+Name: Deepa Pandey
+Email: deepa.pandey456@example.com
+Phone: +91 7724588481
+Location: Pune
+
+PROFESSIONAL SUMMARY
+Data Analyst with 2 years of experience in Python and related tools.
+
+SKILLS
+Python, SQL, Excel, Power BI, Data Analysis, Pandas, Statistics, Google Sheets
+
+EXPERIENCE
+Data Analyst, Brightwave Systems (2 years)
+- Built features using Pandas. Reduced manual work by 31%.
+- Implemented features using Python. Reduced manual work by 28%.
+
+PROJECTS
+- Designed a mobile app with Excel and documented the results.
+- Designed an end-to-end dashboard using Data Analysis and presented it to the team.
+
+EDUCATION
+B.E. in Computer Science, Lakeview College of Engineering, 2025

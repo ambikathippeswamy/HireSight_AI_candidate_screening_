@@ -1,0 +1,26 @@
+Name: Keerthi Singh
+Email: keerthi.singh369@example.com
+Phone: +91 9274059112
+Location: Jaipur
+
+PROFESSIONAL SUMMARY
+Full Stack Developer with 2 years of experience in JavaScript and related tools.
+
+SKILLS
+JavaScript, React, Node.js, MongoDB, HTML, CSS, Git, TypeScript, Express, REST API
+
+EXPERIENCE
+Full Stack Developer, Helix Data (2 years)
+- Designed features using MongoDB. Reduced manual work by 28%.
+- Created features using MongoDB. Reduced manual work by 39%.
+- Created features using Node.js. Served 20+ users.
+
+PROJECTS
+- Developed an end-to-end mobile app using Node.js and presented it to the team.
+- Built a dashboard with JavaScript and documented the results.
+
+EDUCATION
+Master of Computer Applications (MCA), Sample University, 2013
+
+CERTIFICATIONS
+CompTIA Security+

@@ -1,0 +1,25 @@
+Name: Abhishek Mishra
+Email: abhishek.mishra68@example.com
+Phone: +91 9808945079
+Location: Gurugram
+
+PROFESSIONAL SUMMARY
+Frontend Developer with 2 years of experience in JavaScript and related tools.
+
+SKILLS
+JavaScript, React, HTML, CSS, TypeScript, Figma, Tailwind CSS, Git
+
+EXPERIENCE
+Frontend Developer, Brightwave Systems (2 years)
+- Developed features using JavaScript. Reduced manual work by 13%.
+- Built features using TypeScript. Improved performance by 17%.
+
+PROJECTS
+- Developed an end-to-end automation tool using HTML and presented it to the team.
+- Designed an end-to-end report using JavaScript and presented it to the team.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Bright Valley Institute of Technology, 2019
+
+CERTIFICATIONS
+Certified Kubernetes Administrator (CKA)

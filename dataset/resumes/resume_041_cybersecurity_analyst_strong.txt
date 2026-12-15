@@ -1,0 +1,22 @@
+Name: Vidya Verma
+Email: vidya.verma41@example.com
+Phone: +91 8034711733
+Location: Pune
+
+PROFESSIONAL SUMMARY
+Cybersecurity Analyst with 6 years of experience in Networking and related tools.
+
+SKILLS
+Networking, Linux, Security, SIEM, Python, AWS, Nmap, Bash
+
+EXPERIENCE
+Cybersecurity Analyst, Vertex Analytics (6 years)
+- Designed features using SIEM. Served 55+ users.
+- Developed features using Python. Improved performance by 26%.
+
+PROJECTS
+- Implemented an end-to-end mobile app using Linux and presented it to the team.
+- Designed a Python based internal tool used by 80+ people.
+
+EDUCATION
+M.Tech in Computer Science, Northstar University, 2013

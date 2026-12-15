@@ -1,0 +1,24 @@
+Name: Shruti Desai
+Email: shruti.desai53@example.com
+Phone: +91 8552741076
+Location: Noida
+
+PROFESSIONAL SUMMARY
+DevOps Engineer with 4 years of experience in Kubernetes and related tools.
+
+SKILLS
+Kubernetes, AWS, Git, Docker, Terraform, Prometheus, Jenkins, Bash
+
+EXPERIENCE
+DevOps Engineer, Orbit Cloud (4 years)
+- Implemented features using Kubernetes. Reduced manual work by 40%.
+- Built features using Docker. Improved performance by 47%.
+
+PROJECTS
+- Designed a Git based web application used by 464+ people.
+
+EDUCATION
+B.Sc in Computer Science, Riverside College, 2022
+
+CERTIFICATIONS
+freeCodeCamp Responsive Web Design

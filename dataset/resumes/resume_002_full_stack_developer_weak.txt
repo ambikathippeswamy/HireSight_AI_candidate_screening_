@@ -1,0 +1,20 @@
+Name: Yash Thakur
+Email: yash.thakur2@example.com
+Phone: +91 7615789274
+Location: Mysuru
+
+PROFESSIONAL SUMMARY
+Full Stack Developer with 1 years of experience in Git and related tools.
+
+SKILLS
+Git, C
+
+INTERNSHIP
+Short training programme at a local centre.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Master of Computer Applications (MCA), Riverside College, 2015

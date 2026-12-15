@@ -1,0 +1,23 @@
+Name: Isha Gupta
+Email: isha.gupta486@example.com
+Phone: +91 8561097403
+Location: Chennai
+
+PROFESSIONAL SUMMARY
+Data Analyst with 2 years of experience in Power BI and related tools.
+
+SKILLS
+Power BI, Data Analysis, Pandas, Python, Statistics, Tableau, Matplotlib
+
+EXPERIENCE
+Data Analyst, Brightwave Systems (2 years)
+- Designed features using Pandas. Reduced manual work by 39%.
+- Designed features using Power BI. Reduced manual work by 22%.
+- Built features using Pandas. Automated 28+ weekly tasks.
+
+PROJECTS
+- Built an end-to-end report using Pandas and presented it to the team.
+- Designed a Pandas based data pipeline used by 333+ people.
+
+EDUCATION
+Bachelor of Science in Statistics, Sample University, 2013

@@ -1,0 +1,20 @@
+Name: Sagar Malhotra
+Email: sagar.malhotra484@example.com
+Phone: +91 8091320039
+Location: Ahmedabad
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level MLOps Engineer opportunity. Keen to learn.
+
+SKILLS
+Kubernetes, MLflow, Java, Communication
+
+INTERNSHIP
+Two-week workshop on computer basics.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+B.Sc in Computer Science, Sample University, 2014

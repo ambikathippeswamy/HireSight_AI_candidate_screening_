@@ -1,0 +1,21 @@
+Name: Amrita Malhotra
+Email: amrita.malhotra487@example.com
+Phone: +91 7079294281
+Location: Mumbai
+
+PROFESSIONAL SUMMARY
+Professional moving into Python Developer roles after a career in operations. Learning REST API.
+
+SKILLS
+REST API, Communication, Excel, Project management
+
+INTERNSHIP
+Intern, Vertex Analytics (6 months)
+- Implemented features using REST API. Improved performance by 39%.
+- Developed features using REST API. Served 22+ users.
+
+PROJECTS
+- Built an end-to-end dashboard using REST API and presented it to the team.
+
+EDUCATION
+M.Tech in Computer Science, Lakeview College of Engineering, 2022

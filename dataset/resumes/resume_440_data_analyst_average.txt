@@ -1,0 +1,25 @@
+Name: Anjali Patel
+Email: anjali.patel440@example.com
+Phone: +91 7828530124
+Location: Chandigarh
+
+PROFESSIONAL SUMMARY
+Data Analyst with 2 years of experience in Power BI and related tools.
+
+SKILLS
+Power BI, Python, SQL, Data Analysis, Pandas, Google Sheets, Statistics
+
+EXPERIENCE
+Data Analyst, Lumina Software (2 years)
+- Built features using SQL. Automated 11+ weekly tasks.
+- Built features using Pandas. Improved performance by 23%.
+- Created features using Python. Served 56+ users.
+
+PROJECTS
+- Developed a dashboard with Power BI and documented the results.
+
+EDUCATION
+Bachelor of Commerce, Bright Valley Institute of Technology, 2016
+
+CERTIFICATIONS
+Python for Everybody (Coursera)

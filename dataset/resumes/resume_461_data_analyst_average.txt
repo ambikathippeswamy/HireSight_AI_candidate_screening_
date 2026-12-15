@@ -1,0 +1,21 @@
+Name: Nandini Murthy
+Email: nandini.murthy461@example.com
+Phone: +91 8842321878
+Location: Mumbai
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Data Analyst opportunity. Keen to learn.
+
+SKILLS
+Python, Pandas, Power BI, Excel, Tableau, Statistics, Communication
+
+INTERNSHIP
+Intern, Orbit Cloud (6 months)
+- Created features using Power BI. Improved performance by 37%.
+- Created features using Python. Cut processing time by 43%.
+
+PROJECTS
+- Created a Pandas based automation tool used by 386+ people.
+
+EDUCATION
+B.Tech in Information Technology, Lakeview College of Engineering, 2015

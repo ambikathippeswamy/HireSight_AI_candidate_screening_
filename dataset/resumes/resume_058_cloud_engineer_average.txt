@@ -1,0 +1,24 @@
+Name: Akash Naidu
+Email: akash.naidu58@example.com
+Phone: +91 7841829996
+Location: Hyderabad
+
+PROFESSIONAL SUMMARY
+Cloud Engineer with 5 years of experience in AWS and related tools.
+
+SKILLS
+AWS, Docker, Terraform, Linux, Networking, Git, Ansible
+
+EXPERIENCE
+Cloud Engineer, Orbit Cloud (5 years)
+- Implemented features using Terraform. Served 39+ users.
+- Developed features using AWS. Improved performance by 50%.
+
+PROJECTS
+- Implemented a Linux based data pipeline used by 443+ people.
+
+EDUCATION
+M.Tech in Computer Science, Lakeview College of Engineering, 2012
+
+CERTIFICATIONS
+CompTIA Security+

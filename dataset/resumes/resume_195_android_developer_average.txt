@@ -1,0 +1,22 @@
+Name: Sahana Kulkarni
+Email: sahana.kulkarni195@example.com
+Phone: +91 9466331342
+Location: Chennai
+
+PROFESSIONAL SUMMARY
+Android Developer with 4 years of experience in Java and related tools.
+
+SKILLS
+Java, Git, Kotlin, Android, Jetpack Compose
+
+EXPERIENCE
+Android Developer, Lumina Software (4 years)
+- Developed features using Git. Improved performance by 23%.
+- Designed features using Kotlin. Cut processing time by 32%.
+- Developed features using Git. Improved performance by 54%.
+
+PROJECTS
+- Implemented an end-to-end report using Android and presented it to the team.
+
+EDUCATION
+M.Tech in Computer Science, Sample University, 2020

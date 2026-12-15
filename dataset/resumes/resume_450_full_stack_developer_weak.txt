@@ -1,0 +1,20 @@
+Name: Pranav Iyer
+Email: pranav.iyer450@example.com
+Phone: +91 7216031629
+Location: Delhi
+
+PROFESSIONAL SUMMARY
+Full Stack Developer with 1 years of experience in HTML and related tools.
+
+SKILLS
+HTML, CSS, JavaScript, MS Office
+
+INTERNSHIP
+Two-week workshop on computer basics.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+B.Sc in Computer Science, Lakeview College of Engineering, 2017

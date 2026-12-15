@@ -1,0 +1,22 @@
+Name: Madhuri Sharma
+Email: madhuri.sharma337@example.com
+Phone: +91 8995242329
+Location: Mysuru
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Cybersecurity Analyst opportunity. Keen to learn.
+
+SKILLS
+SIEM, Networking, Linux, Security, Wireshark
+
+INTERNSHIP
+Intern, Zenith Solutions (6 months)
+- Created features using SIEM. Improved performance by 43%.
+- Designed features using SIEM. Improved performance by 23%.
+- Designed features using Linux. Improved performance by 54%.
+
+PROJECTS
+- Created a data pipeline with SIEM and documented the results.
+
+EDUCATION
+Master of Computer Applications (MCA), Riverside College, 2015

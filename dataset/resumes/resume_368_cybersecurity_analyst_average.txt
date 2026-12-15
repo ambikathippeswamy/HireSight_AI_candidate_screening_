@@ -1,0 +1,23 @@
+Name: Sanjay Verma
+Email: sanjay.verma368@example.com
+Phone: +91 7595711868
+Location: Mysuru
+
+PROFESSIONAL SUMMARY
+Cybersecurity Analyst with 2 years of experience in Security and related tools.
+
+SKILLS
+Security, Linux, Python, Nmap, Splunk, AWS
+
+EXPERIENCE
+Cybersecurity Analyst, Helix Data (2 years)
+- Created features using Security. Cut processing time by 44%.
+- Designed features using Linux. Reduced manual work by 35%.
+- Created features using Linux. Cut processing time by 12%.
+
+PROJECTS
+- Developed a Linux based web application used by 294+ people.
+- Designed an end-to-end data pipeline using Linux and presented it to the team.
+
+EDUCATION
+Bachelor of Engineering in Electronics and Communication, Bright Valley Institute of Technology, 2023

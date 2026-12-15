@@ -1,0 +1,26 @@
+Name: Manoj Chopra
+Email: manoj.chopra138@example.com
+Phone: +91 7543537518
+Location: Mumbai
+
+PROFESSIONAL SUMMARY
+Business Analyst with 4 years of experience in SQL and related tools.
+
+SKILLS
+SQL, Excel, Power BI, Requirements Gathering, Communication, Process mapping, Jira, Python, Tableau
+
+EXPERIENCE
+Business Analyst, Cobalt Networks (4 years)
+- Implemented features using Communication. Automated 38+ weekly tasks.
+- Developed features using Power BI. Cut processing time by 14%.
+- Developed features using Excel. Served 50+ users.
+
+PROJECTS
+- Developed a Requirements Gathering based internal tool used by 344+ people.
+- Implemented a data pipeline with SQL and documented the results.
+
+EDUCATION
+Master of Business Administration (MBA), Lakeview College of Engineering, 2019
+
+CERTIFICATIONS
+Python for Everybody (Coursera)

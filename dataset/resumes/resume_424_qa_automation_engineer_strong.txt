@@ -1,0 +1,26 @@
+Name: Anjali Shetty
+Email: anjali.shetty424@example.com
+Phone: +91 8512244359
+Location: Kochi
+
+PROFESSIONAL SUMMARY
+QA Automation Engineer with 2 years of experience in Selenium and related tools.
+
+SKILLS
+Selenium, Python, Testing, Git, SQL, Postman, Jenkins, Java
+
+EXPERIENCE
+QA Automation Engineer, Vertex Analytics (2 years)
+- Implemented features using Python. Reduced manual work by 11%.
+- Implemented features using SQL. Improved performance by 32%.
+
+PROJECTS
+- Developed a data pipeline with Git and documented the results.
+- Created an end-to-end data pipeline using SQL and presented it to the team.
+- Developed a dashboard with Testing and documented the results.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Bright Valley Institute of Technology, 2013
+
+CERTIFICATIONS
+Python for Everybody (Coursera)

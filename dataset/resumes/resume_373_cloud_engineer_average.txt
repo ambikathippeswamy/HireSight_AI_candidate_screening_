@@ -1,0 +1,22 @@
+Name: Riya Reddy
+Email: riya.reddy373@example.com
+Phone: +91 9288132535
+Location: Hyderabad
+
+PROFESSIONAL SUMMARY
+Cloud Engineer with 5 years of experience in Linux and related tools.
+
+SKILLS
+Linux, Python, Terraform, Kubernetes, Git
+
+EXPERIENCE
+Cloud Engineer, Aurora Infotech (5 years)
+- Created features using Linux. Served 19+ users.
+- Implemented features using Terraform. Improved performance by 15%.
+
+PROJECTS
+- Created an end-to-end web application using Python and presented it to the team.
+- Implemented a dashboard with Linux and documented the results.
+
+EDUCATION
+Bachelor of Engineering in Electronics and Communication, Northstar University, 2017

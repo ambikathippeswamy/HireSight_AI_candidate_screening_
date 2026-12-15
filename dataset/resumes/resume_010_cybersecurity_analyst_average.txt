@@ -1,0 +1,23 @@
+Name: Gaurav Rangan
+Email: gaurav.rangan10@example.com
+Phone: +91 7435251284
+Location: Pune
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Cybersecurity Analyst opportunity. Keen to learn.
+
+SKILLS
+Python, SIEM, Security, AWS, Bash, Nmap
+
+INTERNSHIP
+Intern, Zenith Solutions (6 months)
+- Created features using Security. Served 42+ users.
+- Implemented features using SIEM. Improved performance by 21%.
+- Designed features using SIEM. Improved performance by 45%.
+
+PROJECTS
+- Implemented an end-to-end report using Python and presented it to the team.
+- Implemented an end-to-end report using Security and presented it to the team.
+
+EDUCATION
+B.Sc in Computer Science, Hilltop College of Science, 2017

@@ -1,0 +1,21 @@
+Name: Sneha Rangan
+Email: sneha.rangan160@example.com
+Phone: +91 8786143169
+Location: Chennai
+
+PROFESSIONAL SUMMARY
+Python Developer with 2 years of experience in Flask and related tools.
+
+SKILLS
+Flask, REST API, SQL, Docker, Pytest, Django
+
+EXPERIENCE
+Python Developer, Cobalt Networks (2 years)
+- Designed features using REST API. Cut processing time by 45%.
+- Developed features using Flask. Improved performance by 19%.
+
+PROJECTS
+- Designed a SQL based internal tool used by 203+ people.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Riverside College, 2020

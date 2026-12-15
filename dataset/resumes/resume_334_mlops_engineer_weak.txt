@@ -1,0 +1,20 @@
+Name: Keerthi Kulkarni
+Email: keerthi.kulkarni334@example.com
+Phone: +91 9990872183
+Location: Kolkata
+
+PROFESSIONAL SUMMARY
+MLOps Engineer with 1 years of experience in Kubernetes and related tools.
+
+SKILLS
+Kubernetes, MS Office
+
+INTERNSHIP
+Two-week workshop on computer basics.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Master of Computer Applications (MCA), Hilltop College of Science, 2013

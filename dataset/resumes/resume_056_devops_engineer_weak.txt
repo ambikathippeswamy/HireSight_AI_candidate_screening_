@@ -1,0 +1,20 @@
+Name: Kavya Rao
+Email: kavya.rao56@example.com
+Phone: +91 9264522742
+Location: Pune
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level DevOps Engineer opportunity. Keen to learn.
+
+SKILLS
+Linux, HTML, Java
+
+INTERNSHIP
+Short training programme at a local centre.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Northstar University, 2013

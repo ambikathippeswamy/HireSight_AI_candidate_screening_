@@ -1,0 +1,23 @@
+Name: Rakesh Kamath
+Email: rakesh.kamath288@example.com
+Phone: +91 8361035130
+Location: Gurugram
+
+PROFESSIONAL SUMMARY
+Node.js Backend Developer with 4 years of experience in REST API and related tools.
+
+SKILLS
+REST API, JavaScript, Node.js, Redis, SQL, Docker
+
+EXPERIENCE
+Node.js Backend Developer, Skyline Apps (4 years)
+- Built features using JavaScript. Served 34+ users.
+- Built features using JavaScript. Served 55+ users.
+- Designed features using JavaScript. Automated 29+ weekly tasks.
+
+PROJECTS
+- Implemented an end-to-end prototype using JavaScript and presented it to the team.
+- Created a REST API based dashboard used by 106+ people.
+
+EDUCATION
+B.Sc in Computer Science, Sample University, 2013

@@ -1,0 +1,24 @@
+Name: Arjun Yadav
+Email: arjun.yadav179@example.com
+Phone: +91 7864362509
+Location: Ahmedabad
+
+PROFESSIONAL SUMMARY
+NLP Engineer with 5 years of experience in Pandas and related tools.
+
+SKILLS
+Pandas, Python, NLP, Deep Learning, SQL, NLTK
+
+EXPERIENCE
+NLP Engineer, Helix Data (5 years)
+- Developed features using Python. Cut processing time by 28%.
+- Created features using NLP. Automated 17+ weekly tasks.
+
+PROJECTS
+- Created an end-to-end mobile app using NLP and presented it to the team.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Sample University, 2015
+
+CERTIFICATIONS
+CompTIA Security+

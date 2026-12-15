@@ -1,0 +1,24 @@
+Name: Swati Acharya
+Email: swati.acharya391@example.com
+Phone: +91 7118257589
+Location: Kochi
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Data Analyst opportunity. Keen to learn.
+
+SKILLS
+SQL, Python, Pandas, Excel, Statistics
+
+INTERNSHIP
+Intern, Orbit Cloud (6 months)
+- Implemented features using Pandas. Served 51+ users.
+- Designed features using SQL. Reduced manual work by 44%.
+
+PROJECTS
+- Built an end-to-end data pipeline using SQL and presented it to the team.
+
+EDUCATION
+Bachelor of Business Administration, Greenfield University, 2014
+
+CERTIFICATIONS
+Python for Everybody (Coursera)

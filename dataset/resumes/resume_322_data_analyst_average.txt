@@ -1,0 +1,23 @@
+Name: Ritu Gowda
+Email: ritu.gowda322@example.com
+Phone: +91 8280241798
+Location: Mysuru
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Data Analyst opportunity. Keen to learn.
+
+SKILLS
+Power BI, Pandas, Excel, Data Analysis, Tableau, Google Sheets, Statistics
+
+INTERNSHIP
+Intern, Vertex Analytics (6 months)
+- Implemented features using Power BI. Cut processing time by 27%.
+- Built features using Excel. Served 53+ users.
+- Created features using Pandas. Cut processing time by 46%.
+
+PROJECTS
+- Created a Power BI based report used by 439+ people.
+- Implemented a web application with Data Analysis and documented the results.
+
+EDUCATION
+Master of Business Administration (MBA), Greenfield University, 2021

@@ -1,0 +1,24 @@
+Name: Pranav Jain
+Email: pranav.jain365@example.com
+Phone: +91 8062020008
+Location: Gurugram
+
+PROFESSIONAL SUMMARY
+MLOps Engineer with 3 years of experience in Python and related tools.
+
+SKILLS
+Python, Docker, Kubernetes, MLflow, AWS, Terraform, Linux, Git, Airflow
+
+EXPERIENCE
+MLOps Engineer, Aurora Infotech (3 years)
+- Designed features using Python. Cut processing time by 54%.
+- Created features using AWS. Served 37+ users.
+- Developed features using Python. Cut processing time by 24%.
+
+PROJECTS
+- Implemented an end-to-end report using MLflow and presented it to the team.
+- Developed an end-to-end data pipeline using Python and presented it to the team.
+- Built a internal tool with Kubernetes and documented the results.
+
+EDUCATION
+B.Tech in Information Technology, Northstar University, 2019

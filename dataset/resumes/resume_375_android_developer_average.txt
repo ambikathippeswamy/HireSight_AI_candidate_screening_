@@ -1,0 +1,21 @@
+Name: Karthik Rangan
+Email: karthik.rangan375@example.com
+Phone: +91 8801352407
+Location: Mumbai
+
+PROFESSIONAL SUMMARY
+Android Developer with 3 years of experience in Java and related tools.
+
+SKILLS
+Java, Android, Git, Kotlin, SQLite, Jetpack Compose
+
+EXPERIENCE
+Android Developer, Helix Data (3 years)
+- Designed features using Android. Cut processing time by 50%.
+- Created features using Android. Reduced manual work by 52%.
+
+PROJECTS
+- Created a Java based data pipeline used by 192+ people.
+
+EDUCATION
+B.E. in Computer Science, Riverside College, 2020

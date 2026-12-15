@@ -1,0 +1,25 @@
+Name: Isha Thakur
+Email: isha.thakur82@example.com
+Phone: +91 9218955483
+Location: Indore
+
+PROFESSIONAL SUMMARY
+NLP Engineer with 7 years of experience in Python and related tools.
+
+SKILLS
+Python, NLP, PyTorch, Deep Learning, Pandas, Docker, Transformers, SQL, NLTK, Git
+
+EXPERIENCE
+NLP Engineer, Vertex Analytics (7 years)
+- Developed features using Pandas. Served 48+ users.
+- Created features using Docker. Automated 10+ weekly tasks.
+- Built features using Pandas. Served 21+ users.
+
+PROJECTS
+- Built a report with Docker and documented the results.
+
+EDUCATION
+B.E. in Computer Science, Greenfield University, 2012
+
+CERTIFICATIONS
+CompTIA Security+

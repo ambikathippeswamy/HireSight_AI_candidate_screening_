@@ -1,0 +1,20 @@
+Name: Suresh Saxena
+Email: suresh.saxena32@example.com
+Phone: +91 9193674562
+Location: Pune
+
+PROFESSIONAL SUMMARY
+Cybersecurity Analyst with 1 years of experience in Networking and related tools.
+
+SKILLS
+Networking, SIEM, Java
+
+INTERNSHIP
+Two-week workshop on computer basics.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Diploma in Computer Applications, Sample Polytechnic, 2024

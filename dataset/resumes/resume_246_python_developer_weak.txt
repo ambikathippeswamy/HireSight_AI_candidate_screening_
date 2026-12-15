@@ -1,0 +1,20 @@
+Name: Meera Kumar
+Email: meera.kumar246@example.com
+Phone: +91 9597699786
+Location: Chennai
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Python Developer opportunity. Keen to learn.
+
+SKILLS
+Git, Python, HTML
+
+INTERNSHIP
+Short training programme at a local centre.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+M.Tech in Computer Science, Riverside College, 2020

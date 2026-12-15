@@ -1,0 +1,26 @@
+Name: Tarun Murthy
+Email: tarun.murthy227@example.com
+Phone: +91 8670051531
+Location: Mysuru
+
+PROFESSIONAL SUMMARY
+QA Automation Engineer with 3 years of experience in Selenium and related tools.
+
+SKILLS
+Selenium, Python, Testing, Git, SQL, Java, Agile, Docker
+
+EXPERIENCE
+QA Automation Engineer, Quantix Digital (3 years)
+- Created features using Selenium. Cut processing time by 16%.
+- Implemented features using SQL. Improved performance by 30%.
+- Created features using Python. Reduced manual work by 39%.
+
+PROJECTS
+- Developed a Testing based prototype used by 207+ people.
+- Built a Selenium based mobile app used by 365+ people.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Hilltop College of Science, 2025
+
+CERTIFICATIONS
+Python for Everybody (Coursera)

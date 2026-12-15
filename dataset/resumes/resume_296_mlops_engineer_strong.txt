@@ -1,0 +1,24 @@
+Name: Ishaan Reddy
+Email: ishaan.reddy296@example.com
+Phone: +91 9594675340
+Location: Coimbatore
+
+PROFESSIONAL SUMMARY
+MLOps Engineer with 4 years of experience in Python and related tools.
+
+SKILLS
+Python, Docker, Kubernetes, MLflow, AWS, Terraform, Airflow, Prometheus
+
+EXPERIENCE
+MLOps Engineer, Orbit Cloud (4 years)
+- Built features using Kubernetes. Served 12+ users.
+- Designed features using AWS. Improved performance by 59%.
+- Designed features using MLflow. Served 17+ users.
+
+PROJECTS
+- Designed an end-to-end internal tool using MLflow and presented it to the team.
+- Designed a data pipeline with Python and documented the results.
+- Created a AWS based data pipeline used by 426+ people.
+
+EDUCATION
+M.Tech in Computer Science, Riverside College, 2019

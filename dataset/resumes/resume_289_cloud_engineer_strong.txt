@@ -1,0 +1,24 @@
+Name: Nandini Rao
+Email: nandini.rao289@example.com
+Phone: +91 7721153424
+Location: Hyderabad
+
+PROFESSIONAL SUMMARY
+Cloud Engineer with 6 years of experience in AWS and related tools.
+
+SKILLS
+AWS, Terraform, Linux, Docker, Python, Kubernetes, Bash, Git
+
+EXPERIENCE
+Cloud Engineer, Skyline Apps (6 years)
+- Designed features using Terraform. Improved performance by 28%.
+- Implemented features using Linux. Reduced manual work by 13%.
+
+PROJECTS
+- Designed a AWS based data pipeline used by 97+ people.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Sample University, 2017
+
+CERTIFICATIONS
+freeCodeCamp Responsive Web Design

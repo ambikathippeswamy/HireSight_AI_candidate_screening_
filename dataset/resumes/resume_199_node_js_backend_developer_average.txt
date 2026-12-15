@@ -1,0 +1,23 @@
+Name: Mohan Bhat
+Email: mohan.bhat199@example.com
+Phone: +91 8097282666
+Location: Noida
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Node.js Backend Developer opportunity. Keen to learn.
+
+SKILLS
+JavaScript, MongoDB, REST API, Docker, SQL, AWS
+
+INTERNSHIP
+Intern, Skyline Apps (6 months)
+- Implemented features using JavaScript. Automated 34+ weekly tasks.
+- Implemented features using REST API. Served 53+ users.
+- Designed features using REST API. Reduced manual work by 10%.
+
+PROJECTS
+- Designed a report with REST API and documented the results.
+- Designed a REST API based automation tool used by 238+ people.
+
+EDUCATION
+B.Tech in Information Technology, Riverside College, 2018

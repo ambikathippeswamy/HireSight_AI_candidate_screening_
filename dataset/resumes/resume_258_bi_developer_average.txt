@@ -1,0 +1,22 @@
+Name: Swati Pillai
+Email: swati.pillai258@example.com
+Phone: +91 7525423734
+Location: Noida
+
+PROFESSIONAL SUMMARY
+BI Developer with 4 years of experience in DAX and related tools.
+
+SKILLS
+DAX, Power BI, Data Modeling, Tableau
+
+EXPERIENCE
+BI Developer, Lumina Software (4 years)
+- Developed features using DAX. Cut processing time by 52%.
+- Created features using Power BI. Served 30+ users.
+
+PROJECTS
+- Built a Data Modeling based prototype used by 368+ people.
+- Built an end-to-end internal tool using Power BI and presented it to the team.
+
+EDUCATION
+Bachelor of Business Administration, Hilltop College of Science, 2019

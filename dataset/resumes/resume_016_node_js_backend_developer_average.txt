@@ -1,0 +1,24 @@
+Name: Pranav Bhat
+Email: pranav.bhat16@example.com
+Phone: +91 7933512458
+Location: Mysuru
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Node.js Backend Developer opportunity. Keen to learn.
+
+SKILLS
+MongoDB, Node.js, JavaScript, REST API, Redis, AWS
+
+INTERNSHIP
+Intern, Zenith Solutions (6 months)
+- Created features using JavaScript. Reduced manual work by 44%.
+- Designed features using JavaScript. Reduced manual work by 15%.
+
+PROJECTS
+- Built a REST API based prototype used by 320+ people.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Bright Valley Institute of Technology, 2020
+
+CERTIFICATIONS
+AWS Certified Cloud Practitioner

@@ -1,0 +1,25 @@
+Name: Naveen Pillai
+Email: naveen.pillai358@example.com
+Phone: +91 7238026130
+Location: Hyderabad
+
+PROFESSIONAL SUMMARY
+QA Automation Engineer with 3 years of experience in SQL and related tools.
+
+SKILLS
+SQL, Selenium, Testing, Git, Jenkins
+
+EXPERIENCE
+QA Automation Engineer, Quantix Digital (3 years)
+- Developed features using SQL. Served 23+ users.
+- Built features using Testing. Cut processing time by 43%.
+
+PROJECTS
+- Designed a SQL based prototype used by 493+ people.
+- Created a SQL based web application used by 205+ people.
+
+EDUCATION
+B.Sc in Computer Science, Riverside College, 2013
+
+CERTIFICATIONS
+freeCodeCamp Responsive Web Design

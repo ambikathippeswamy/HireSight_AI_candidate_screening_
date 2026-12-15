@@ -1,0 +1,20 @@
+Name: Pranav Srinivas
+Email: pranav.srinivas366@example.com
+Phone: +91 9328156235
+Location: Jaipur
+
+PROFESSIONAL SUMMARY
+Cybersecurity Analyst with 1 years of experience in SIEM and related tools.
+
+SKILLS
+SIEM, MS Office
+
+INTERNSHIP
+Short training programme at a local centre.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+B.Sc in Computer Science, Lakeview College of Engineering, 2023

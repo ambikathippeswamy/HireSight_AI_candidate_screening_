@@ -1,0 +1,25 @@
+Name: Vikram Bhat
+Email: vikram.bhat347@example.com
+Phone: +91 9201173465
+Location: Hyderabad
+
+PROFESSIONAL SUMMARY
+Cloud Engineer with 2 years of experience in Python and related tools.
+
+SKILLS
+Python, Terraform, Docker, Linux, Ansible, Kubernetes, Bash
+
+EXPERIENCE
+Cloud Engineer, Lumina Software (2 years)
+- Created features using Docker. Cut processing time by 38%.
+- Created features using Docker. Reduced manual work by 55%.
+- Created features using Terraform. Served 33+ users.
+
+PROJECTS
+- Implemented a mobile app with Docker and documented the results.
+
+EDUCATION
+B.Tech in Information Technology, Greenfield University, 2013
+
+CERTIFICATIONS
+Certified Kubernetes Administrator (CKA)

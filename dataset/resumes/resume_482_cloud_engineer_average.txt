@@ -1,0 +1,24 @@
+Name: Rohit Jain
+Email: rohit.jain482@example.com
+Phone: +91 8002313740
+Location: Mumbai
+
+PROFESSIONAL SUMMARY
+Cloud Engineer with 2 years of experience in Docker and related tools.
+
+SKILLS
+Docker, Terraform, Linux, AWS, Kubernetes, Ansible
+
+EXPERIENCE
+Cloud Engineer, Lumina Software (2 years)
+- Created features using Docker. Automated 35+ weekly tasks.
+- Implemented features using Docker. Cut processing time by 32%.
+
+PROJECTS
+- Created a AWS based automation tool used by 486+ people.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Riverside College, 2017
+
+CERTIFICATIONS
+Microsoft PL-300

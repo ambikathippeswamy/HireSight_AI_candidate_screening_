@@ -1,0 +1,26 @@
+Name: Neha Raman
+Email: neha.raman277@example.com
+Phone: +91 9453371974
+Location: Chandigarh
+
+PROFESSIONAL SUMMARY
+Cybersecurity Analyst with 1 years of experience in Linux and related tools.
+
+SKILLS
+Linux, Networking, Security, SIEM, Splunk
+
+EXPERIENCE
+Cybersecurity Analyst, Skyline Apps (1 years)
+- Designed features using Security. Improved performance by 10%.
+- Created features using Security. Reduced manual work by 58%.
+- Built features using Linux. Reduced manual work by 17%.
+
+PROJECTS
+- Designed a Linux based dashboard used by 479+ people.
+- Created an end-to-end report using Linux and presented it to the team.
+
+EDUCATION
+Bachelor of Engineering in Electronics and Communication, Greenfield University, 2015
+
+CERTIFICATIONS
+Python for Everybody (Coursera)

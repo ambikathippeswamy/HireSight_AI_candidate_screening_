@@ -1,0 +1,23 @@
+Name: Anjali Kamath
+Email: anjali.kamath420@example.com
+Phone: +91 7679722119
+Location: Hyderabad
+
+PROFESSIONAL SUMMARY
+Machine Learning Engineer with 2 years of experience in Scikit-learn and related tools.
+
+SKILLS
+Scikit-learn, NumPy, Machine Learning, Python, Jupyter
+
+EXPERIENCE
+Machine Learning Engineer, Aurora Infotech (2 years)
+- Designed features using Machine Learning. Automated 33+ weekly tasks.
+- Designed features using Python. Served 23+ users.
+- Developed features using Machine Learning. Cut processing time by 20%.
+
+PROJECTS
+- Designed a Scikit-learn based data pipeline used by 371+ people.
+- Developed an end-to-end web application using NumPy and presented it to the team.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Riverside College, 2020

@@ -1,0 +1,20 @@
+Name: Yash Kamath
+Email: yash.kamath174@example.com
+Phone: +91 7977215565
+Location: Ahmedabad
+
+PROFESSIONAL SUMMARY
+Node.js Backend Developer with 1 years of experience in MongoDB and related tools.
+
+SKILLS
+MongoDB, HTML, Java
+
+INTERNSHIP
+Two-week workshop on computer basics.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Diploma in Computer Applications, City Training Centre, 2023

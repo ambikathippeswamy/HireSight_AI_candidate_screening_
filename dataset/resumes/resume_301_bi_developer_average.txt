@@ -1,0 +1,22 @@
+Name: Suresh Srinivas
+Email: suresh.srinivas301@example.com
+Phone: +91 7734638382
+Location: Ahmedabad
+
+PROFESSIONAL SUMMARY
+BI Developer with 1 years of experience in Power BI and related tools.
+
+SKILLS
+Power BI, Data Modeling, Excel, Communication, SSIS, Python
+
+EXPERIENCE
+BI Developer, Brightwave Systems (1 years)
+- Created features using Data Modeling. Served 44+ users.
+- Developed features using Power BI. Automated 17+ weekly tasks.
+
+PROJECTS
+- Designed an end-to-end data pipeline using Data Modeling and presented it to the team.
+- Built a Data Modeling based mobile app used by 359+ people.
+
+EDUCATION
+B.Tech in Information Technology, Greenfield University, 2019

@@ -1,0 +1,24 @@
+Name: Dinesh Singh
+Email: dinesh.singh107@example.com
+Phone: +91 8793465211
+Location: Kochi
+
+PROFESSIONAL SUMMARY
+Data Analyst with 1 years of experience in SQL and related tools.
+
+SKILLS
+SQL, Data Analysis, Power BI, Python, Matplotlib, Google Sheets
+
+EXPERIENCE
+Data Analyst, Orbit Cloud (1 years)
+- Developed features using Data Analysis. Cut processing time by 27%.
+- Developed features using SQL. Automated 51+ weekly tasks.
+
+PROJECTS
+- Developed an end-to-end automation tool using Data Analysis and presented it to the team.
+
+EDUCATION
+Master of Business Administration (MBA), Bright Valley Institute of Technology, 2023
+
+CERTIFICATIONS
+Python for Everybody (Coursera)

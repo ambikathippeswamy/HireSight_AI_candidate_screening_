@@ -1,0 +1,20 @@
+Name: Tanvi Iyer
+Email: tanvi.iyer49@example.com
+Phone: +91 8692876623
+Location: Jaipur
+
+PROFESSIONAL SUMMARY
+Full Stack Developer with 1 years of experience in Node.js and related tools.
+
+SKILLS
+Node.js, Git, HTML, Teamwork
+
+INTERNSHIP
+Two-week workshop on computer basics.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Diploma in Computer Applications, City Training Centre, 2020

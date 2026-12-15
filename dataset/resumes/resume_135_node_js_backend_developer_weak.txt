@@ -1,0 +1,20 @@
+Name: Pooja Banerjee
+Email: pooja.banerjee135@example.com
+Phone: +91 9453040718
+Location: Mumbai
+
+PROFESSIONAL SUMMARY
+Node.js Backend Developer with 1 years of experience in MongoDB and related tools.
+
+SKILLS
+MongoDB, Communication, Teamwork
+
+INTERNSHIP
+Two-week workshop on computer basics.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+B.E. in Computer Science, Sample University, 2020

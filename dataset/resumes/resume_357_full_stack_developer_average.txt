@@ -1,0 +1,23 @@
+Name: Tarun Singh
+Email: tarun.singh357@example.com
+Phone: +91 9866566811
+Location: Chandigarh
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Full Stack Developer opportunity. Keen to learn.
+
+SKILLS
+Git, React, Node.js, HTML, JavaScript, CSS, Redux
+
+INTERNSHIP
+Intern, Vertex Analytics (6 months)
+- Designed features using Node.js. Cut processing time by 12%.
+- Created features using JavaScript. Served 49+ users.
+- Built features using HTML. Improved performance by 24%.
+
+PROJECTS
+- Designed a web application with React and documented the results.
+- Built an end-to-end dashboard using Node.js and presented it to the team.
+
+EDUCATION
+M.Tech in Computer Science, Bright Valley Institute of Technology, 2015

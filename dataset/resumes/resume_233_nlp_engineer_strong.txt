@@ -1,0 +1,27 @@
+Name: Neha Kaur
+Email: neha.kaur233@example.com
+Phone: +91 7391580358
+Location: Jaipur
+
+PROFESSIONAL SUMMARY
+NLP Engineer with 4 years of experience in Python and related tools.
+
+SKILLS
+Python, NLP, PyTorch, Deep Learning, Pandas, Docker, Git, SQL, Transformers, spaCy
+
+EXPERIENCE
+NLP Engineer, Skyline Apps (4 years)
+- Designed features using Pandas. Automated 18+ weekly tasks.
+- Developed features using Pandas. Reduced manual work by 21%.
+- Implemented features using Pandas. Served 23+ users.
+
+PROJECTS
+- Implemented a Docker based internal tool used by 309+ people.
+- Created a Python based automation tool used by 20+ people.
+- Designed an end-to-end mobile app using NLP and presented it to the team.
+
+EDUCATION
+M.Tech in Computer Science, Hilltop College of Science, 2021
+
+CERTIFICATIONS
+AWS Certified Cloud Practitioner

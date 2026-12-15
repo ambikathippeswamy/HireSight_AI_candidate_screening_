@@ -1,0 +1,22 @@
+Name: Amrita Tiwari
+Email: amrita.tiwari247@example.com
+Phone: +91 8899224109
+Location: Mumbai
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Data Analyst opportunity. Keen to learn.
+
+SKILLS
+Power BI, Excel, Data Analysis, Pandas, Matplotlib, Statistics, Tableau
+
+INTERNSHIP
+Intern, Nimbus Labs (6 months)
+- Designed features using Power BI. Served 37+ users.
+- Built features using Excel. Automated 55+ weekly tasks.
+- Built features using Excel. Served 49+ users.
+
+PROJECTS
+- Built an end-to-end dashboard using Power BI and presented it to the team.
+
+EDUCATION
+B.E. in Computer Science, Greenfield University, 2025

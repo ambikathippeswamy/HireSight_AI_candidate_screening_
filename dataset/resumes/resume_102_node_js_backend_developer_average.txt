@@ -1,0 +1,21 @@
+Name: Deepa Hosur
+Email: deepa.hosur102@example.com
+Phone: +91 9942159410
+Location: Kolkata
+
+PROFESSIONAL SUMMARY
+Node.js Backend Developer with 4 years of experience in Node.js and related tools.
+
+SKILLS
+Node.js, MongoDB, Express, REST API, Docker
+
+EXPERIENCE
+Node.js Backend Developer, Helix Data (4 years)
+- Built features using MongoDB. Improved performance by 42%.
+- Implemented features using REST API. Cut processing time by 13%.
+
+PROJECTS
+- Designed an end-to-end web application using MongoDB and presented it to the team.
+
+EDUCATION
+Bachelor of Engineering in Electronics and Communication, Lakeview College of Engineering, 2024

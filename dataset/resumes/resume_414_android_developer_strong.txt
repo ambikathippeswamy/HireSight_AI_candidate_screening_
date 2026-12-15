@@ -1,0 +1,21 @@
+Name: Ritu Desai
+Email: ritu.desai414@example.com
+Phone: +91 7004255362
+Location: Pune
+
+PROFESSIONAL SUMMARY
+Android Developer with 6 years of experience in Kotlin and related tools.
+
+SKILLS
+Kotlin, Java, Android, REST API, Git, Retrofit, Firebase, MVVM
+
+EXPERIENCE
+Android Developer, Vertex Analytics (6 years)
+- Created features using REST API. Served 44+ users.
+- Implemented features using Kotlin. Improved performance by 17%.
+
+PROJECTS
+- Created a REST API based data pipeline used by 481+ people.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Bright Valley Institute of Technology, 2025

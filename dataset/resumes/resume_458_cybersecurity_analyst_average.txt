@@ -1,0 +1,22 @@
+Name: Bhavana Patel
+Email: bhavana.patel458@example.com
+Phone: +91 7983817745
+Location: Kolkata
+
+PROFESSIONAL SUMMARY
+Cybersecurity Analyst with 4 years of experience in Security and related tools.
+
+SKILLS
+Security, SIEM, Linux, Python, Wireshark, Nmap
+
+EXPERIENCE
+Cybersecurity Analyst, Pinnacle Technologies (4 years)
+- Created features using Python. Improved performance by 52%.
+- Implemented features using Python. Reduced manual work by 31%.
+
+PROJECTS
+- Built an end-to-end automation tool using Linux and presented it to the team.
+- Created a Security based automation tool used by 344+ people.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Greenfield University, 2012

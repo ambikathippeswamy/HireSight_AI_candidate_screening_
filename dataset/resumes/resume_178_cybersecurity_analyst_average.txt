@@ -1,0 +1,21 @@
+Name: Naveen Yadav
+Email: naveen.yadav178@example.com
+Phone: +91 8541812910
+Location: Mumbai
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Cybersecurity Analyst opportunity. Keen to learn.
+
+SKILLS
+Linux, Networking, Python, Bash
+
+INTERNSHIP
+Intern, Helix Data (6 months)
+- Built features using Python. Cut processing time by 25%.
+- Built features using Linux. Cut processing time by 53%.
+
+PROJECTS
+- Implemented a web application with Networking and documented the results.
+
+EDUCATION
+M.Tech in Computer Science, Sample University, 2017

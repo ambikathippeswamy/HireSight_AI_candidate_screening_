@@ -1,0 +1,25 @@
+Name: Tarun Bhat
+Email: tarun.bhat490@example.com
+Phone: +91 8161634894
+Location: Hyderabad
+
+PROFESSIONAL SUMMARY
+Cloud Engineer with 2 years of experience in AWS and related tools.
+
+SKILLS
+AWS, Docker, Linux, Kubernetes, Ansible, Networking
+
+EXPERIENCE
+Cloud Engineer, Quantix Digital (2 years)
+- Developed features using Linux. Improved performance by 30%.
+- Designed features using Linux. Automated 37+ weekly tasks.
+- Created features using Docker. Served 12+ users.
+
+PROJECTS
+- Designed a Docker based web application used by 247+ people.
+
+EDUCATION
+M.Tech in Computer Science, Lakeview College of Engineering, 2015
+
+CERTIFICATIONS
+AWS Certified Cloud Practitioner

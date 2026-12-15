@@ -1,0 +1,22 @@
+Name: Tanvi Agarwal
+Email: tanvi.agarwal200@example.com
+Phone: +91 7962238423
+Location: Jaipur
+
+PROFESSIONAL SUMMARY
+Python Developer with 1 years of experience in Git and related tools.
+
+SKILLS
+Git, REST API, Python, Django
+
+EXPERIENCE
+Python Developer, Vertex Analytics (1 years)
+- Designed features using REST API. Reduced manual work by 58%.
+- Created features using REST API. Automated 51+ weekly tasks.
+- Developed features using Python. Cut processing time by 13%.
+
+PROJECTS
+- Designed a web application with Python and documented the results.
+
+EDUCATION
+B.Sc in Computer Science, Sample University, 2024

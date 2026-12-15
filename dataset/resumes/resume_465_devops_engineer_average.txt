@@ -1,0 +1,22 @@
+Name: Vidya Agarwal
+Email: vidya.agarwal465@example.com
+Phone: +91 9368886272
+Location: Coimbatore
+
+PROFESSIONAL SUMMARY
+DevOps Engineer with 4 years of experience in Kubernetes and related tools.
+
+SKILLS
+Kubernetes, Docker, Terraform, Git, Linux, Ansible
+
+EXPERIENCE
+DevOps Engineer, Aurora Infotech (4 years)
+- Developed features using Git. Served 21+ users.
+- Created features using Docker. Automated 46+ weekly tasks.
+- Developed features using Terraform. Served 51+ users.
+
+PROJECTS
+- Created a Terraform based web application used by 156+ people.
+
+EDUCATION
+B.Sc in Computer Science, Lakeview College of Engineering, 2025

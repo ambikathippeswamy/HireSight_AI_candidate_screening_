@@ -1,0 +1,22 @@
+Name: Divya Banerjee
+Email: divya.banerjee304@example.com
+Phone: +91 9314762385
+Location: Jaipur
+
+PROFESSIONAL SUMMARY
+Android Developer with 3 years of experience in Android and related tools.
+
+SKILLS
+Android, Git, Java, Firebase, Retrofit
+
+EXPERIENCE
+Android Developer, Pinnacle Technologies (3 years)
+- Built features using Git. Reduced manual work by 15%.
+- Implemented features using Android. Served 18+ users.
+- Created features using Git. Reduced manual work by 50%.
+
+PROJECTS
+- Created an end-to-end automation tool using Android and presented it to the team.
+
+EDUCATION
+M.Tech in Computer Science, Greenfield University, 2021

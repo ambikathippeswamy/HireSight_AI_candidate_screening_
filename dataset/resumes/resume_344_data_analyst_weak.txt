@@ -1,0 +1,20 @@
+Name: Bhavana Nair
+Email: bhavana.nair344@example.com
+Phone: +91 8605366514
+Location: Mumbai
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Data Analyst opportunity. Keen to learn.
+
+SKILLS
+Data Analysis, Pandas, Teamwork, HTML
+
+INTERNSHIP
+Two-week workshop on computer basics.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Diploma in Computer Applications, City Training Centre, 2022

@@ -1,0 +1,22 @@
+Name: Lokesh Naidu
+Email: lokesh.naidu363@example.com
+Phone: +91 8606180213
+Location: Chennai
+
+PROFESSIONAL SUMMARY
+Python Developer with 1 years of experience in SQL and related tools.
+
+SKILLS
+SQL, Flask, REST API, MySQL, Docker, HTML
+
+EXPERIENCE
+Python Developer, Brightwave Systems (1 years)
+- Built features using Flask. Reduced manual work by 22%.
+- Designed features using Flask. Improved performance by 21%.
+- Built features using REST API. Reduced manual work by 40%.
+
+PROJECTS
+- Built an end-to-end internal tool using SQL and presented it to the team.
+
+EDUCATION
+Bachelor of Engineering in Electronics and Communication, Lakeview College of Engineering, 2018

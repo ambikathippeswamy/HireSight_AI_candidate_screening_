@@ -1,0 +1,25 @@
+Name: Riya Naidu
+Email: riya.naidu409@example.com
+Phone: +91 7658157874
+Location: Pune
+
+PROFESSIONAL SUMMARY
+NLP Engineer with 1 years of experience in Docker and related tools.
+
+SKILLS
+Docker, Deep Learning, PyTorch, SQL, spaCy, NLTK
+
+EXPERIENCE
+NLP Engineer, Brightwave Systems (1 years)
+- Implemented features using PyTorch. Automated 18+ weekly tasks.
+- Implemented features using Docker. Cut processing time by 27%.
+- Developed features using PyTorch. Served 55+ users.
+
+PROJECTS
+- Designed a mobile app with Deep Learning and documented the results.
+
+EDUCATION
+B.Tech in Information Technology, Hilltop College of Science, 2018
+
+CERTIFICATIONS
+Google Data Analytics Certificate

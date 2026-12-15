@@ -1,0 +1,22 @@
+Name: Vikram Mehta
+Email: vikram.mehta346@example.com
+Phone: +91 9010660792
+Location: Noida
+
+PROFESSIONAL SUMMARY
+Android Developer with 4 years of experience in Kotlin and related tools.
+
+SKILLS
+Kotlin, Java, Android, REST API, Git, Firebase, Jetpack Compose, MVVM, SQLite
+
+EXPERIENCE
+Android Developer, Nimbus Labs (4 years)
+- Created features using Git. Cut processing time by 45%.
+- Created features using Kotlin. Automated 21+ weekly tasks.
+- Built features using REST API. Reduced manual work by 13%.
+
+PROJECTS
+- Built a Android based report used by 422+ people.
+
+EDUCATION
+M.Tech in Computer Science, Lakeview College of Engineering, 2014

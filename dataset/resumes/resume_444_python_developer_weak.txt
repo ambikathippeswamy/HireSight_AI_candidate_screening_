@@ -1,0 +1,20 @@
+Name: Ritu Sinha
+Email: ritu.sinha444@example.com
+Phone: +91 9170052263
+Location: Hyderabad
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Python Developer opportunity. Keen to learn.
+
+SKILLS
+REST API, Python, Communication
+
+INTERNSHIP
+Two-week workshop on computer basics.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Northstar University, 2020

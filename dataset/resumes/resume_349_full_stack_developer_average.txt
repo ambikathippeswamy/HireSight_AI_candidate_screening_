@@ -1,0 +1,25 @@
+Name: Chaitra Reddy
+Email: chaitra.reddy349@example.com
+Phone: +91 8896589261
+Location: Indore
+
+PROFESSIONAL SUMMARY
+Full Stack Developer with 1 years of experience in MongoDB and related tools.
+
+SKILLS
+MongoDB, JavaScript, Node.js, React, Express, SQL, Redux
+
+EXPERIENCE
+Full Stack Developer, Zenith Solutions (1 years)
+- Built features using JavaScript. Served 44+ users.
+- Created features using Node.js. Improved performance by 60%.
+- Built features using MongoDB. Cut processing time by 35%.
+
+PROJECTS
+- Developed an end-to-end automation tool using Node.js and presented it to the team.
+
+EDUCATION
+B.Sc in Computer Science, Bright Valley Institute of Technology, 2016
+
+CERTIFICATIONS
+Microsoft PL-300

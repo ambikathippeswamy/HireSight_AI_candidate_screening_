@@ -1,0 +1,24 @@
+Name: Isha Tiwari
+Email: isha.tiwari253@example.com
+Phone: +91 8820711094
+Location: Hyderabad
+
+PROFESSIONAL SUMMARY
+Machine Learning Engineer with 2 years of experience in NumPy and related tools.
+
+SKILLS
+NumPy, Machine Learning, Python, Deep Learning, Docker, SQL
+
+EXPERIENCE
+Machine Learning Engineer, Quantix Digital (2 years)
+- Implemented features using Deep Learning. Reduced manual work by 48%.
+- Implemented features using Machine Learning. Cut processing time by 30%.
+
+PROJECTS
+- Designed a NumPy based data pipeline used by 24+ people.
+
+EDUCATION
+B.Tech in Information Technology, Hilltop College of Science, 2015
+
+CERTIFICATIONS
+Google Data Analytics Certificate

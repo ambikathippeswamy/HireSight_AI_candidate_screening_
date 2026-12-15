@@ -1,0 +1,24 @@
+Name: Naveen Joshi
+Email: naveen.joshi147@example.com
+Phone: +91 8828097392
+Location: Ahmedabad
+
+PROFESSIONAL SUMMARY
+QA Automation Engineer with 4 years of experience in Selenium and related tools.
+
+SKILLS
+Selenium, Python, Testing, Git, SQL, Agile, Jenkins, Postman
+
+EXPERIENCE
+QA Automation Engineer, Quantix Digital (4 years)
+- Developed features using Testing. Cut processing time by 28%.
+- Created features using Python. Automated 34+ weekly tasks.
+- Designed features using Git. Automated 56+ weekly tasks.
+
+PROJECTS
+- Implemented an end-to-end prototype using Testing and presented it to the team.
+- Built an end-to-end web application using Selenium and presented it to the team.
+- Designed an end-to-end dashboard using SQL and presented it to the team.
+
+EDUCATION
+B.Tech in Information Technology, Bright Valley Institute of Technology, 2023

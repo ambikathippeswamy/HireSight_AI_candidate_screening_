@@ -1,0 +1,21 @@
+Name: Tarun Sharma
+Email: tarun.sharma388@example.com
+Phone: +91 9942615206
+Location: Gurugram
+
+PROFESSIONAL SUMMARY
+Node.js Backend Developer with 2 years of experience in Node.js and related tools.
+
+SKILLS
+Node.js, Express, MongoDB, REST API, JavaScript, TypeScript, AWS
+
+EXPERIENCE
+Node.js Backend Developer, Vertex Analytics (2 years)
+- Implemented features using JavaScript. Served 39+ users.
+- Developed features using Express. Improved performance by 22%.
+
+PROJECTS
+- Built an end-to-end data pipeline using Node.js and presented it to the team.
+
+EDUCATION
+B.E. in Computer Science, Bright Valley Institute of Technology, 2019

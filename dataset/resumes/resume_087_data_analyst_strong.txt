@@ -1,0 +1,26 @@
+Name: Shruti Kaur
+Email: shruti.kaur87@example.com
+Phone: +91 9521630341
+Location: Kochi
+
+PROFESSIONAL SUMMARY
+Data Analyst with 2 years of experience in Python and related tools.
+
+SKILLS
+Python, SQL, Excel, Power BI, Data Analysis, Pandas, Statistics, Google Sheets
+
+EXPERIENCE
+Data Analyst, Lumina Software (2 years)
+- Developed features using Pandas. Improved performance by 21%.
+- Designed features using Excel. Served 47+ users.
+
+PROJECTS
+- Created an end-to-end automation tool using Excel and presented it to the team.
+- Designed a prototype with Python and documented the results.
+- Developed a Python based dashboard used by 197+ people.
+
+EDUCATION
+Bachelor of Commerce, Greenfield University, 2021
+
+CERTIFICATIONS
+Python for Everybody (Coursera)

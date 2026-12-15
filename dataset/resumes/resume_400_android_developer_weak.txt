@@ -1,0 +1,20 @@
+Name: Pooja Verma
+Email: pooja.verma400@example.com
+Phone: +91 9255085650
+Location: Pune
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Android Developer opportunity. Keen to learn.
+
+SKILLS
+Kotlin, HTML, Java
+
+INTERNSHIP
+Two-week workshop on computer basics.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Diploma in Computer Applications, Sample Polytechnic, 2021

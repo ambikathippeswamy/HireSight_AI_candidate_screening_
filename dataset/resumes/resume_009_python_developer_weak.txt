@@ -1,0 +1,20 @@
+Name: Dinesh Murthy
+Email: dinesh.murthy9@example.com
+Phone: +91 7897154019
+Location: Mumbai
+
+PROFESSIONAL SUMMARY
+Python Developer with 1 years of experience in SQL and related tools.
+
+SKILLS
+SQL, Teamwork
+
+INTERNSHIP
+Short training programme at a local centre.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Lakeview College of Engineering, 2022

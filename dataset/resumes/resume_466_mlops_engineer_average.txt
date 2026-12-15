@@ -1,0 +1,26 @@
+Name: Priya Raman
+Email: priya.raman466@example.com
+Phone: +91 9721354933
+Location: Chandigarh
+
+PROFESSIONAL SUMMARY
+MLOps Engineer with 5 years of experience in AWS and related tools.
+
+SKILLS
+AWS, Kubernetes, Python, MLflow, Airflow
+
+EXPERIENCE
+MLOps Engineer, Aurora Infotech (5 years)
+- Created features using Kubernetes. Reduced manual work by 25%.
+- Created features using Kubernetes. Reduced manual work by 60%.
+- Created features using AWS. Automated 32+ weekly tasks.
+
+PROJECTS
+- Created an end-to-end data pipeline using Python and presented it to the team.
+- Developed a Kubernetes based mobile app used by 493+ people.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Hilltop College of Science, 2025
+
+CERTIFICATIONS
+CompTIA Security+

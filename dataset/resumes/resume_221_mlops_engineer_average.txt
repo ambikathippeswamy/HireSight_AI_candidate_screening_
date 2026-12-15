@@ -1,0 +1,22 @@
+Name: Nandini Patel
+Email: nandini.patel221@example.com
+Phone: +91 7934058580
+Location: Gurugram
+
+PROFESSIONAL SUMMARY
+MLOps Engineer with 1 years of experience in Docker and related tools.
+
+SKILLS
+Docker, Python, Kubernetes, Terraform, Jenkins
+
+EXPERIENCE
+MLOps Engineer, Helix Data (1 years)
+- Implemented features using Docker. Reduced manual work by 43%.
+- Created features using Python. Automated 36+ weekly tasks.
+- Developed features using Python. Served 31+ users.
+
+PROJECTS
+- Developed a Docker based mobile app used by 174+ people.
+
+EDUCATION
+B.Sc in Computer Science, Lakeview College of Engineering, 2023

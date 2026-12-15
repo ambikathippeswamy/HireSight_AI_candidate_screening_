@@ -1,0 +1,22 @@
+Name: Swati Thakur
+Email: swati.thakur112@example.com
+Phone: +91 9404897795
+Location: Bengaluru
+
+PROFESSIONAL SUMMARY
+Professional moving into Cloud Engineer roles after a career in operations. Learning Terraform.
+
+SKILLS
+Terraform, Communication, Excel, Project management
+
+INTERNSHIP
+Intern, Cobalt Networks (6 months)
+- Created features using Terraform. Automated 41+ weekly tasks.
+- Implemented features using Terraform. Improved performance by 12%.
+
+PROJECTS
+- Designed a dashboard with Terraform and documented the results.
+- Created a Terraform based dashboard used by 471+ people.
+
+EDUCATION
+M.Tech in Computer Science, Lakeview College of Engineering, 2024

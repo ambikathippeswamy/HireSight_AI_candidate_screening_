@@ -1,0 +1,22 @@
+Name: Mohan Banerjee
+Email: mohan.banerjee63@example.com
+Phone: +91 8038778522
+Location: Mumbai
+
+PROFESSIONAL SUMMARY
+MLOps Engineer with 3 years of experience in Python and related tools.
+
+SKILLS
+Python, Docker, Kubernetes, MLflow, AWS, Airflow, Linux, Git
+
+EXPERIENCE
+MLOps Engineer, Cobalt Networks (3 years)
+- Designed features using Kubernetes. Automated 24+ weekly tasks.
+- Implemented features using AWS. Reduced manual work by 59%.
+
+PROJECTS
+- Designed an end-to-end prototype using MLflow and presented it to the team.
+- Implemented an end-to-end data pipeline using AWS and presented it to the team.
+
+EDUCATION
+M.Tech in Computer Science, Sample University, 2024

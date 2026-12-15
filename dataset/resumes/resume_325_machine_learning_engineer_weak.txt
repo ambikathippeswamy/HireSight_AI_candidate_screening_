@@ -1,0 +1,20 @@
+Name: Nandini Saxena
+Email: nandini.saxena325@example.com
+Phone: +91 7419655172
+Location: Hyderabad
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Machine Learning Engineer opportunity. Keen to learn.
+
+SKILLS
+Python, NumPy, Communication, Teamwork
+
+INTERNSHIP
+Short training programme at a local centre.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Master of Computer Applications (MCA), Greenfield University, 2019

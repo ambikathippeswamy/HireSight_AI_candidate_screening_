@@ -1,0 +1,22 @@
+Name: Aditya Rangan
+Email: aditya.rangan110@example.com
+Phone: +91 9139230467
+Location: Delhi
+
+PROFESSIONAL SUMMARY
+Full Stack Developer with 5 years of experience in JavaScript and related tools.
+
+SKILLS
+JavaScript, React, Node.js, MongoDB, HTML, CSS, Git, REST API, Express
+
+EXPERIENCE
+Full Stack Developer, Zenith Solutions (5 years)
+- Built features using React. Served 15+ users.
+- Built features using HTML. Reduced manual work by 19%.
+- Implemented features using React. Reduced manual work by 43%.
+
+PROJECTS
+- Developed a Node.js based web application used by 267+ people.
+
+EDUCATION
+M.Tech in Computer Science, Lakeview College of Engineering, 2020

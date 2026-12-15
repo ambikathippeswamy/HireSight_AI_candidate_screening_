@@ -1,0 +1,26 @@
+Name: Bhavana Kulkarni
+Email: bhavana.kulkarni39@example.com
+Phone: +91 7705549372
+Location: Hyderabad
+
+PROFESSIONAL SUMMARY
+Python Developer with 5 years of experience in Python and related tools.
+
+SKILLS
+Python, Flask, SQL, Git, REST API, MySQL, Docker
+
+EXPERIENCE
+Python Developer, Lumina Software (5 years)
+- Implemented features using Flask. Improved performance by 32%.
+- Designed features using SQL. Automated 21+ weekly tasks.
+- Created features using Git. Reduced manual work by 33%.
+
+PROJECTS
+- Developed a data pipeline with SQL and documented the results.
+- Designed a SQL based dashboard used by 363+ people.
+
+EDUCATION
+B.Sc in Computer Science, Greenfield University, 2020
+
+CERTIFICATIONS
+Microsoft PL-300

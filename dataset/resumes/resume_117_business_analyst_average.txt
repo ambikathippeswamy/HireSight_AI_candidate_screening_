@@ -1,0 +1,22 @@
+Name: Madhuri Gupta
+Email: madhuri.gupta117@example.com
+Phone: +91 8370013235
+Location: Gurugram
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Business Analyst opportunity. Keen to learn.
+
+SKILLS
+SQL, Communication, Requirements Gathering, Power BI, Python, Tableau, Agile
+
+INTERNSHIP
+Intern, Aurora Infotech (6 months)
+- Implemented features using Requirements Gathering. Cut processing time by 45%.
+- Built features using SQL. Served 24+ users.
+
+PROJECTS
+- Created a Power BI based internal tool used by 500+ people.
+- Built an end-to-end internal tool using SQL and presented it to the team.
+
+EDUCATION
+B.E. in Computer Science, Bright Valley Institute of Technology, 2013

@@ -1,0 +1,22 @@
+Name: Meera Banerjee
+Email: meera.banerjee105@example.com
+Phone: +91 9791489111
+Location: Coimbatore
+
+PROFESSIONAL SUMMARY
+Business Analyst with 3 years of experience in Excel and related tools.
+
+SKILLS
+Excel, Power BI, Communication, Python, Agile, Jira
+
+EXPERIENCE
+Business Analyst, Cobalt Networks (3 years)
+- Developed features using Communication. Cut processing time by 21%.
+- Implemented features using Excel. Served 25+ users.
+
+PROJECTS
+- Implemented an end-to-end internal tool using Excel and presented it to the team.
+- Built a data pipeline with Power BI and documented the results.
+
+EDUCATION
+Bachelor of Science in Statistics, Greenfield University, 2013

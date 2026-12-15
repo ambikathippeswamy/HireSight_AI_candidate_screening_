@@ -1,0 +1,23 @@
+Name: Nikhil Sharma
+Email: nikhil.sharma371@example.com
+Phone: +91 9779366950
+Location: Mumbai
+
+PROFESSIONAL SUMMARY
+BI Developer with 3 years of experience in DAX and related tools.
+
+SKILLS
+DAX, Data Modeling, Excel, SSIS
+
+EXPERIENCE
+BI Developer, Zenith Solutions (3 years)
+- Developed features using Excel. Cut processing time by 56%.
+- Created features using Excel. Improved performance by 34%.
+- Developed features using Data Modeling. Cut processing time by 17%.
+
+PROJECTS
+- Implemented a web application with Data Modeling and documented the results.
+- Implemented a Excel based automation tool used by 147+ people.
+
+EDUCATION
+B.Tech in Information Technology, Lakeview College of Engineering, 2013

@@ -1,0 +1,25 @@
+Name: Rohan Verma
+Email: rohan.verma472@example.com
+Phone: +91 9272468435
+Location: Ahmedabad
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Android Developer opportunity. Keen to learn.
+
+SKILLS
+Java, REST API, Kotlin, MVVM, Jetpack Compose
+
+INTERNSHIP
+Intern, Aurora Infotech (6 months)
+- Implemented features using REST API. Improved performance by 12%.
+- Implemented features using Java. Cut processing time by 33%.
+
+PROJECTS
+- Designed a Java based dashboard used by 392+ people.
+- Created a REST API based mobile app used by 211+ people.
+
+EDUCATION
+Master of Computer Applications (MCA), Greenfield University, 2018
+
+CERTIFICATIONS
+freeCodeCamp Responsive Web Design

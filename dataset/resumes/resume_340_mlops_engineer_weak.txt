@@ -1,0 +1,20 @@
+Name: Madhuri Murthy
+Email: madhuri.murthy340@example.com
+Phone: +91 8874234582
+Location: Noida
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level MLOps Engineer opportunity. Keen to learn.
+
+SKILLS
+Python, MLflow, MS Office, Java
+
+INTERNSHIP
+Short training programme at a local centre.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Master of Computer Applications (MCA), Sample University, 2014

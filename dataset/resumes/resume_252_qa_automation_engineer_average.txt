@@ -1,0 +1,22 @@
+Name: Tarun Chandra
+Email: tarun.chandra252@example.com
+Phone: +91 9858192972
+Location: Gurugram
+
+PROFESSIONAL SUMMARY
+QA Automation Engineer with 4 years of experience in Testing and related tools.
+
+SKILLS
+Testing, Python, Git, Agile
+
+EXPERIENCE
+QA Automation Engineer, Helix Data (4 years)
+- Built features using Git. Improved performance by 42%.
+- Developed features using Python. Reduced manual work by 60%.
+
+PROJECTS
+- Designed a internal tool with Testing and documented the results.
+- Implemented a dashboard with Testing and documented the results.
+
+EDUCATION
+Master of Computer Applications (MCA), Northstar University, 2020

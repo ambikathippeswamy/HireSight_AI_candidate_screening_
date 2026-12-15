@@ -1,0 +1,24 @@
+Name: Suresh Acharya
+Email: suresh.acharya76@example.com
+Phone: +91 8583872498
+Location: Chandigarh
+
+PROFESSIONAL SUMMARY
+Business Analyst with 2 years of experience in Communication and related tools.
+
+SKILLS
+Communication, Power BI, Requirements Gathering, Excel, Agile
+
+EXPERIENCE
+Business Analyst, Lumina Software (2 years)
+- Developed features using Power BI. Cut processing time by 32%.
+- Designed features using Power BI. Automated 34+ weekly tasks.
+
+PROJECTS
+- Built a dashboard with Communication and documented the results.
+
+EDUCATION
+Bachelor of Science in Statistics, Riverside College, 2019
+
+CERTIFICATIONS
+AWS Certified Cloud Practitioner

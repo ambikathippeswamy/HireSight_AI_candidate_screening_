@@ -1,0 +1,27 @@
+Name: Sahana Prasad
+Email: sahana.prasad267@example.com
+Phone: +91 9325556162
+Location: Hyderabad
+
+PROFESSIONAL SUMMARY
+Cybersecurity Analyst with 5 years of experience in Networking and related tools.
+
+SKILLS
+Networking, Linux, Security, SIEM, Python, Splunk, Wireshark
+
+EXPERIENCE
+Cybersecurity Analyst, Nimbus Labs (5 years)
+- Built features using SIEM. Cut processing time by 50%.
+- Built features using Security. Cut processing time by 44%.
+- Designed features using Security. Reduced manual work by 37%.
+
+PROJECTS
+- Designed an end-to-end mobile app using Python and presented it to the team.
+- Designed a automation tool with Security and documented the results.
+- Designed a mobile app with SIEM and documented the results.
+
+EDUCATION
+B.E. in Computer Science, Bright Valley Institute of Technology, 2020
+
+CERTIFICATIONS
+freeCodeCamp Responsive Web Design

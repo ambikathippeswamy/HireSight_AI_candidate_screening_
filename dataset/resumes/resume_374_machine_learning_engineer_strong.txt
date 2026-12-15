@@ -1,0 +1,27 @@
+Name: Sahana Kumar
+Email: sahana.kumar374@example.com
+Phone: +91 8796644588
+Location: Indore
+
+PROFESSIONAL SUMMARY
+Machine Learning Engineer with 4 years of experience in Python and related tools.
+
+SKILLS
+Python, Machine Learning, Deep Learning, TensorFlow, Scikit-learn, NumPy, Git, Jupyter, Keras
+
+EXPERIENCE
+Machine Learning Engineer, Skyline Apps (4 years)
+- Created features using Machine Learning. Reduced manual work by 13%.
+- Developed features using Deep Learning. Reduced manual work by 48%.
+- Designed features using Python. Automated 13+ weekly tasks.
+
+PROJECTS
+- Built a Machine Learning based mobile app used by 421+ people.
+- Built a Scikit-learn based prototype used by 365+ people.
+- Developed an end-to-end web application using Machine Learning and presented it to the team.
+
+EDUCATION
+M.Tech in Computer Science, Greenfield University, 2024
+
+CERTIFICATIONS
+Microsoft PL-300

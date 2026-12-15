@@ -1,0 +1,25 @@
+Name: Ananya Gupta
+Email: ananya.gupta204@example.com
+Phone: +91 8059067048
+Location: Kolkata
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level QA Automation Engineer opportunity. Keen to learn.
+
+SKILLS
+Selenium, SQL, Testing, Git, Postman
+
+INTERNSHIP
+Intern, Orbit Cloud (6 months)
+- Developed features using Selenium. Improved performance by 10%.
+- Developed features using SQL. Automated 25+ weekly tasks.
+
+PROJECTS
+- Developed an end-to-end mobile app using Testing and presented it to the team.
+- Developed a dashboard with SQL and documented the results.
+
+EDUCATION
+B.Tech in Information Technology, Riverside College, 2014
+
+CERTIFICATIONS
+CompTIA Security+

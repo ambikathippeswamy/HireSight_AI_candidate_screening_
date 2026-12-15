@@ -1,0 +1,25 @@
+Name: Ritu Patel
+Email: ritu.patel404@example.com
+Phone: +91 8822719398
+Location: Indore
+
+PROFESSIONAL SUMMARY
+Data Analyst with 4 years of experience in Python and related tools.
+
+SKILLS
+Python, SQL, Excel, Power BI, Data Analysis, Pandas, Matplotlib, Communication
+
+EXPERIENCE
+Data Analyst, Helix Data (4 years)
+- Implemented features using Python. Reduced manual work by 23%.
+- Implemented features using Power BI. Served 32+ users.
+
+PROJECTS
+- Developed a internal tool with Python and documented the results.
+- Designed a Python based report used by 376+ people.
+
+EDUCATION
+Bachelor of Business Administration, Bright Valley Institute of Technology, 2020
+
+CERTIFICATIONS
+Certified Kubernetes Administrator (CKA)

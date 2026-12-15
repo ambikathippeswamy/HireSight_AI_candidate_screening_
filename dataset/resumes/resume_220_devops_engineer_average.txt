@@ -1,0 +1,23 @@
+Name: Riya Acharya
+Email: riya.acharya220@example.com
+Phone: +91 7089965902
+Location: Indore
+
+PROFESSIONAL SUMMARY
+DevOps Engineer with 4 years of experience in Terraform and related tools.
+
+SKILLS
+Terraform, Linux, Kubernetes, Jenkins
+
+EXPERIENCE
+DevOps Engineer, Skyline Apps (4 years)
+- Built features using Kubernetes. Cut processing time by 54%.
+- Created features using Linux. Improved performance by 55%.
+- Developed features using Kubernetes. Served 32+ users.
+
+PROJECTS
+- Built a Kubernetes based automation tool used by 23+ people.
+- Built an end-to-end mobile app using Kubernetes and presented it to the team.
+
+EDUCATION
+B.E. in Computer Science, Lakeview College of Engineering, 2012

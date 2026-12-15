@@ -1,0 +1,24 @@
+Name: Tanvi Reddy
+Email: tanvi.reddy266@example.com
+Phone: +91 9462974681
+Location: Mysuru
+
+PROFESSIONAL SUMMARY
+Cybersecurity Analyst with 4 years of experience in Networking and related tools.
+
+SKILLS
+Networking, Linux, SIEM, Python, Bash, Splunk, AWS
+
+EXPERIENCE
+Cybersecurity Analyst, Cobalt Networks (4 years)
+- Created features using Networking. Improved performance by 47%.
+- Designed features using Linux. Improved performance by 24%.
+
+PROJECTS
+- Created an end-to-end data pipeline using Networking and presented it to the team.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Northstar University, 2023
+
+CERTIFICATIONS
+Microsoft PL-300

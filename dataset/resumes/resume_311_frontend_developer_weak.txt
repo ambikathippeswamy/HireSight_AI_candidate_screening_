@@ -1,0 +1,20 @@
+Name: Rahul Srinivas
+Email: rahul.srinivas311@example.com
+Phone: +91 8914550220
+Location: Indore
+
+PROFESSIONAL SUMMARY
+Fresher looking for an entry-level Frontend Developer opportunity. Keen to learn.
+
+SKILLS
+TypeScript, Communication, HTML
+
+INTERNSHIP
+Two-week workshop on computer basics.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+B.Sc in Computer Science, Greenfield University, 2020

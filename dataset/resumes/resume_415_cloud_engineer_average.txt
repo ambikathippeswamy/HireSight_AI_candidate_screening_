@@ -1,0 +1,22 @@
+Name: Vivek Desai
+Email: vivek.desai415@example.com
+Phone: +91 9850987850
+Location: Mysuru
+
+PROFESSIONAL SUMMARY
+Cloud Engineer with 3 years of experience in AWS and related tools.
+
+SKILLS
+AWS, Linux, Python, Docker, Git, Bash
+
+EXPERIENCE
+Cloud Engineer, Zenith Solutions (3 years)
+- Implemented features using AWS. Reduced manual work by 60%.
+- Designed features using Python. Improved performance by 45%.
+- Implemented features using AWS. Reduced manual work by 47%.
+
+PROJECTS
+- Implemented a mobile app with Docker and documented the results.
+
+EDUCATION
+Master of Computer Applications (MCA), Bright Valley Institute of Technology, 2019

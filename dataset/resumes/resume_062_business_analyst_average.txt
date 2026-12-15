@@ -1,0 +1,25 @@
+Name: Kiran Pandey
+Email: kiran.pandey62@example.com
+Phone: +91 7264614592
+Location: Delhi
+
+PROFESSIONAL SUMMARY
+Business Analyst with 3 years of experience in SQL and related tools.
+
+SKILLS
+SQL, Power BI, Communication, Excel, Jira, Tableau
+
+EXPERIENCE
+Business Analyst, Lumina Software (3 years)
+- Designed features using SQL. Improved performance by 16%.
+- Designed features using Excel. Served 50+ users.
+
+PROJECTS
+- Built a report with Excel and documented the results.
+- Created a Communication based dashboard used by 214+ people.
+
+EDUCATION
+Bachelor of Commerce, Northstar University, 2021
+
+CERTIFICATIONS
+Google Data Analytics Certificate

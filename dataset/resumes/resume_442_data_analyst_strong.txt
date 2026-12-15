@@ -1,0 +1,23 @@
+Name: Kiran Chopra
+Email: kiran.chopra442@example.com
+Phone: +91 8651130041
+Location: Bengaluru
+
+PROFESSIONAL SUMMARY
+Data Analyst with 2 years of experience in Python and related tools.
+
+SKILLS
+Python, SQL, Excel, Power BI, Data Analysis, Pandas, Google Sheets, Matplotlib
+
+EXPERIENCE
+Data Analyst, Brightwave Systems (2 years)
+- Implemented features using Pandas. Served 25+ users.
+- Built features using Python. Reduced manual work by 11%.
+
+PROJECTS
+- Developed an end-to-end report using Python and presented it to the team.
+- Built a web application with Data Analysis and documented the results.
+- Designed a automation tool with Pandas and documented the results.
+
+EDUCATION
+B.E. in Computer Science, Lakeview College of Engineering, 2017

@@ -1,0 +1,20 @@
+Name: Lokesh Iyer
+Email: lokesh.iyer448@example.com
+Phone: +91 7244412602
+Location: Bengaluru
+
+PROFESSIONAL SUMMARY
+Business Analyst with 1 years of experience in Power BI and related tools.
+
+SKILLS
+Power BI, MS Office, Communication
+
+INTERNSHIP
+Short training programme at a local centre.
+Participated in classroom exercises and group discussions.
+
+COURSEWORK
+Basic programming, databases and computer networks.
+
+EDUCATION
+Master of Business Administration (MBA), Riverside College, 2014

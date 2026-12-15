@@ -1,0 +1,76 @@
+{
+  "resumes": 500,
+  "jobs": 15,
+  "missing_values": 0,
+  "duplicate_files": 0,
+  "no_experience_found": 139,
+  "mean": 69.56,
+  "median": 75.0,
+  "std": 19.72675060365385,
+  "min": 24,
+  "max": 94,
+  "accuracy_exact": 0.6875,
+  "strong_shortlisted": 1.0,
+  "weak_not_shortlisted": 1.0,
+  "corr_score_years": 0.6463769126581432,
+  "corr_score_skills": 0.9545371561833222,
+  "mean_by_quality": {
+    "average": 76.43809523809524,
+    "career_switcher": 51.95,
+    "strong": 89.27407407407408,
+    "weak": 41.75555555555555
+  },
+  "decision_counts": {
+    "Not shortlisted": 115,
+    "Review": 128,
+    "Shortlisted": 257
+  },
+  "top_have": [
+    [
+      "python",
+      229
+    ],
+    [
+      "git",
+      164
+    ],
+    [
+      "sql",
+      157
+    ],
+    [
+      "communication",
+      140
+    ],
+    [
+      "docker",
+      139
+    ]
+  ],
+  "top_missing": [
+    [
+      "python",
+      80
+    ],
+    [
+      "sql",
+      69
+    ],
+    [
+      "git",
+      58
+    ],
+    [
+      "docker",
+      50
+    ],
+    [
+      "aws",
+      47
+    ]
+  ],
+  "best_role": "Node.js Backend Developer",
+  "worst_role": "Cloud Engineer",
+  "best_avg": 77.03333333333333,
+  "worst_avg": 65.61111111111111
+}
